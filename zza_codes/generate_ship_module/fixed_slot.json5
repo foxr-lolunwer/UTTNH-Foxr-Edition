@@ -1,0 +1,729 @@
+{
+    ///////////////////////////////////
+    ///////////// 防护 ////////////////
+    //////////////////////////////////
+    // armor 装甲
+    // parent为false，因为要避免自动升级
+    // level 1: 全面防护
+    // level 2: 穹甲防护
+    // level 3: 重点防护
+    nm_wt_v_armor_1: { // ~60mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 2, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 60 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: {base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.25, 0.21, 0.6] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_2: { // ~90mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 3.0, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 90 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.3, 0.26, 0.2] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_3: { // ~120mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 4.5, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 130 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.35, 0.31, 0.25] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_4: { // ~160mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 7, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 160 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.4, 0.36, 0.3] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_5: { // ~200mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 9.5, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 200 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.45, 0.41, 0.35] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_6: { // ~250mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 13, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 250 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.5, 0.46, 0.4] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_7: { // ~300mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 16.5, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 300 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.55, 0.51, 0.45] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_8: { // ~360mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 21, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 360 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.6, 0.56, 0.5] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_9: { // ~420mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 25.5, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 420 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.65, 0.61, 0.55] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    nm_wt_v_armor_10: { // ~480mm
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_v_armor_l_{level}",
+        level: ["incremental", "turtleback", "all_or_nothing"],
+        parent: false,
+        add_stats: {
+            armor_value: { base: 30, add_factor: 0.2 },
+            naval_torpedo_enemy_critical_chance_factor: { base: [0, -0.1, 0] },
+            naval_torpedo_damage_reduction_factor: { base: [0, -0.1, 0] },
+            build_cost_ic: { base: 480 }
+        },
+        multiply_stats: {
+            armor_value: { base: [-0.1, 0.1, 0.3] },
+            max_strength: { base: [0.3, 0.15, 0.05] },
+            naval_speed: { base: [-0.4, -0.34, -0.25] },
+            reliability: { base: [0.15, 0.1, 0.05] },
+            build_cost_ic: { base: [0.7, 0.66, 0.6] },
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 },
+        build_cost_resources: { steel: 1 }
+    },
+    // 水平装甲 额外hp
+    // 锻铁/镍铬合金钢/改进均质钢
+    nm_wt_h_armor_1: { // ~10mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 0.5, add_factor: 0.2 },
+            build_cost_ic: { base: 10 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.02, add_factor: 0.2 },
+            build_cost_ic: { base: 0.02 },
+            naval_speed: { base: -0.02, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    nm_wt_h_armor_2: { // ~25mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 1.25, add_factor: 0.2 },
+            build_cost_ic: { base: 25 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.04, add_factor: 0.2 },
+            build_cost_ic: { base: 0.04 },
+            naval_speed: { base: -0.04, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    nm_wt_h_armor_3: { // ~40mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 2, add_factor: 0.2 },
+            build_cost_ic: { base: 40 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.06, add_factor: 0.2 },
+            build_cost_ic: { base: 0.06 },
+            naval_speed: { base: -0.06, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    nm_wt_h_armor_4: { // ~70mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 3.5, add_factor: 0.2 },
+            build_cost_ic: { base: 70 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.08, add_factor: 0.2 },
+            build_cost_ic: { base: 0.08 },
+            naval_speed: { base: -0.08, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    nm_wt_h_armor_5: { // ~100mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 5, add_factor: 0.2 },
+            build_cost_ic: { base: 100 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.1, add_factor: 0.2 },
+            build_cost_ic: { base: 0.1 },
+            naval_speed: { base: -0.1, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    nm_wt_h_armor_6: { // ~130mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 6.5, add_factor: 0.2 },
+            build_cost_ic: { base: 120 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.12, add_factor: 0.2 },
+            build_cost_ic: { base: 0.12 },
+            naval_speed: { base: -0.12, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    nm_wt_h_armor_7: { // ~160mm
+        module_category: "nm_wt_h_armor_{level}",
+        gfx: "flte_nm_test",
+        level: 3,
+        parent: false,
+        add_stats: {
+            armor_value: { base: 8, add_factor: 0.2 },
+            build_cost_ic: { base: 160 }
+        },
+        multiply_stats: {
+            max_strength: { base: 0.02, add_factor: 0.2 },
+            build_cost_ic: { base: 0.02 },
+            naval_speed: { base: -0.02, add_factor: 0.2 }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2, mount: false } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 10 }
+    },
+    // 装甲材料
+    // Level 1：锻铁/复合钢 一战前
+    // Level 2：表面高碳渗氮钢 一战 哈维钢
+    // Level 3：镍铬合金渗碳钢 一战中后 克虏伯渗碳钢 (KC)
+    // Level 4：强韧镍铬钼渗碳钢/超重型表面深淬钢(日) 二战 二代渗碳钢 (Class A)
+    // TODO: VH作为特殊工程(历史)。VH对设备要求高，需要采购设备（工业水平低需要外购），便宜但防护稍差
+    nm_wt_armor_material: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_armor_material",
+        level: ["1", "2", "3", "4", "vh"],
+        multiply_stats: {
+            armor_value: { base: [-0.4, -0.05, 0.05, 0.1, 0.08]},
+            build_cost_ic: { base:[ -0.2, 0, 0.1, 0.15, 0.12] }
+        },
+        dismantle_cost_ic: { base: 99999 }
+    },
+    // 鱼雷防护
+    nm_wt_tds: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_tds",
+        level: ["bulge", "bulkhead", "ceas", "mlic"],
+        // 防雷鼓包
+        // 防鱼舱壁（仅间战期前可用，后续船体默认已安装）
+        // 普列塞系统，圆筒吸能结构（Cylindrical energy absorption structure），理论/实战都有缺陷
+        // 多层内嵌式水下防雷系统（Multi-Layered Interior Citadel TDS）
+        add_stats: {
+            naval_torpedo_enemy_critical_chance_factor: [-0.1, -0.15, -0.05, -0.15],
+            naval_torpedo_damage_reduction_factor: [-0.2, -0.05, -0.25, -0.3],
+            build_cost_ic: [0, 0, 100, 0]
+        },
+        multiply_stats: {
+            build_cost_ic: [0.05, 0.03, 0.1, 0.08],
+            max_strength: [0.1, 0.05, 0, 0.12],
+            naval_speed: [-0.1, 0, 0, -0.1]
+        },
+        dismantle_cost_ic: [0, 99999, 99999, 0]
+    },
+    ///////////////////////////////////
+    ///////////// 设备 ////////////////
+    //////////////////////////////////
+    // 火控
+    nm_wt_fcs: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_fcs",
+        level: ["pbr", "mechanical", "mechanical_plus", "radar", "radar_plus"],
+        // 直瞄（Point-Blank Range）
+        // 机械式火控计算机（Mechanical Fire Control Computer）
+        // 改进机械式火控计算机
+        // 射击指挥雷达（Fire Control Radar）
+        // 改进射击指挥雷达
+        add_stats: {
+			build_cost_ic: [0, 120, 160, 450, 500],
+            naval_light_gun_hit_chance_factor: [-0.15, 0, 0.03, 0.07, 0.1],
+            naval_heavy_gun_hit_chance_factor: [-0.15, 0, 0.03, 0.07, 0.1],
+		},
+        can_convert_from: [
+            {}, {}, {
+                module: "nm_wt_fcs_mechanical", convert_cost_ic: { base: "build_cost_ic", factor: 0.4 }
+            }, {}, {
+                module: "nm_wt_fcs_radar", convert_cost_ic: { base: "build_cost_ic", factor: 0.4 }
+            }
+        ],
+        // critical_parts: [ "damaged_fcs" ],
+        manpower: [0, 30, 25, 15, 10]
+    },
+    // 防空火控
+    nm_wt_aafcs: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_aafcs",
+        level: ["pbr", "mechanical", "mechanical_plus", "radar", "radar_plus"],
+        // 直瞄（Point-Blank Range）
+        // 机械式火控计算机（Mechanical Fire Control Computer）
+        // 改进机械式火控计算机
+        // 射击指挥雷达（Fire Control Radar）
+        // 改进射击指挥雷达
+        add_stats: {
+			build_cost_ic: [0, 80, 120, 350, 420],
+		},
+        multiply_stats: {
+            anti_air: [-0.4, -0.2, -0.1, 0.3, 0.5]
+        },
+        can_convert_from: [
+            {}, {}, {
+                module: "nm_wt_aafcs_mechanical", convert_cost_ic: { base: "build_cost_ic", factor: 0.4 }
+            }, {}, {
+                module: "nm_wt_aafcs_radar", convert_cost_ic: { base: "build_cost_ic", factor: 0.4 }
+            }
+        ],
+        // critical_parts: [ "damaged_aafcs" ],
+        manpower: [0, 20, 15, 10, 5]
+    },
+    nm_wt_detection_mast: {
+        module_category: "nm_wt_detection_mast",
+        add_stats: {
+            build_cost_ic: 20,
+			surface_detection: 1
+		}
+    },
+    nm_wt_detection_radar: {
+        id: "nm_wt_detection_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_detection_radar",
+        level: [ "radar_early", "radar", "radar_plus", "radar_with_air", "radar_with_air_plus"],
+        add_stats: {
+            build_cost_ic: [ 250, 280, 350, 500, 650 ],
+			surface_detection: [ 5, 9, 16, 9, 16 ],
+            anti_air_attack: [ 0, 0, 0, 0.05, 0.08 ]
+		},
+        multiply_stats: {
+            sub_detection: [ 0, 0.03, 0.05, 0.03, 0.05 ],
+            surface_visibility: [ -0.03, -0.05, -0.07, -0.08, -0.1 ]
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 0.8 } }
+    },
+    nm_wt_detection_sonar: {
+        id: "nm_wt_detection_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_detection_sonar",
+        level: ["hydrophone", "sonar_early", "sonar", "sonar_plus"],
+        add_stats: {
+            build_cost_ic: [ 50, 80, 100, 110 ],
+			sub_detection: [ 3, 5, 15, 20 ],
+		},
+        multiply_stats: {
+            surface_visibility: [ 0, -0.02, -0.02, -0.03 ]
+        }
+    },
+    nm_wt_sub_detection: {
+        id: "nm_wt_sub_detection_{level}",
+        parent: [false, true, false], // with_radar带来了可见度上升惩罚，不计入自动升级
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_sub_detection",
+        level: ["opt_hydro", "daa", "daa_with_radar"],
+        // 基础潜望镜 & 旋转水听器 optic_and_hydrophone
+        // 攻击潜望镜 & 定向水听器阵列 GHG directional_acoustic_array
+        // 水面搜索雷达套件 SJ 雷达 surface_search_radar
+        add_stats: {
+            build_cost_ic: [ 70, 90, 300 ],
+			surface_detection: [ 3, 5, 12 ],
+            sub_detection: [ 3, 6, 8 ],
+		},
+        multiply_stats: {
+            sub_visibility: [ 0, -0.02, 0.03 ]
+        }
+    },
+    // TODO: snorkel作为特殊工程项目引入，并拥有改进版
+    // 大幅减少潜艇可见度，降低可靠性，仅柴油机可用（需要排气的引擎）
+    ///////////////////////////////////
+    ///////////// 引擎 ////////////////
+    //////////////////////////////////
+    // TODO: 航母蒸汽弹射器有两种：一种需要蒸汽轮机（包括核动力），另一种不需要
+    // ==========================================
+    // 1. 往复式蒸汽机 (VTE)
+    // 功率上限：冷战前约 30k 轴马力（再多轴并联振动和效率不可接受）
+    // 档位：5k, 10k, 15k, 20k, 25k, 30k（递增 5k，已是当时合理步长）
+    // ==========================================
+    nm_wt_engine_vte: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_engine_vte",
+        level: ["5k", "10k", "15k", "20k", "25k", "30k"],
+        add_stats: {
+            // 航速边际递减明显，30k 后基本无法再有效转化为航速
+            naval_speed: [ 8, 11, 13.5, 15.5, 17, 18 ],
+            build_cost_ic: [ 50, 75, 100, 125, 150, 175 ],
+            fuel_consumption: [ 1.5, 2.5, 4.0, 5.5, 7.0, 9.0 ]
+        },
+        multiply_stats: {
+            // 可靠性恒定，兜底机制自动延展
+            reliability: [ 0.05 ],
+            // 高功率往复机振动大，航程轻微下降
+            naval_range: [ 0, 0, 0, -0.02, -0.04, -0.06 ]
+        }
+    },
+
+    // ==========================================
+    // 2. 齿轮减速蒸汽轮机 (Geared Turbine)
+    // 功率上限：冷战前约 240k 轴马力（4轴 × 60k 单轴上限）
+    // 档位：10k 到 240k，每档递增 10k，共 24 档
+    // ==========================================
+    nm_cm_engine_geared_turbine: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_cm_engine_geared_turbine",
+        level: [
+            "10k", "20k", "30k", "40k", "50k", "60k",
+            "70k", "80k", "90k", "100k", "110k", "120k",
+            "130k", "140k", "150k", "160k", "170k", "180k",
+            "190k", "200k", "210k", "220k", "230k", "240k"
+        ],
+        add_stats: {
+            // 高马力阶段每 10k 只能换来约 1 节甚至更少
+            naval_speed: [
+                12, 20, 26, 30, 33, 34,
+                35, 35.8, 36.5, 37, 37.5, 38,
+                38.4, 38.8, 39.2, 39.5, 39.8, 40,
+                40.2, 40.4, 40.6, 40.8, 41, 41.2
+            ],
+            // 齿轮箱和锅炉造价随功率加速上升
+            build_cost_ic: [
+                120, 200, 280, 360, 460, 580,
+                700, 830, 970, 1120, 1280, 1450,
+                1630, 1820, 2020, 2230, 2450, 2680,
+                2920, 3170, 3430, 3700, 3980, 4270
+            ],
+            fuel_consumption: [
+                1.0, 2.0, 3.0, 4.2, 5.6, 7.2,
+                9.0, 11.0, 13.2, 15.6, 18.2, 21.0,
+                24.0, 27.2, 30.6, 34.2, 38.0, 42.0,
+                46.2, 50.6, 55.2, 60.0, 65.0, 70.2
+            ]
+        },
+        multiply_stats: {
+            // 锅炉压力增大，高功率档位开始掉可靠性
+            reliability: [
+                0, 0, 0, 0, 0, 0,
+                0, 0, 0, -0.02, -0.02, -0.04,
+                -0.04, -0.06, -0.06, -0.08, -0.08, -0.10,
+                -0.10, -0.12, -0.12, -0.14, -0.14, -0.16
+            ],
+            // 高功率下航程惩罚逐渐加重
+            naval_range: [
+                0, 0, 0, -0.01, -0.03, -0.04,
+                -0.05, -0.07, -0.08, -0.09, -0.10, -0.11,
+                -0.11, -0.12, -0.13, -0.13, -0.14, -0.15,
+                -0.15, -0.16, -0.17, -0.17, -0.18, -0.19
+            ]
+        }
+    },
+
+    // ==========================================
+    // 3. 船用大型柴油机 (Marine Diesel)
+    // 功率上限：冷战前约 50k 轴马力（受轴数和机舱空间限制，再高不现实）
+    // 档位：5k 到 50k，每档递增 5k，共 10 档
+    // 备注：柴油机单机功率高，但并联数量极少，总功率天花板低
+    // ==========================================
+    nm_cm_engine_diesel: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_cm_engine_diesel",
+        level: [
+            "5k", "10k", "15k", "20k", "25k",
+            "30k", "35k", "40k", "45k", "50k"
+        ],
+        add_stats: {
+            naval_speed: [
+                10, 14, 17, 19.5, 21.5,
+                23, 24.5, 25.5, 26.5, 27
+            ],
+            build_cost_ic: [
+                80, 120, 160, 200, 240,
+                280, 320, 370, 420, 480
+            ],
+            // 柴油机油耗极低，增长平缓
+            fuel_consumption: [
+                0.6, 1.2, 1.8, 2.5, 3.4,
+                4.3, 5.3, 6.4, 7.6, 9.0
+            ]
+        },
+        multiply_stats: {
+            // 航程加成随引擎规模增大而显著提升
+            naval_range: [
+                0.15, 0.2, 0.25, 0.3, 0.35,
+                0.4, 0.425, 0.45, 0.475, 0.5
+            ],
+            // 并联机组越多，震动和故障率越要命
+            reliability: [
+                0, -0.02, -0.04, -0.06, -0.08,
+                -0.10, -0.12, -0.14, -0.16, -0.18
+            ]
+        }
+    },
+
+    // ==========================================
+    // 4. 涡轮电力推进系统 (Turbo-Electric)
+    // 功率上限：冷战前约 180k 轴马力（列克星敦级实际值，再高重量代价过大）
+    // 档位：10k 到 200k，每档递增 10k，共 20 档
+    // ==========================================
+    nm_cm_engine_turbo_electric: {
+        id: "{base}_{level}",
+        gfx: "flte_nm_test",
+        module_category: "nm_cm_engine_turbo_electric",
+        level: [
+            "10k", "20k", "30k", "40k", "50k", "60k",
+            "70k", "80k", "90k", "100k", "110k", "120k",
+            "130k", "140k", "150k", "160k", "170k", "180k",
+            "190k", "200k"
+        ],
+        add_stats: {
+            // 电推系统因死重，同马力航速略逊于直接齿轮减速
+            naval_speed: [
+                10, 18, 23.5, 27, 29.5, 31,
+                32.2, 33.2, 34, 34.6, 35.1, 35.5,
+                35.8, 36.1, 36.3, 36.5, 36.7, 36.8,
+                36.9, 37
+            ],
+            build_cost_ic: [
+                110, 190, 270, 350, 430, 510,
+                590, 680, 770, 870, 970, 1080,
+                1190, 1310, 1430, 1560, 1690, 1830,
+                2080, 2340
+            ],
+            fuel_consumption: [
+                1.2, 2.2, 3.5, 5.0, 6.6, 8.4,
+                10.4, 12.6, 15.0, 17.6, 20.4, 23.4,
+                26.6, 30.0, 33.6, 37.4, 41.4, 45.6,
+                50, 54.6
+            ]
+        },
+        multiply_stats: {
+            // 抗沉性随舰体/机组级别增大，收益稳定
+            max_strength: [
+                0.05, 0.06, 0.07, 0.08, 0.09, 0.10,
+                0.10, 0.10, 0.10, 0.10, 0.10, 0.10,
+                0.10, 0.10, 0.10, 0.10, 0.10, 0.10,
+                0.10, 0.10
+            ],
+            // 恒定提供 10% 可靠性加成
+            reliability: [ 0.1 ],
+            // 恒定承受 5% 的自重死重惩罚
+            naval_speed: [ -0.05 ],
+            // 电力设备占空间，高功率下航程轻微下降
+            naval_range: [
+                0, 0, 0, -0.02, -0.03, -0.05,
+                -0.06, -0.08, -0.10, -0.11, -0.12, -0.13,
+                -0.14, -0.14, -0.15, -0.16, -0.17, -0.18,
+                -0.18, -0.19
+            ]
+        }
+    }
+}
+//   nm_wt_armor_scheme_incremental: {
+//        module_category: "nm_wt_armor_scheme",
+//        multiply_stats: {
+//            armor_value: { base: -0.1 },
+//            max_strength: { base: 0.3 },
+//            naval_speed: {base: -0.3 },
+//            reliability: { base: 0.15 },
+//            build_cost_ic: { base: 0.2 }
+//        },
+//        dismantle_cost_ic: { base: 99999 }
+//    },
+//    nm_wt_armor_scheme_turtleback: {
+//        module_category: "nm_wt_armor_scheme",
+//        multiply_stats: {
+//            armor_value: { base: 0.1 },
+//            max_strength: { base: 0.15 },
+//            naval_speed: {base: -0.24 },
+//            naval_torpedo_enemy_critical_chance_factor: { base: -0.1 },
+//			naval_torpedo_damage_reduction_factor: { base: -0.1 },
+//            reliability: { base: 0.1 },
+//            build_cost_ic: { base: 0.16 }
+//        },
+//        dismantle_cost_ic: { base: 99999 }
+//    },
+//    nm_wt_armor_scheme_all_or_nothing: {
+//        module_category: "nm_wt_armor_scheme",
+//        multiply_stats: {
+//            armor_value: { base: 0.3 },
+//            max_strength: { base: 0.05 },
+//            naval_speed: { base: -0.15 },
+//            reliability: { base: 0.05 },
+//            build_cost_ic: { base: 0.1 },
+//            dismantle_cost_ic: { base: 99999 }
+//        },
+//    },

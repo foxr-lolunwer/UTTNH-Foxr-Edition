@@ -1,0 +1,8 @@
+*
+!*/
+!*.py
+!uv.lock
+!pyproject.toml
+!.gitignore
+!generate_ship_module/fixed_slot.json5
+!generate_ship_module/guns.json5

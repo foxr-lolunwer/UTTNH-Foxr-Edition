@@ -421,7 +421,7 @@ class HOI4ModuleExporter:
                     else:
                         module_category = module_base_id
                         print(f"⚠️ 警告: {module_base_id} 没有定义 module_category")
-                    pdx_module["module_category"] = module_category
+                    pdx_module["category"] = module_category # module_category->category
 
                     # 4. 元数据 (abbreviation, gfx, sfx)
                     for meta_key in ["abbreviation", "gfx", "sfx"]:

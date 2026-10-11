@@ -1,4 +1,181 @@
 equipments = {
+	#################################
+	####        DESIGNER         ####
+	#################################
+	# c00 c01 c02 c03 c04 c05 c06 c07
+	# c08 c09                 c10 c11
+	# f14                         f10
+	# f15                         f11
+	# f12 f13                 f08 f09
+	# f00 f01 f02 f03 f04 f05 f06 f07
+	#################################
+	ne_hull_heavy_base = {
+		year = 1
+		is_archetype = yes
+		is_buildable = no
+		type = capital_ship
+		interface_category = interface_category_capital_ships
+		priority = 0
+		module_slots = {
+			# f00
+			fixed_h_armor_with_material_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_h_armor_1
+					nm_wt_h_armor_2
+					nm_wt_h_armor_3
+					nm_wt_h_armor_4
+					nm_wt_h_armor_5
+					nm_wt_h_armor_6
+					nm_wt_h_armor_7
+				}
+			}
+			# f01
+			fixed_main_armor_material_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_armor_material
+				}
+			}
+			# f02
+			fixed_hull_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_hull_test
+				}
+			}
+			# f03
+			fixed_detection_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_detection_mast
+					nm_wt_detection_radar
+				}
+			}
+			# f04
+			fixed_device_slot = {
+				required = no
+				allowed_module_categories = {
+					nm_wt_aafcs
+					nm_wt_detection_sonar
+				}
+			}
+			# f05
+			fixed_fcs_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_fcs
+				}
+			}
+			# f06
+			fixed_cruising_range_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_cm_cruising_range
+				}
+			}
+			# f07
+			fixed_engine_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_engine_20k
+					nm_wt_engine_30k
+					# nm_wt_engine_40k
+					# nm_wt_engine_50k
+					# nm_wt_engine_60k
+					# nm_wt_engine_80k
+					# nm_wt_engine_100k
+					# nm_wt_engine_120k
+					# nm_wt_engine_140k
+					# nm_wt_engine_160k
+					# nm_wt_engine_180k
+					# nm_wt_engine_200k
+					# nm_wt_engine_220k
+					# nm_wt_engine_240k
+				}
+			}
+			# f08
+			fixed_modification_1_slot = {
+				required = no
+				allowed_module_categories = {
+					nm_wt_modification
+					nm_wt_modification_hull_heavy
+				}
+			}
+			# f09
+			fixed_modification_2_slot = fixed_modification_1_slot
+			# f10
+			fixed_type_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_type_hull_heavy
+				}
+			}
+			# f11
+			fixed_role_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_role_hull_heavy_bb
+					nm_wt_role_hull_heavy_bc
+				}
+			}
+			# f12
+			fixed_v_armor_with_scheme_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_v_armor_incremental
+					nm_wt_v_armor_turtleback
+					nm_wt_v_armor_all_or_nothing
+				}
+			}
+			# f13
+			fixed_tds_slot = {
+				required = yes
+				allowed_module_categories = {
+					nm_wt_tds
+				}
+			}
+			# f14 f15
+			fixed_modification_3_slot = fixed_modification_1_slot
+			fixed_modification_4_slot = fixed_modification_1_slot
+			customized_front_1_slot = { # c00
+
+			}
+			customized_front_2_slot = { # c01
+
+			}
+			customized_front_3_slot = { # c02
+
+			}
+			customized_middle_1_slot = { # c03
+
+			}
+			customized_middle_2_slot = { # c04
+
+			}
+			customized_rear_1_slot = { # c05
+
+			}
+			customized_rear_2_slot = { # c06
+
+			}
+			customized_rear_3_slot = { # c07
+
+			}
+			customized_front_4_slot = { # c08
+
+			}
+			customized_front_5_slot = { # c09
+
+			}
+			customized_rear_4_slot = { # c10
+
+			}
+			customized_rear_5_slot = { # c11
+
+			}
+		}
+	}
 	flte_ship_hull_small_cruiser = {
 		year = 1906
 		is_archetype = yes
@@ -8,6 +185,9 @@ equipments = {
 		alias = light_cruiser
 		priority = 750
 		module_slots = {
+			fixed_v_armor_with_scheme = {
+				required = yes
+			}
 			fixed_ship_maingun_slot = {
 				required = yes
 				allowed_module_categories = { SMC_battery_cl_bc1 ship_cl_bc2 ship_cl_bc3 ship_cl_bc4 ship_cl_bc5 }

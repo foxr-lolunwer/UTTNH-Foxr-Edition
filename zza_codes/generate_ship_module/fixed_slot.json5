@@ -10,7 +10,7 @@
     nm_wt_v_armor_1: { // ~60mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -33,7 +33,7 @@
     nm_wt_v_armor_2: { // ~90mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -56,7 +56,7 @@
     nm_wt_v_armor_3: { // ~120mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -79,7 +79,7 @@
     nm_wt_v_armor_4: { // ~160mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -102,7 +102,7 @@
     nm_wt_v_armor_5: { // ~200mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -125,7 +125,7 @@
     nm_wt_v_armor_6: { // ~250mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -148,7 +148,7 @@
     nm_wt_v_armor_7: { // ~300mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -171,7 +171,7 @@
     nm_wt_v_armor_8: { // ~360mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -194,7 +194,7 @@
     nm_wt_v_armor_9: { // ~420mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -217,7 +217,7 @@
     nm_wt_v_armor_10: { // ~480mm
         id: "{base}_{level}",
         gfx: "flte_nm_test",
-        module_category: "nm_wt_v_armor_l_{level}",
+        module_category: "nm_wt_v_armor_{level}",
         level: ["incremental", "turtleback", "all_or_nothing"],
         parent: false,
         add_stats: {
@@ -373,7 +373,14 @@
             armor_value: { base: [-0.4, -0.05, 0.05, 0.1, 0.08]},
             build_cost_ic: { base:[ -0.2, 0, 0.1, 0.15, 0.12] }
         },
-        dismantle_cost_ic: { base: 99999 }
+        dismantle_cost_ic: { base: 99999 },
+        build_cost_resources: [
+            { },
+            { steel: 1 },
+            { steel: 1, chrome: 1 },
+            { steel: 2, chrome: 1 },
+            { steel: 2 },
+        ]
     },
     // 鱼雷防护
     nm_wt_tds: {
@@ -402,6 +409,7 @@
     // 火控
     nm_wt_fcs: {
         id: "{base}_{level}",
+        parent: [false, false, true, false, true],
         gfx: "flte_nm_test",
         module_category: "nm_wt_fcs",
         level: ["pbr", "mechanical", "mechanical_plus", "radar", "radar_plus"],
@@ -428,6 +436,7 @@
     // 防空火控
     nm_wt_aafcs: {
         id: "{base}_{level}",
+        parent: [false, false, true, false, true],
         gfx: "flte_nm_test",
         module_category: "nm_wt_aafcs",
         level: ["pbr", "mechanical", "mechanical_plus", "radar", "radar_plus"],
@@ -452,6 +461,7 @@
         // critical_parts: [ "damaged_aafcs" ],
         manpower: [0, 20, 15, 10, 5]
     },
+    // 探测设备
     nm_wt_detection_mast: {
         module_category: "nm_wt_detection_mast",
         add_stats: {
@@ -461,6 +471,7 @@
     },
     nm_wt_detection_radar: {
         id: "nm_wt_detection_{level}",
+        parent: [false, true, true, false, true],
         gfx: "flte_nm_test",
         module_category: "nm_wt_detection_radar",
         level: [ "radar_early", "radar", "radar_plus", "radar_with_air", "radar_with_air_plus"],
@@ -515,182 +526,325 @@
     // ==========================================
     // 1. 往复式蒸汽机 (VTE)
     // 功率上限：冷战前约 30k 轴马力（再多轴并联振动和效率不可接受）
-    // 档位：5k, 10k, 15k, 20k, 25k, 30k（递增 5k，已是当时合理步长）
+    // 档位：5k 到 30k，共 4 档
     // ==========================================
     nm_wt_engine_vte: {
         id: "{base}_{level}",
+        parent: false,
         gfx: "flte_nm_test",
-        module_category: "nm_wt_engine_vte",
-        level: ["5k", "10k", "15k", "20k", "25k", "30k"],
+        gui_cacategory: "nm_wt_engine_vte",
+        module_category: "nm_wt_engine_{level}",
+        level: ["5k", "10k", "20k", "30k"],
         add_stats: {
             // 航速边际递减明显，30k 后基本无法再有效转化为航速
-            naval_speed: [ 8, 11, 13.5, 15.5, 17, 18 ],
-            build_cost_ic: [ 50, 75, 100, 125, 150, 175 ],
-            fuel_consumption: [ 1.5, 2.5, 4.0, 5.5, 7.0, 9.0 ]
+            naval_speed: [ 8, 11, 15.5, 18 ],
+            build_cost_ic: [ 50, 75, 125, 175 ],
+            fuel_consumption: [ 1.5, 2.5, 5.5, 9.0 ],
+            // 提升很小，受效率拖累
+            naval_range: [ 800, 1000, 1250, 1380 ]
         },
         multiply_stats: {
             // 可靠性恒定，兜底机制自动延展
-            reliability: [ 0.05 ],
+            reliability: 0.05,
+            // 结构简单，高功率段额外成本惩罚最小
+            build_cost_ic: [ 0, 0, 0.04, 0.08 ],
             // 高功率往复机振动大，航程轻微下降
-            naval_range: [ 0, 0, 0, -0.02, -0.04, -0.06 ]
-        }
+            naval_range: [ 0, 0, -0.02, -0.06 ]
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2 } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 5 }
     },
-
     // ==========================================
     // 2. 齿轮减速蒸汽轮机 (Geared Turbine)
     // 功率上限：冷战前约 240k 轴马力（4轴 × 60k 单轴上限）
-    // 档位：10k 到 240k，每档递增 10k，共 24 档
+    // 档位：10k 到 240k，共 15 档
     // ==========================================
     nm_cm_engine_geared_turbine: {
         id: "{base}_{level}",
+        parent: false,
         gfx: "flte_nm_test",
-        module_category: "nm_cm_engine_geared_turbine",
+        gui_cacategory: "nm_wt_engine_geared_turbine",
+        module_category: "nm_wt_engine_{level}",
         level: [
             "10k", "20k", "30k", "40k", "50k", "60k",
-            "70k", "80k", "90k", "100k", "110k", "120k",
-            "130k", "140k", "150k", "160k", "170k", "180k",
-            "190k", "200k", "210k", "220k", "230k", "240k"
+            "80k", "100k", "120k", "140k", "160k", "180k",
+            "200k", "220k", "240k"
         ],
         add_stats: {
             // 高马力阶段每 10k 只能换来约 1 节甚至更少
             naval_speed: [
                 12, 20, 26, 30, 33, 34,
-                35, 35.8, 36.5, 37, 37.5, 38,
-                38.4, 38.8, 39.2, 39.5, 39.8, 40,
-                40.2, 40.4, 40.6, 40.8, 41, 41.2
+                35.8, 37, 38, 38.8, 39.5, 40,
+                40.4, 40.8, 41.2
             ],
             // 齿轮箱和锅炉造价随功率加速上升
             build_cost_ic: [
                 120, 200, 280, 360, 460, 580,
-                700, 830, 970, 1120, 1280, 1450,
-                1630, 1820, 2020, 2230, 2450, 2680,
-                2920, 3170, 3430, 3700, 3980, 4270
+                830, 1120, 1450, 1820, 2230, 2680,
+                3170, 3700, 4270
             ],
             fuel_consumption: [
                 1.0, 2.0, 3.0, 4.2, 5.6, 7.2,
-                9.0, 11.0, 13.2, 15.6, 18.2, 21.0,
-                24.0, 27.2, 30.6, 34.2, 38.0, 42.0,
-                46.2, 50.6, 55.2, 60.0, 65.0, 70.2
+                11.0, 15.6, 21.0, 27.2, 34.2, 42.0,
+                50.6, 60.0, 70.2
+            ],
+            // 高功率段几乎不再增长，锅炉和轴系占空间
+            naval_range: [
+                1200, 1500, 1750, 1950, 2100, 2200,
+                2340, 2430, 2480, 2510, 2530, 2540,
+                2548, 2552, 2554
             ]
         },
         multiply_stats: {
             // 锅炉压力增大，高功率档位开始掉可靠性
             reliability: [
                 0, 0, 0, 0, 0, 0,
-                0, 0, 0, -0.02, -0.02, -0.04,
-                -0.04, -0.06, -0.06, -0.08, -0.08, -0.10,
-                -0.10, -0.12, -0.12, -0.14, -0.14, -0.16
+                0, -0.02, -0.04, -0.06, -0.08, -0.10,
+                -0.12, -0.14, -0.16
+            ],
+            // 齿轮箱和锅炉随功率加速变贵
+            build_cost_ic: [
+                0, 0, 0, 0.02, 0.04, 0.06,
+                0.10, 0.14, 0.18, 0.22, 0.26, 0.30,
+                0.34, 0.38, 0.42
             ],
             // 高功率下航程惩罚逐渐加重
             naval_range: [
                 0, 0, 0, -0.01, -0.03, -0.04,
-                -0.05, -0.07, -0.08, -0.09, -0.10, -0.11,
-                -0.11, -0.12, -0.13, -0.13, -0.14, -0.15,
-                -0.15, -0.16, -0.17, -0.17, -0.18, -0.19
+                -0.07, -0.09, -0.11, -0.12, -0.13, -0.15,
+                -0.16, -0.17, -0.19
             ]
-        }
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2 } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 5 }
     },
-
     // ==========================================
     // 3. 船用大型柴油机 (Marine Diesel)
     // 功率上限：冷战前约 50k 轴马力（受轴数和机舱空间限制，再高不现实）
-    // 档位：5k 到 50k，每档递增 5k，共 10 档
+    // 档位：5k 到 50k，共 5 档
     // 备注：柴油机单机功率高，但并联数量极少，总功率天花板低
     // ==========================================
     nm_cm_engine_diesel: {
         id: "{base}_{level}",
+        parent: false,
         gfx: "flte_nm_test",
-        module_category: "nm_cm_engine_diesel",
-        level: [
-            "5k", "10k", "15k", "20k", "25k",
-            "30k", "35k", "40k", "45k", "50k"
-        ],
+        gui_cacategory: "nm_wt_engine_diesel",
+        module_category: "nm_wt_engine_{level}",
+        level: ["10k", "20k", "30k", "40k", "50k"],
         add_stats: {
-            naval_speed: [
-                10, 14, 17, 19.5, 21.5,
-                23, 24.5, 25.5, 26.5, 27
-            ],
-            build_cost_ic: [
-                80, 120, 160, 200, 240,
-                280, 320, 370, 420, 480
-            ],
+            naval_speed: [ 14, 19.5, 23, 25.5, 27 ],
+            build_cost_ic: [ 120, 200, 280, 370, 480 ],
             // 柴油机油耗极低，增长平缓
-            fuel_consumption: [
-                0.6, 1.2, 1.8, 2.5, 3.4,
-                4.3, 5.3, 6.4, 7.6, 9.0
-            ]
+            fuel_consumption: [ 1.2, 2.5, 4.3, 6.4, 9.0 ],
+            // 省油优势
+            naval_range: [ 2400, 3300, 3850, 4200, 4420 ]
         },
         multiply_stats: {
-            // 航程加成随引擎规模增大而显著提升
-            naval_range: [
-                0.15, 0.2, 0.25, 0.3, 0.35,
-                0.4, 0.425, 0.45, 0.475, 0.5
-            ],
-            // 并联机组越多，震动和故障率越要命
-            reliability: [
-                0, -0.02, -0.04, -0.06, -0.08,
-                -0.10, -0.12, -0.14, -0.16, -0.18
-            ]
-        }
+            naval_range: [ 0.2, 0.3, 0.4, 0.45, 0.5 ],
+            build_cost_ic: [ 0.02, 0.06, 0.10, 0.14, 0.18 ],
+            reliability: [ -0.02, -0.06, -0.10, -0.14, -0.18 ]
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2 } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 5 }
     },
-
     // ==========================================
     // 4. 涡轮电力推进系统 (Turbo-Electric)
     // 功率上限：冷战前约 180k 轴马力（列克星敦级实际值，再高重量代价过大）
-    // 档位：10k 到 200k，每档递增 10k，共 20 档
+    // 档位：10k 到 200k，共 13 档
     // ==========================================
     nm_cm_engine_turbo_electric: {
         id: "{base}_{level}",
+        parent: false,
         gfx: "flte_nm_test",
-        module_category: "nm_cm_engine_turbo_electric",
+        gui_cacategory: "nm_wt_engine_turbo_electric",
+        module_category: "nm_wt_engine_{level}",
         level: [
             "10k", "20k", "30k", "40k", "50k", "60k",
-            "70k", "80k", "90k", "100k", "110k", "120k",
-            "130k", "140k", "150k", "160k", "170k", "180k",
-            "190k", "200k"
+            "80k", "100k", "120k", "140k", "160k",
+            "180k", "200k"
         ],
         add_stats: {
             // 电推系统因死重，同马力航速略逊于直接齿轮减速
             naval_speed: [
                 10, 18, 23.5, 27, 29.5, 31,
-                32.2, 33.2, 34, 34.6, 35.1, 35.5,
-                35.8, 36.1, 36.3, 36.5, 36.7, 36.8,
-                36.9, 37
+                33.2, 34.6, 35.5, 36.1, 36.5,
+                36.8, 37
             ],
             build_cost_ic: [
                 110, 190, 270, 350, 430, 510,
-                590, 680, 770, 870, 970, 1080,
-                1190, 1310, 1430, 1560, 1690, 1830,
-                2080, 2340
+                680, 870, 1080, 1310, 1560,
+                1830, 2340
             ],
             fuel_consumption: [
                 1.2, 2.2, 3.5, 5.0, 6.6, 8.4,
-                10.4, 12.6, 15.0, 17.6, 20.4, 23.4,
-                26.6, 30.0, 33.6, 37.4, 41.4, 45.6,
-                50, 54.6
+                12.6, 17.6, 23.4, 30.0, 37.4,
+                45.6, 54.6
+            ],
+            // 高于齿轮轮机但低于柴油机，电力设备占空间
+            naval_range: [
+                1400, 1750, 2050, 2300, 2500, 2660,
+                2890, 3030, 3120, 3175, 3210,
+                3230, 3250
             ]
         },
         multiply_stats: {
             // 抗沉性随舰体/机组级别增大，收益稳定
             max_strength: [
                 0.05, 0.06, 0.07, 0.08, 0.09, 0.10,
-                0.10, 0.10, 0.10, 0.10, 0.10, 0.10,
-                0.10, 0.10, 0.10, 0.10, 0.10, 0.10,
+                0.10, 0.10, 0.10, 0.10, 0.10,
                 0.10, 0.10
             ],
             // 恒定提供 10% 可靠性加成
-            reliability: [ 0.1 ],
-            // 恒定承受 5% 的自重死重惩罚
-            naval_speed: [ -0.05 ],
+            reliability: 0.1,
+            // 发电机、电动机和配电设备增加额外成本
+            build_cost_ic: [
+                0, 0, 0.02, 0.04, 0.06, 0.08,
+                0.12, 0.16, 0.20, 0.24, 0.28,
+                0.32, 0.36
+            ],
+            // 恒定承受 3% 的自重死重惩罚
+            naval_speed: -0.03,
             // 电力设备占空间，高功率下航程轻微下降
             naval_range: [
                 0, 0, 0, -0.02, -0.03, -0.05,
-                -0.06, -0.08, -0.10, -0.11, -0.12, -0.13,
-                -0.14, -0.14, -0.15, -0.16, -0.17, -0.18,
+                -0.08, -0.11, -0.13, -0.14, -0.16,
                 -0.18, -0.19
             ]
+        },
+        can_convert_from: { module_category: "this", convert_cost_ic: { base: "build_cost_ic", factor: 1.2 } },
+        dismantle_cost_ic: { base: "build_cost_ic", factor: 5 }
+    },
+    ///////////////////////////////////
+    ///////////// 巡航 ////////////////
+    //////////////////////////////////
+    nm_cm_cruising_range: {
+        id: "{base}_{level}",
+        parent: false,
+        gfx: "flte_nm_test",
+        module_category: "nm_cm_cruising_range",
+        level: 7,
+        multiply_stats: {
+            naval_range: [ -0.5, -0.3, -0.1, 0, 0.1, 0.3, 0.5 ],
+            build_cost_ic: [ -0.03, 0, 0.02, 0.04, 0.07, 0.1, 0.15 ],
+            reliability: [ 0.1, 0.05, 0.02, 0, -0.02, -0.05, -0.01 ]
         }
-    }
+    },
+    ///////////////////////////////////
+    ///////////// 船体 ////////////////
+    //////////////////////////////////
+    nm_wt_hull_test: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_hull_test"
+    },
+    // 补充船体的百分比加成
+    // nm_wt_hull_designer_early: {}
+    ///////////////////////////////////
+    ///////////// 类别 ////////////////
+    //////////////////////////////////
+    nm_wt_type_hull_light_dd: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_light",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_light_ff: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_light",
+        multiply_stats: {
+            lg_attack: -0.2,
+			lg_armor_piercing: -0.1,
+			anti_air_attack: -0.15,
+    	    max_strength: -0.3,
+			naval_speed: -0.4,
+        	surface_visibility: -0.1,
+			torpedo_attack: -0.8,
+			naval_range: -0.3,
+        	build_cost_ic: -0.3
+        },
+        forbid_module_categorie: [ "nm_wt_dd_main_gun_3", "nm_wt_dd_main_gun_4" ],
+        manpower: -50,
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_light_cruiser_cl: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_light_cruiser",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_light_cruiser_ca: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_light_cruiser",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_large_cruiser_cb: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_large_cruiser",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_large_cruiser_cs: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_large_cruiser_hull",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_heavy_bb: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_heavy",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_heavy_bc: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_heavy",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_carrier_cv: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_carrier",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_carrier_cvl: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_carrier",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_carrier_cve: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_carrier",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_civilian_none: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_civilian",
+        dismantle_cost_ic: 999999
+    },
+    nm_wt_type_hull_civilian_cve: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_type_hull_civilian",
+        dismantle_cost_ic: 999999
+    },
+    //////////////////////////////////
+    ///////////// 角色 ////////////////
+    //////////////////////////////////
+    nm_wt_role_hull_light_dd_ddl: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_role_hull_light_dd",
+        dismantle_cost_ic: 999999
+    },
+    //////////////////////////////////
+    ///////////// 改造 ////////////////
+    //////////////////////////////////
+    nm_wt_modification: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_modification"
+    },
+    nm_wt_modification_hull_heavy: {
+        gfx: "flte_nm_test",
+        module_category: "nm_wt_modification_hull_heavy"
+    },
+    //////////////////////////////////
+    ///////////// 口径 ////////////////
+    //////////////////////////////////
+    nm_wt_caliber
+    //////////////////////////////////
+    ///////////// 弹种 ////////////////
+    //////////////////////////////////
 }
 //   nm_wt_armor_scheme_incremental: {
 //        module_category: "nm_wt_armor_scheme",

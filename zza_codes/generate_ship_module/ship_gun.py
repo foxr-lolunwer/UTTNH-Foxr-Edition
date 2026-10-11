@@ -518,7 +518,8 @@ def batch_export_modules(json5_file_paths, output_folder):
 
 if __name__ == "__main__":
     INPUT_JSON5_FILES = [
-        "fixed_slot.json5",
+        "guns.json5",
+        # "fixed_slot.json5",
     ]
     OUTPUT_FOLDER = "out"
     batch_export_modules(INPUT_JSON5_FILES, OUTPUT_FOLDER)

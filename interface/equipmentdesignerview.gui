@@ -207,6 +207,14 @@ guiTypes = {
 			@module_slot_line_4_y = 458
 			# Position used to check if module is in top or bottom row 
 			# to anchor tooltip so it doesnt cover the highlight effect in gui
+			#################################
+			# c00 c01 c02 c03 c04 c05 c06 c07
+			# c08 c09                 c10 c11
+			# f14                         f10
+			# f15                         f11
+			# f12 f13                 f08 f09
+			# f00 f01 f02 f03 f04 f05 f06 f07
+			#################################
 			positionType = { name = "ypos_module_row_0" position = { x = 0 y = 0 } }
 			positionType = { name = "pos_custom_module_slot_window_0" 	position = { x = @module_slot_x_1 y= @module_slot_line_1_y } }
 			positionType = { name = "pos_custom_module_slot_window_1" 	position = { x = @module_slot_x_2 y= @module_slot_line_1_y } }
@@ -229,12 +237,12 @@ guiTypes = {
 			positionType = { name = "pos_fixed_module_slot_window_5" 	position = { x = @module_slot_x_6 y= @module_slot_line_4_y } }
 			positionType = { name = "pos_fixed_module_slot_window_6" 	position = { x = @module_slot_x_7 y= @module_slot_line_4_y } }
 			positionType = { name = "pos_fixed_module_slot_window_7" 	position = { x = @module_slot_x_8 y= @module_slot_line_4_y } }
-			positionType = { name = "pos_fixed_module_slot_window_8" 	position = { x = @module_slot_x_1 y= @module_slot_line_3_y } }
-			positionType = { name = "pos_fixed_module_slot_window_9" 	position = { x = @module_slot_x_2 y= @module_slot_line_3_y } }
-			positionType = { name = "pos_fixed_module_slot_window_10" 	position = { x = @module_slot_x_7 y= @module_slot_line_3_y } }
-			positionType = { name = "pos_fixed_module_slot_window_11" 	position = { x = @module_slot_x_8 y= @module_slot_line_3_y } }
-			positionType = { name = "pos_fixed_module_slot_window_12" 	position = { x = @module_slot_x_8 y= @module_slot_line_mid_1_y } }
-			positionType = { name = "pos_fixed_module_slot_window_13" 	position = { x = @module_slot_x_8 y= @module_slot_line_mid_2_y } }
+			positionType = { name = "pos_fixed_module_slot_window_8" 	position = { x = @module_slot_x_7 y= @module_slot_line_3_y } }
+			positionType = { name = "pos_fixed_module_slot_window_9" 	position = { x = @module_slot_x_8 y= @module_slot_line_3_y } }
+			positionType = { name = "pos_fixed_module_slot_window_10" 	position = { x = @module_slot_x_8 y= @module_slot_line_mid_1_y } }
+			positionType = { name = "pos_fixed_module_slot_window_11" 	position = { x = @module_slot_x_8 y= @module_slot_line_mid_2_y } }
+			positionType = { name = "pos_fixed_module_slot_window_12" 	position = { x = @module_slot_x_1 y= @module_slot_line_3_y } }
+			positionType = { name = "pos_fixed_module_slot_window_13" 	position = { x = @module_slot_x_2 y= @module_slot_line_3_y } }
 			positionType = { name = "pos_fixed_module_slot_window_14" 	position = { x = @module_slot_x_1 y= @module_slot_line_mid_1_y } }
 			positionType = { name = "pos_fixed_module_slot_window_15" 	position = { x = @module_slot_x_1 y= @module_slot_line_mid_2_y } }
 		}

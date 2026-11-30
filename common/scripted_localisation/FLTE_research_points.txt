@@ -1,0 +1,58 @@
+defined_text = {
+	name = FLTE_GetResearchPointsTooltip
+	text = {
+		trigger = { check_variable = { FLTE_current_tech_level > 6 } }
+		localization_key = FLTE_research_points_max_tt
+	}
+	text = {
+		trigger = { check_variable = { FLTE_tech_point_award = 0 } }
+		localization_key = FLTE_research_points_none_tt
+	}
+	text = {
+		trigger = { check_variable = { FLTE_tech_tier_gap > 0 } }
+		localization_key = FLTE_research_points_reduced_tt
+	}
+	text = {
+		localization_key = FLTE_research_points_full_tt
+	}
+}
+
+defined_text = {
+	name = FLTE_GetResearchPointsDomain
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 1 } }
+		localization_key = FLTE_LOCT_tier_ordn
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 2 } }
+		localization_key = FLTE_LOCT_tier_vehc
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 3 } }
+		localization_key = FLTE_LOCT_tier_air
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 4 } }
+		localization_key = FLTE_LOCT_tier_naval
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 5 } }
+		localization_key = FLTE_LOCT_tier_prod
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 6 } }
+		localization_key = FLTE_LOCT_tier_infr
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 7 } }
+		localization_key = FLTE_LOCT_tier_elec
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 8 } }
+		localization_key = FLTE_LOCT_tier_spac
+	}
+	text = {
+		trigger = { check_variable = { FLTE_research_preview_domain = 9 } }
+		localization_key = FLTE_LOCT_tier_nuclear
+	}
+}

@@ -35,6 +35,11 @@ technologies = {
     @Tier7_1 = 26  @Tier7_2 = 28  @Tier7_mid = 27
 
     tech_support = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             support_equipment_1
         }
@@ -114,6 +119,9 @@ technologies = {
                     }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -146,6 +154,11 @@ technologies = {
         }
     }
     tech_engineers2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         engineer = {
             entrenchment = 0.50
@@ -203,6 +216,11 @@ technologies = {
         }
     }
     tech_engineers3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         engineer = {
             entrenchment = 0.50
@@ -286,6 +304,11 @@ technologies = {
         }
     }
     tech_engineers4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         engineer = {
             entrenchment = 0.50
@@ -365,6 +388,11 @@ technologies = {
         }
     }
     tech_engineers5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         engineer = {
             entrenchment = 0.50
@@ -434,6 +462,11 @@ technologies = {
         }
     }
     tech_engineers6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         engineer = {
             entrenchment = 0.50
@@ -499,6 +532,11 @@ technologies = {
         }
     }
     tech_engineers7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         engineer = {
             entrenchment = 0.50
@@ -564,6 +602,11 @@ technologies = {
         }
     }
     tech_recon = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_subunits = {
             recon
             mot_recon
@@ -612,6 +655,11 @@ technologies = {
         }
     }
     tech_recon2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         helicopter_recon = {
             recon = 1
@@ -649,6 +697,11 @@ technologies = {
         }
     }
     tech_recon3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         helicopter_recon = {
             recon = 1
@@ -689,6 +742,11 @@ technologies = {
         }
     }
     tech_recon4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         helicopter_recon = {
             recon = 2
@@ -726,6 +784,11 @@ technologies = {
         }
     }
     tech_recon5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         helicopter_recon = {
             recon = 2
@@ -755,6 +818,11 @@ technologies = {
         }
     }
     tech_recon6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         helicopter_recon = {
             recon = 2
@@ -784,6 +852,11 @@ technologies = {
         }
     }
     tech_recon7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         helicopter_recon = {
             recon = 2
@@ -855,6 +928,9 @@ technologies = {
                     }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -901,6 +977,11 @@ technologies = {
         }
     }
     tech_military_police2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         military_police = {
             suppression_factor = 0.1
@@ -933,6 +1014,11 @@ technologies = {
         }
     }
     tech_military_police3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         military_police = {
             suppression_factor = 0.1
@@ -965,6 +1051,11 @@ technologies = {
         }
     }
     tech_military_police4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         military_police = {
             suppression_factor = 0.1
@@ -997,6 +1088,11 @@ technologies = {
         }
     }
     tech_military_police5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         military_police = {
             suppression_factor = 0.1
@@ -1031,6 +1127,11 @@ technologies = {
         }
     }
     tech_military_police6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         military_police = {
             suppression_factor = 0.1
@@ -1065,6 +1166,11 @@ technologies = {
         }
     }
     tech_military_police7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         military_police = {
             suppression_factor = 0.1
@@ -1126,7 +1232,10 @@ technologies = {
 					support = { hq_maintenance = 0 }
 				}
 			}
-		}
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         special_project_specialization = { specialization_land }
 
         categories = {
@@ -1150,6 +1259,11 @@ technologies = {
         }
     }
     tech_maintenance_company2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         maintenance_company = {
             reliability_factor = 0.05
@@ -1193,6 +1307,11 @@ technologies = {
         }
     }
     tech_maintenance_company3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         maintenance_company = {
             reliability_factor = 0.05
@@ -1242,6 +1361,11 @@ technologies = {
         }
     }
     tech_maintenance_company4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         maintenance_company = {
             reliability_factor = 0.05
@@ -1281,6 +1405,11 @@ technologies = {
         }
     }
     tech_maintenance_company5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         maintenance_company = {
             reliability_factor = 0.05
@@ -1312,6 +1441,11 @@ technologies = {
         }
     }
     tech_maintenance_company6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         maintenance_company = {
             reliability_factor = 0.05
@@ -1343,6 +1477,11 @@ technologies = {
         }
     }
     tech_maintenance_company7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         maintenance_company = {
             reliability_factor = 0.05
@@ -1406,6 +1545,9 @@ technologies = {
                     }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1432,6 +1574,11 @@ technologies = {
         }
     }
     tech_field_hospital2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         field_hospital = {
             casualty_trickleback = 0.10
@@ -1476,6 +1623,11 @@ technologies = {
         }
     }
     tech_field_hospital3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         field_hospital = {
             casualty_trickleback = 0.1
@@ -1529,6 +1681,11 @@ technologies = {
         }
     }
     tech_field_hospital4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         field_hospital = {
             casualty_trickleback = 0.1
@@ -1573,6 +1730,11 @@ technologies = {
         }
     }
     tech_field_hospital5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         field_hospital = {
             casualty_trickleback = 0.03
@@ -1604,6 +1766,11 @@ technologies = {
         }
     }
     tech_field_hospital6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         field_hospital = {
             casualty_trickleback = 0.03
@@ -1635,6 +1802,11 @@ technologies = {
         }
     }
     tech_field_hospital7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         field_hospital = {
             casualty_trickleback = 0.03
@@ -1707,7 +1879,10 @@ technologies = {
 					support = { hq_logistics = 0 }
 				}
 			}
-		}
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         special_project_specialization = { specialization_land }
 
         categories = {
@@ -1737,6 +1912,11 @@ technologies = {
         }
     }
     tech_logistics_company2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         logistics_company = {
             supply_consumption_factor = -0.1
@@ -1780,6 +1960,11 @@ technologies = {
         }
     }
     tech_logistics_company3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         logistics_company = {
             supply_consumption_factor = -0.1
@@ -1823,6 +2008,11 @@ technologies = {
         }
     }
     tech_logistics_company4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         logistics_company = {
             supply_consumption_factor = -0.1
@@ -1862,6 +2052,11 @@ technologies = {
         }
     }
     tech_logistics_company5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         logistics_company = {
             supply_consumption_factor = -0.05
@@ -1893,6 +2088,11 @@ technologies = {
         }
     }
     tech_logistics_company6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         logistics_company = {
             supply_consumption_factor = -0.05
@@ -1924,6 +2124,11 @@ technologies = {
         }
     }
     tech_logistics_company7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         logistics_company = {
             supply_consumption_factor = -0.05
@@ -1955,6 +2160,11 @@ technologies = {
         }
     }
     tech_signal_company = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_subunits = {
             signal_company
         }
@@ -1990,6 +2200,11 @@ technologies = {
         }
     }
     tech_signal_company2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         signal_company = {
             initiative = 0.12
@@ -2032,6 +2247,11 @@ technologies = {
         }
     }
     tech_signal_company3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         signal_company = {
             initiative = 0.12
@@ -2074,6 +2294,11 @@ technologies = {
         }
     }
     tech_signal_company4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         signal_company = {
             initiative = 0.12
@@ -2116,6 +2341,11 @@ technologies = {
         }
     }
     tech_signal_company5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         signal_company = {
             initiative = 0.12
@@ -2150,6 +2380,11 @@ technologies = {
         }
     }
     tech_signal_company6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         signal_company = {
             initiative = 0.12
@@ -2184,6 +2419,11 @@ technologies = {
         }
     }
     tech_signal_company7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         signal_company = {
             initiative = 0.12
@@ -2220,11 +2460,6 @@ technologies = {
     
     paratroopers = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = paratrooper
-            }
-        }
 
         enable_subunits = {
             paratrooper
@@ -2241,23 +2476,33 @@ technologies = {
         dependencies = { FLTE_tech_tier_ordn_1 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                load_oob = "unlock_paratroopers"
-            }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
-            IF = {
+            if = {
                 limit = {
-                    has_dlc = "Gotterdammerung"
+                    NOT = {
+                        has_template_containing_unit = paratrooper
+                    }
                 }
-                custom_effect_tooltip = {
-                    localization_key = SP_UNLOCK_RAID
-                    RAID_TYPE = raid_type_mine_sabotage_raid
+                hidden_effect = {
+                    load_oob = "unlock_paratroopers"
                 }
-                custom_effect_tooltip = {
-                    localization_key = SP_UNLOCK_RAID
-                    RAID_TYPE = raid_type_pathfinder_raid
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+                IF = {
+                    limit = {
+                        has_dlc = "Gotterdammerung"
+                    }
+                    custom_effect_tooltip = {
+                        localization_key = SP_UNLOCK_RAID
+                        RAID_TYPE = raid_type_mine_sabotage_raid
+                    }
+                    custom_effect_tooltip = {
+                        localization_key = SP_UNLOCK_RAID
+                        RAID_TYPE = raid_type_pathfinder_raid
+                    }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2296,6 +2541,11 @@ technologies = {
         }
     }
     paratroopers2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         paratrooper = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2333,6 +2583,11 @@ technologies = {
         }
     }
     paratroopers3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         paratrooper = {
             max_organisation = 5
@@ -2366,6 +2621,11 @@ technologies = {
         }
     }
     paratroopers4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         paratrooper = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2399,6 +2659,11 @@ technologies = {
         }
     }
     paratroopers5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         paratrooper = {
             max_organisation = 5
@@ -2432,6 +2697,11 @@ technologies = {
         }
     }
     paratroopers6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         paratrooper = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2465,6 +2735,11 @@ technologies = {
         }
     }
     paratroopers7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         paratrooper = {
             max_organisation = 5
@@ -2498,11 +2773,6 @@ technologies = {
     }
     marines = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = marine
-            }
-        }
 
         enable_subunits = {
             marine
@@ -2515,10 +2785,20 @@ technologies = {
         dependencies = { FLTE_tech_tier_ordn_1 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                load_oob = "unlock_marines"
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = marine
+                    }
+                }
+                hidden_effect = {
+                    load_oob = "unlock_marines"
+                }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2543,6 +2823,11 @@ technologies = {
         }
     }
     marines2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         marine = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2572,6 +2857,11 @@ technologies = {
         }
     }
     marines3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         marine = {
             max_organisation = 5
@@ -2601,6 +2891,11 @@ technologies = {
         }
     }
     marines4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         marine = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2630,6 +2925,11 @@ technologies = {
         }
     }
     marines5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         marine = {
             max_organisation = 5
@@ -2659,6 +2959,11 @@ technologies = {
         }
     }
     marines6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         marine = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2688,6 +2993,11 @@ technologies = {
         }
     }
     marines7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         marine = {
             max_organisation = 5
@@ -2717,11 +3027,6 @@ technologies = {
     }
     tech_mountaineers = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = mountaineers
-            }
-        }
 
         enable_subunits = {
             mountaineers
@@ -2734,10 +3039,20 @@ technologies = {
         dependencies = { FLTE_tech_tier_ordn_1 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                load_oob = "unlock_mountineers"
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = mountaineers
+                    }
+                }
+                hidden_effect = {
+                    load_oob = "unlock_mountineers"
+                }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2751,6 +3066,11 @@ technologies = {
         }
     }
     tech_mountaineers2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         mountaineers = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2773,6 +3093,11 @@ technologies = {
         }
     }
     tech_mountaineers3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         mountaineers = {
             max_organisation = 5
@@ -2795,6 +3120,11 @@ technologies = {
         }
     }
     tech_mountaineers4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         mountaineers = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2817,6 +3147,11 @@ technologies = {
         }
     }
     tech_mountaineers5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         mountaineers = {
             max_organisation = 5
@@ -2839,6 +3174,11 @@ technologies = {
         }
     }
     tech_mountaineers6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         mountaineers = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2861,6 +3201,11 @@ technologies = {
         }
     }
     tech_mountaineers7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         mountaineers = {
             max_organisation = 5
@@ -2883,11 +3228,6 @@ technologies = {
     }
     rangers_tech = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = ranger_battalion
-            }
-        }
 
         enable_subunits = {
             ranger_battalion
@@ -2903,10 +3243,20 @@ technologies = {
             has_dlc = "No Compromise, No Surrender"
         }
         on_research_complete = {
-            hidden_effect = {
-                load_oob = "unlock_rangers"
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = ranger_battalion
+                    }
+                }
+                hidden_effect = {
+                    load_oob = "unlock_rangers"
+                }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2936,6 +3286,11 @@ technologies = {
         }
     }
     rangers_tech2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         ranger_battalion = {
             max_organisation = 5
             soft_attack = 0.05
@@ -2958,6 +3313,11 @@ technologies = {
         }
     }
     rangers_tech3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         ranger_battalion = {
             max_organisation = 5
@@ -2980,6 +3340,11 @@ technologies = {
         }
     }
     rangers_tech4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         ranger_battalion = {
             max_organisation = 5
@@ -3002,6 +3367,11 @@ technologies = {
         }
     }
     rangers_tech5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         ranger_battalion = {
             max_organisation = 5
@@ -3024,6 +3394,11 @@ technologies = {
         }
     }
     rangers_tech6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         ranger_battalion = {
             max_organisation = 5
@@ -3046,6 +3421,11 @@ technologies = {
         }
     }
     rangers_tech7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         ranger_battalion = {
             max_organisation = 5
@@ -3067,6 +3447,11 @@ technologies = {
         }
     }
     tech_special_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_special_forces = {
             acclimatization_hot_climate_gain_factor = 0.05
             acclimatization_cold_climate_gain_factor = 0.05
@@ -3097,6 +3482,11 @@ technologies = {
         }
     }
     advanced_special_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         xor = {
             improved_special_forces
@@ -3126,6 +3516,11 @@ technologies = {
         }
     }
     improved_special_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         xor = {
             advanced_special_forces
@@ -3151,6 +3546,11 @@ technologies = {
         }
     }
     extreme_environment_training = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         special_forces_no_supply_grace = 24
         special_forces_training_time_factor = 0.1
@@ -3178,6 +3578,11 @@ technologies = {
         }
     }
     survival_training = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         special_forces_out_of_supply_factor = -0.1
 
@@ -3204,6 +3609,11 @@ technologies = {
         }
     }
     elite_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         special_forces_no_supply_grace = 48
 
@@ -3230,6 +3640,11 @@ technologies = {
         }
     }
     coldadvanced_special_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         xor = {
             coldimproved_special_forces
@@ -3259,6 +3674,11 @@ technologies = {
         }
     }
     coldimproved_special_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         xor = {
             coldadvanced_special_forces
@@ -3283,6 +3703,11 @@ technologies = {
         }
     }
     coldextreme_environment_training = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         special_forces_no_supply_grace = 48
         special_forces_training_time_factor = 0.1
@@ -3310,6 +3735,11 @@ technologies = {
         }
     }
     coldsurvival_training = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         special_forces_out_of_supply_factor = -0.1
 
@@ -3335,6 +3765,11 @@ technologies = {
         }
     }
     coldelite_forces = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         special_forces_no_supply_grace = 24
 

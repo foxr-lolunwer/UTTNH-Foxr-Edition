@@ -37,20 +37,24 @@ FLTE_EFFECT_init_world_buildings = {
 	# }
 }
 FLTE_EFFECT_init_start_tech = {
+	set_country_flag = FLTE_FLAG_initializing_start_tech
 	if = { # 初始工厂数量大于4的国家获得工业建设能力和科技映射判断
 		limit = { num_of_owned_factories > 4 }
 		if = { limit = { NOT = { has_tech = capacity_industrial_construction } }
 			set_technology = { popup = no capacity_industrial_construction = 1 } }
 		FLTE_EFFECT_set_flte_tech_from_vanilla = yes
 	}
+	FLTE_EFFECT_ensure_country_research_points = yes
 	FLTE_EFFECT_init_tech_tier = yes
-	if = {
-		limit = { has_game_rule = {
-			rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-			option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-		} }
-		FLTE_EFFECT_init_unlock_tech_tier = yes
-	}
+	FLTE_EFFECT_update_all_research_levels = yes
+	# if = {
+		# limit = { has_game_rule = {
+			# rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+			# option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+		# } }
+		# FLTE_EFFECT_init_unlock_tech_tier = yes
+	# }
+	clr_country_flag = FLTE_FLAG_initializing_start_tech
 }
 FLTE_EFFECT_set_flte_tech_from_vanilla = {
 	# if = { limit = { has_tech = fuel_silos NOT = { has_tech = capacity_industrial_construction } }
@@ -157,7 +161,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 			has_tech = infantry_weapons
 			# 其他T1起始科技不计入
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_1 }
 	if = { limit = { OR = {
 			has_tech = support_weapons2
 			has_tech = infantry_weapons2
@@ -165,7 +169,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 
 			has_tech = tech_support
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_2 }
 	if = { limit = { OR = {
 			has_tech = support_weapons4
 			has_tech = improved_infantry_weapons_2
@@ -175,7 +179,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 			has_tech = artillery1
 			has_tech = antitank1
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_3 }
 	if = { limit = { OR = {
 			has_tech = support_weapons6
 			has_tech = advanced_infantry_weapons2
@@ -187,7 +191,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 			has_tech = rocket_artillery
 			has_tech = antitank3
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_4 }
 	if = { limit = { OR = {
 			has_tech = support_weapons7
 			has_tech = infantry_cw2
@@ -199,7 +203,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 			has_tech = rocket_artillery3
 			has_tech = antitank5
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_5 }
 	if = { limit = { OR = {
 			has_tech = support_weapons8
 			has_tech = infantry_cw4
@@ -212,7 +216,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 			has_tech = rocket_artillery5
 			has_tech = antitank7
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_6 }
 	if = { limit = { OR = {
 			has_tech = support_weapons9
 			has_tech = infantry_cw5
@@ -225,7 +229,7 @@ FLTE_EFFECT_init_tech_tier_ordn = {
 			has_tech = rocket_artillery7
 			has_tech = antitank9
 		} }
-		set_technology = { popup = no FLTE_tech_tier_ordn_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_ordn min = global.FLTE_tech_threshold_ordn_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_vehc = {
@@ -234,7 +238,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 			has_tech = tech_trucks
 			has_tech = basic_train
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_1 }
 	if = { limit = { OR = {
 			has_tech = motorised_infantry
 			has_tech = armored_car2
@@ -243,7 +247,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 
 			has_tech = gwtank_chassis
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_2 }
 	if = { limit = { OR = {
 			has_tech = mechanised_infantry
 			has_tech = armored_car3
@@ -256,7 +260,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 			has_tech = basic_medium_tank_chassis
 			has_tech = basic_heavy_tank_chassis
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_3 }
 	if = { limit = { OR = {
 			has_tech = motorised_infantry2
 			has_tech = amphibious_mechanized_infantry_2
@@ -272,7 +276,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 			has_tech = advanced_heavy_tank_chassis
 			has_tech = super_heavy_tank_chassis
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_4 }
 	if = { limit = { OR = {
 			has_tech = motorised_infantry3
 			has_tech = amphibious_mechanized_infantry_4
@@ -286,7 +290,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 			has_tech = main_battle_tank_chassis_2
 			has_tech = cw_heavy_tank_chassis
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_5 }
 	if = { limit = { OR = {
 			has_tech = motorised_infantry4
 			has_tech = amphibious_mechanized_infantry_6
@@ -300,7 +304,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 			has_tech = main_battle_tank_chassis_4
 			has_tech = cw_heavy_tank_chassis_2
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_6 }
 	if = { limit = { OR = {
 			has_tech = amphibious_mechanized_infantry_7
 			has_tech = mechanised_infantry8
@@ -311,7 +315,7 @@ FLTE_EFFECT_init_tech_tier_vehc = {
 			has_tech = modern_light_tank_5
 			has_tech = main_battle_tank_chassis_6
 		} }
-		set_technology = { popup = no FLTE_tech_tier_vehc_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_vehc min = global.FLTE_tech_threshold_vehc_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_air = {
@@ -322,7 +326,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			# 运输机与中型飞机相关
 			# 其他T1起始科技不计入
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_1 }
 	if = { limit = { OR = {
 			has_tech = basic_small_airframe
 			has_tech = basic_medium_airframe
@@ -335,7 +339,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			has_tech = engines_2
 			has_tech = range_improvements
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_2 }
 	if = { limit = { OR = {
 			has_tech = improved_small_airframe
 			has_tech = improved_medium_airframe
@@ -345,7 +349,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			has_tech = air_torpedoe_3
 			has_tech = engines_3
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_3 }
 	if = { limit = { OR = {
 			has_tech = advanced_small_airframe
 			has_tech = advanced_medium_airframe
@@ -356,7 +360,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			has_tech = sp_centrifugal_jet_tech
 			has_tech = range_improvements2
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_4 }
 	if = { limit = { OR = {
 			has_tech = modern_small_airframe_2
 			has_tech = modern_medium_airframe_1
@@ -365,7 +369,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			has_tech = aa_cannon_5
 			has_tech = advanced_turbojet_engine
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_5 }
 	if = { limit = { OR = {
 			has_tech = modern_small_airframe_4
 			has_tech = modern_medium_airframe_3
@@ -377,7 +381,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			has_tech = turbofan_engine
 			has_tech = range_improvements3
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_6 }
 	if = { limit = { OR = {
 			has_tech = modern_small_airframe_6
 			has_tech = modern_medium_airframe_4
@@ -386,7 +390,7 @@ FLTE_EFFECT_init_tech_tier_air = {
 			has_tech = autocannon2
 			has_tech = modern_turbofan_engine
 		} }
-		set_technology = { popup = no FLTE_tech_tier_air_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_air min = global.FLTE_tech_threshold_air_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_naval = {
@@ -397,7 +401,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 
 			has_tech = mtg_transport
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_1 }
 	if = { limit = { OR = {
 			has_tech = basic_ship_hull_light
 			has_tech = basic_depth_charges
@@ -412,7 +416,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 			has_tech = basic_heavy_shell
 			has_tech = magnetic_detonator
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_2 }
 	if = { limit = { OR = {
 			has_tech = improved_ship_hull_light
 			has_tech = advanced_depth_charges
@@ -429,7 +433,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 			has_tech = homing_torpedo
 			has_tech = mtg_landing_craft
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_3 }
 	if = { limit = { OR = {
 			has_tech = ship_hull_light_5
 			has_tech = modern_depth_charges
@@ -448,7 +452,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 			has_tech = ship_torpedo_launcher_5
 			has_tech = mtg_tank_landing_craft
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_4 }
 	if = { limit = { OR = {
 			has_tech = ship_hull_light_6
 			has_tech = depth_charges_5
@@ -464,7 +468,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 			has_tech = ship_heavy_ASM_battery_1
 			has_tech = ship_torpedo_launcher_6
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_5 }
 	if = { limit = { OR = {
 			has_tech = ship_hull_light_8
 			has_tech = depth_charges_7
@@ -480,7 +484,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 			has_tech = ship_heavy_ASM_battery_3
 			has_tech = ship_torpedo_launcher_8
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_6 }
 	if = { limit = { OR = {
 			has_tech = ship_hull_light_10
 			has_tech = depth_charges_9
@@ -496,7 +500,7 @@ FLTE_EFFECT_init_tech_tier_naval = {
 			has_tech = ship_heavy_ASM_battery_5
 			has_tech = ship_torpedo_launcher_10
 		} }
-		set_technology = { popup = no FLTE_tech_tier_naval_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_naval min = global.FLTE_tech_threshold_naval_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_prod = {
@@ -504,44 +508,44 @@ FLTE_EFFECT_init_tech_tier_prod = {
 			has_tech = improved_machine_tools_1
 			has_tech = equipment_production_1
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_1 }
 	if = { limit = { OR = {
 			has_tech = improved_machine_tools_3
 			has_tech = equipment_production_3
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_2 }
 	if = { limit = { OR = {
 			has_tech = improved_machine_tools_5
 			has_tech = equipment_production_5
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_3 }
 	if = { limit = { OR = {
 			has_tech = improved_machine_tools_7
 			has_tech = equipment_production_7
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_4 }
 	if = { limit = { OR = {
 			has_tech = improved_machine_tools_9
 			has_tech = equipment_production_9
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_5 }
 	if = { limit = { OR = {
 			has_tech = improved_machine_tools_11
 			has_tech = equipment_production_11
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_6 }
 	if = { limit = { OR = {
 			has_tech = improved_machine_tools_13
 			has_tech = equipment_production_13
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_infr = {
 	if = { limit = { OR = {
 			has_tech = capacity_industrial_construction
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_1 }
 	if = { limit = { OR = {
 			has_tech = dispersed_industry_2
 			has_tech = concentrated_industry_2
@@ -550,7 +554,7 @@ FLTE_EFFECT_init_tech_tier_infr = {
 			has_tech = coal_energy_1
 			has_tech = excavation_2
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_2 }
 	if = { limit = { OR = {
 			has_tech = dispersed_industry_4
 			has_tech = concentrated_industry_4
@@ -566,7 +570,7 @@ FLTE_EFFECT_init_tech_tier_infr = {
 			has_tech = resource_expansion_rubber_2
 			has_tech = resource_expansion_coal_2
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_3 }
 	if = { limit = { OR = {
 			has_tech = dispersed_industry_6
 			has_tech = concentrated_industry_6
@@ -582,7 +586,7 @@ FLTE_EFFECT_init_tech_tier_infr = {
 			has_tech = resource_expansion_rubber_3
 			has_tech = resource_expansion_coal_3
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_4 }
 	if = { limit = { OR = {
 			has_tech = dispersed_industry_8
 			has_tech = concentrated_industry_8
@@ -598,7 +602,7 @@ FLTE_EFFECT_init_tech_tier_infr = {
 			has_tech = resource_expansion_rubber_4
 			has_tech = resource_expansion_coal_4
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_5 }
 	if = { limit = { OR = {
 			has_tech = dispersed_industry_10
 			has_tech = concentrated_industry_10
@@ -613,7 +617,7 @@ FLTE_EFFECT_init_tech_tier_infr = {
 			has_tech = resource_expansion_rubber_5
 			has_tech = resource_expansion_coal_5
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_6 }
 	if = { limit = { OR = {
 			has_tech = dispersed_industry_12
 			has_tech = concentrated_industry_12
@@ -628,117 +632,117 @@ FLTE_EFFECT_init_tech_tier_infr = {
 			has_tech = resource_expansion_rubber_6
 			has_tech = resource_expansion_coal_6
 		} }
-		set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_elec = {
 	if = { limit = { OR = {
 			has_tech = electronic_mechanical_engineering
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_1 }
 	if = { limit = { OR = {
 			has_tech = improved_radio
 			has_tech = cavity_magnatron
 			has_tech = computing_machine
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_2 }
 	if = { limit = { OR = {
 			has_tech = advanced_radio
 			has_tech = centimetric_radar
 			has_tech = improved_computing_machine
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_3 }
 	if = { limit = { OR = {
 			has_tech = radio55
 			has_tech = monopulse_radar
 			has_tech = improved_vacuum_computer
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_4 }
 	if = { limit = { OR = {
 			has_tech = radio65
 			has_tech = over_the_horizon_radar
 			has_tech = basic_transistor_computer
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_5 }
 	if = { limit = { OR = {
 			has_tech = radio75
 			has_tech = pesa
 			has_tech = comp65
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_6 }
 	if = { limit = { OR = {
 			has_tech = radio90
 			has_tech = aesa
 			has_tech = comp80
 		} }
-		set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_spac = {
 	if = { limit = { OR = {
 			has_tech = experimental_rockets
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_1 }
 	if = { limit = { OR = {
 			has_tech = sp_rockets_dual_chamber_rocket_engine_1
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_2 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_2 }
 	if = { limit = { OR = {
 			has_tech = sp_rockets_dual_chamber_rocket_engine_2
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_3 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_3 }
 	if = { limit = { OR = {
 			has_tech = rocketry60
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_4 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_4 }
 	if = { limit = { OR = {
 			has_tech = rocketry70
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_5 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_5 }
 	if = { limit = { OR = {
 			has_tech = rocketry80
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_6 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_6 }
 	if = { limit = { OR = {
 			has_tech = rocketry90
 		} }
-		set_technology = { popup = no FLTE_tech_tier_spac_7 = 1 }
+		clamp_variable = { var = FLTE_tech_points_spac min = global.FLTE_tech_threshold_spac_7 }
 	} } } } } } }
 }
 FLTE_EFFECT_init_tech_tier_nuclear = {
 	if = { limit = { OR = {
 			has_tech = atomic_research
 		} }
-		set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 }
+		clamp_variable = { var = FLTE_tech_points_nuclear min = global.FLTE_tech_threshold_nuclear_1 }
 	}
 }
 FLTE_EFFECT_init_tech_tier_final = {
 	if = { limit = { num_of_owned_factories > 14 }
-		if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_1 } } set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 } }
+		if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_1 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_1 } }
 		if = { limit = { num_of_owned_factories > 29 }
-			if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_1 } } set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 } }
-			if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_2 } } set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 } }
-			if = { limit = {  NOT = { has_tech = FLTE_tech_tier_elec_1 } } set_technology = { popup = no FLTE_tech_tier_elec_1 = 1 } }
+			if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_1 } } clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_1 } }
+			if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_2 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_2 } }
+			if = { limit = {  NOT = { has_tech = FLTE_tech_tier_elec_1 } } clamp_variable = { var = FLTE_tech_points_elec min = global.FLTE_tech_threshold_elec_1 } }
 			if = { limit = { num_of_owned_factories > 59 }
-				if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_2 } } set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 } }
-				if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_3 } } set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 } }
-				if = { limit = {  NOT = { has_tech = FLTE_tech_tier_nuclear_1 } } set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 } }
+				if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_2 } } clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_2 } }
+				if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_3 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_3 } }
+				if = { limit = {  NOT = { has_tech = FLTE_tech_tier_nuclear_1 } } clamp_variable = { var = FLTE_tech_points_nuclear min = global.FLTE_tech_threshold_nuclear_1 } }
 				if = { limit = { num_of_owned_factories > 119 }
-					if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_3 } } set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 } }
-					if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_4 } } set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 } }
-					if = { limit = {  NOT = { has_tech = FLTE_tech_tier_elec_2 } } set_technology = { popup = no FLTE_tech_tier_elec_2 = 1 } }
+					if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_3 } } clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_3 } }
+					if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_4 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_4 } }
+					if = { limit = {  NOT = { has_tech = FLTE_tech_tier_elec_2 } } clamp_variable = { var = FLTE_tech_points_elec min = global.FLTE_tech_threshold_elec_2 } }
 					if = { limit = { num_of_owned_factories > 239 }
-						if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_4 } } set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 } }
-						if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_5 } } set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 } }
-						if = { limit = {  NOT = { has_tech = FLTE_tech_tier_nuclear_2 } } set_technology = { popup = no FLTE_tech_tier_nuclear_2 = 1 } }
+						if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_4 } } clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_4 } }
+						if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_5 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_5 } }
+						if = { limit = {  NOT = { has_tech = FLTE_tech_tier_nuclear_2 } } clamp_variable = { var = FLTE_tech_points_nuclear min = global.FLTE_tech_threshold_nuclear_2 } }
 						if = { limit = { num_of_owned_factories > 479 }
-							if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_5 } } set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 } }
-							if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_6 } } set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 } }
-							if = { limit = {  NOT = { has_tech = FLTE_tech_tier_elec_3 } } set_technology = { popup = no FLTE_tech_tier_elec_3 = 1 } }
+							if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_5 } } clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_5 } }
+							if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_6 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_6 } }
+							if = { limit = {  NOT = { has_tech = FLTE_tech_tier_elec_3 } } clamp_variable = { var = FLTE_tech_points_elec min = global.FLTE_tech_threshold_elec_3 } }
 							if = { limit = { num_of_owned_factories > 959 }
-								if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_6 } } set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 } }
-								if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_7 } } set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 } }
-								if = { limit = {  NOT = { has_tech = FLTE_tech_tier_nuclear_3 } } set_technology = { popup = no FLTE_tech_tier_nuclear_3 = 1 } }
+								if = { limit = {  NOT = { has_tech = FLTE_tech_tier_prod_6 } } clamp_variable = { var = FLTE_tech_points_prod min = global.FLTE_tech_threshold_prod_6 } }
+								if = { limit = {  NOT = { has_tech = FLTE_tech_tier_infr_7 } } clamp_variable = { var = FLTE_tech_points_infr min = global.FLTE_tech_threshold_infr_7 } }
+								if = { limit = {  NOT = { has_tech = FLTE_tech_tier_nuclear_3 } } clamp_variable = { var = FLTE_tech_points_nuclear min = global.FLTE_tech_threshold_nuclear_3 } }
 							}
 						}
 					}
@@ -747,77 +751,77 @@ FLTE_EFFECT_init_tech_tier_final = {
 		}
 	}
 }
-FLTE_EFFECT_init_unlock_tech_tier = {
-	# ordn (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_1 } set_technology = { popup = no FLTE_tech_tier_ordn_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_2 } set_technology = { popup = no FLTE_tech_tier_ordn_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_3 } set_technology = { popup = no FLTE_tech_tier_ordn_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_4 } set_technology = { popup = no FLTE_tech_tier_ordn_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_5 } set_technology = { popup = no FLTE_tech_tier_ordn_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_6 } set_technology = { popup = no FLTE_tech_tier_ordn_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_ordn_7 } set_technology = { popup = no FLTE_tech_tier_ordn_7 = 1 } }
-	# vehc (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_1 } set_technology = { popup = no FLTE_tech_tier_vehc_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_2 } set_technology = { popup = no FLTE_tech_tier_vehc_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_3 } set_technology = { popup = no FLTE_tech_tier_vehc_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_4 } set_technology = { popup = no FLTE_tech_tier_vehc_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_5 } set_technology = { popup = no FLTE_tech_tier_vehc_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_6 } set_technology = { popup = no FLTE_tech_tier_vehc_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_vehc_7 } set_technology = { popup = no FLTE_tech_tier_vehc_7 = 1 } }
-	# air (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_air_1 } set_technology = { popup = no FLTE_tech_tier_air_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_air_2 } set_technology = { popup = no FLTE_tech_tier_air_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_air_3 } set_technology = { popup = no FLTE_tech_tier_air_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_air_4 } set_technology = { popup = no FLTE_tech_tier_air_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_air_5 } set_technology = { popup = no FLTE_tech_tier_air_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_air_6 } set_technology = { popup = no FLTE_tech_tier_air_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_air_7 } set_technology = { popup = no FLTE_tech_tier_air_7 = 1 } }
-	# naval (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_naval_1 } set_technology = { popup = no FLTE_tech_tier_naval_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_naval_2 } set_technology = { popup = no FLTE_tech_tier_naval_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_naval_3 } set_technology = { popup = no FLTE_tech_tier_naval_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_naval_4 } set_technology = { popup = no FLTE_tech_tier_naval_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_naval_5 } set_technology = { popup = no FLTE_tech_tier_naval_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_naval_6 } set_technology = { popup = no FLTE_tech_tier_naval_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_naval_7 } set_technology = { popup = no FLTE_tech_tier_naval_7 = 1 } }
-	# prod (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_prod_1 } set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_prod_2 } set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_prod_3 } set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_prod_4 } set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_prod_5 } set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_prod_6 } set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_prod_7 } set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 } }
-	# infr (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_infr_1 } set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_infr_2 } set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_infr_3 } set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_infr_4 } set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_infr_5 } set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_infr_6 } set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_infr_7 } set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 } }
-	# elec (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_elec_1 } set_technology = { popup = no FLTE_tech_tier_elec_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_elec_2 } set_technology = { popup = no FLTE_tech_tier_elec_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_elec_3 } set_technology = { popup = no FLTE_tech_tier_elec_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_elec_4 } set_technology = { popup = no FLTE_tech_tier_elec_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_elec_5 } set_technology = { popup = no FLTE_tech_tier_elec_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_elec_6 } set_technology = { popup = no FLTE_tech_tier_elec_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_elec_7 } set_technology = { popup = no FLTE_tech_tier_elec_7 = 1 } }
-	# spac (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_spac_1 } set_technology = { popup = no FLTE_tech_tier_spac_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_spac_2 } set_technology = { popup = no FLTE_tech_tier_spac_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_spac_3 } set_technology = { popup = no FLTE_tech_tier_spac_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_spac_4 } set_technology = { popup = no FLTE_tech_tier_spac_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_spac_5 } set_technology = { popup = no FLTE_tech_tier_spac_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_spac_6 } set_technology = { popup = no FLTE_tech_tier_spac_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_spac_7 } set_technology = { popup = no FLTE_tech_tier_spac_7 = 1 } }
-	# nuclear (1-7)
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_1 } set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_2 } set_technology = { popup = no FLTE_tech_tier_nuclear_2 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_3 } set_technology = { popup = no FLTE_tech_tier_nuclear_3 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_4 } set_technology = { popup = no FLTE_tech_tier_nuclear_4 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_5 } set_technology = { popup = no FLTE_tech_tier_nuclear_5 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_6 } set_technology = { popup = no FLTE_tech_tier_nuclear_6 = 1 } }
-	if = { limit = { has_tech = FLTE_tech_tier_nuclear_7 } set_technology = { popup = no FLTE_tech_tier_nuclear_7 = 1 } }
-}
+# FLTE_EFFECT_init_unlock_tech_tier = {
+	# # ordn (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_1 } set_technology = { popup = no FLTE_tech_tier_ordn_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_2 } set_technology = { popup = no FLTE_tech_tier_ordn_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_3 } set_technology = { popup = no FLTE_tech_tier_ordn_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_4 } set_technology = { popup = no FLTE_tech_tier_ordn_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_5 } set_technology = { popup = no FLTE_tech_tier_ordn_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_6 } set_technology = { popup = no FLTE_tech_tier_ordn_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_ordn_7 } set_technology = { popup = no FLTE_tech_tier_ordn_7 = 1 } }
+	# # vehc (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_1 } set_technology = { popup = no FLTE_tech_tier_vehc_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_2 } set_technology = { popup = no FLTE_tech_tier_vehc_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_3 } set_technology = { popup = no FLTE_tech_tier_vehc_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_4 } set_technology = { popup = no FLTE_tech_tier_vehc_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_5 } set_technology = { popup = no FLTE_tech_tier_vehc_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_6 } set_technology = { popup = no FLTE_tech_tier_vehc_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_vehc_7 } set_technology = { popup = no FLTE_tech_tier_vehc_7 = 1 } }
+	# # air (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_air_1 } set_technology = { popup = no FLTE_tech_tier_air_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_air_2 } set_technology = { popup = no FLTE_tech_tier_air_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_air_3 } set_technology = { popup = no FLTE_tech_tier_air_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_air_4 } set_technology = { popup = no FLTE_tech_tier_air_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_air_5 } set_technology = { popup = no FLTE_tech_tier_air_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_air_6 } set_technology = { popup = no FLTE_tech_tier_air_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_air_7 } set_technology = { popup = no FLTE_tech_tier_air_7 = 1 } }
+	# # naval (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_1 } set_technology = { popup = no FLTE_tech_tier_naval_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_2 } set_technology = { popup = no FLTE_tech_tier_naval_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_3 } set_technology = { popup = no FLTE_tech_tier_naval_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_4 } set_technology = { popup = no FLTE_tech_tier_naval_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_5 } set_technology = { popup = no FLTE_tech_tier_naval_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_6 } set_technology = { popup = no FLTE_tech_tier_naval_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_naval_7 } set_technology = { popup = no FLTE_tech_tier_naval_7 = 1 } }
+	# # prod (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_1 } set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_2 } set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_3 } set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_4 } set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_5 } set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_6 } set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_prod_7 } set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 } }
+	# # infr (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_1 } set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_2 } set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_3 } set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_4 } set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_5 } set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_6 } set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_infr_7 } set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 } }
+	# # elec (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_1 } set_technology = { popup = no FLTE_tech_tier_elec_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_2 } set_technology = { popup = no FLTE_tech_tier_elec_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_3 } set_technology = { popup = no FLTE_tech_tier_elec_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_4 } set_technology = { popup = no FLTE_tech_tier_elec_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_5 } set_technology = { popup = no FLTE_tech_tier_elec_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_6 } set_technology = { popup = no FLTE_tech_tier_elec_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_elec_7 } set_technology = { popup = no FLTE_tech_tier_elec_7 = 1 } }
+	# # spac (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_1 } set_technology = { popup = no FLTE_tech_tier_spac_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_2 } set_technology = { popup = no FLTE_tech_tier_spac_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_3 } set_technology = { popup = no FLTE_tech_tier_spac_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_4 } set_technology = { popup = no FLTE_tech_tier_spac_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_5 } set_technology = { popup = no FLTE_tech_tier_spac_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_6 } set_technology = { popup = no FLTE_tech_tier_spac_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_spac_7 } set_technology = { popup = no FLTE_tech_tier_spac_7 = 1 } }
+	# # nuclear (1-7)
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_1 } set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_2 } set_technology = { popup = no FLTE_tech_tier_nuclear_2 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_3 } set_technology = { popup = no FLTE_tech_tier_nuclear_3 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_4 } set_technology = { popup = no FLTE_tech_tier_nuclear_4 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_5 } set_technology = { popup = no FLTE_tech_tier_nuclear_5 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_6 } set_technology = { popup = no FLTE_tech_tier_nuclear_6 = 1 } }
+	# if = { limit = { has_tech = FLTE_tech_tier_nuclear_7 } set_technology = { popup = no FLTE_tech_tier_nuclear_7 = 1 } }
+# }

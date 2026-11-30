@@ -3,6 +3,7 @@ on_actions = {
 		effect = {
 			random_country = {
 				limit = { exists = yes }
+				FLTE_EFFECT_init_research_thresholds = yes
 				set_global_flag = FLTE_GLFLAG_mod_running
 				# 临时，因为目前版本有很多问题
 				set_global_flag = FLTE_GLFLAG_cheat_allowed

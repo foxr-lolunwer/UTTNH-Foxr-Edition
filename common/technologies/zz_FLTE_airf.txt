@@ -24,6 +24,11 @@ technologies = {
     @Tier7_1 = 24  @Tier7_2 = 26  @Tier7_mid = 25
 
     iw_small_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_0
             small_plane_cas_airframe_0
@@ -68,6 +73,11 @@ technologies = {
         }
     }
     basic_small_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_1
             small_plane_cas_airframe_1
@@ -146,6 +156,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_air_jet_engine
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -213,6 +226,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_air_axial_jet_engine
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -317,6 +333,11 @@ technologies = {
         }
     }
     modern_small_airframe_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_6
             small_plane_cas_airframe_6
@@ -360,6 +381,11 @@ technologies = {
         }
     }
     modern_small_airframe_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_7
             small_plane_cas_airframe_7
@@ -403,6 +429,11 @@ technologies = {
         }
     }
     modern_small_airframe_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_8
             small_plane_cas_airframe_8
@@ -446,6 +477,11 @@ technologies = {
         }
     }
     modern_small_airframe_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_9
             small_plane_cas_airframe_9
@@ -489,6 +525,11 @@ technologies = {
         }
     }
     modern_small_airframe_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_10
             small_plane_cas_airframe_10
@@ -532,6 +573,11 @@ technologies = {
         }
     }
     modern_small_airframe_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             small_plane_airframe_11
             small_plane_cas_airframe_11
@@ -575,6 +621,11 @@ technologies = {
     }
 
     iw_medium_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             medium_plane_airframe_0
             medium_plane_fighter_airframe_0
@@ -605,6 +656,11 @@ technologies = {
         }
     }
     basic_medium_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             medium_plane_airframe_1
             medium_plane_fighter_airframe_1
@@ -671,6 +727,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_air_jet_engine
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -725,6 +784,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_air_axial_jet_engine
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -802,6 +864,11 @@ technologies = {
         }
     }
     modern_medium_airframe_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             medium_plane_airframe_6
             medium_plane_fighter_airframe_6
@@ -849,6 +916,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_air_stealth_bomber
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -868,6 +938,11 @@ technologies = {
         }
     }
     modern_medium_airframe_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             medium_plane_airframe_8
             medium_plane_fighter_airframe_8
@@ -898,6 +973,11 @@ technologies = {
     }
 
     iw_large_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             large_plane_airframe_0
             large_plane_maritime_patrol_plane_airframe_0
@@ -935,6 +1015,11 @@ technologies = {
         }
     }
     basic_large_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             large_plane_airframe_1
             large_plane_maritime_patrol_plane_airframe_1
@@ -994,6 +1079,9 @@ technologies = {
                     PROJECT = sp_air_mothership_aircraft
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -1017,6 +1105,11 @@ technologies = {
         }
     }
     advanced_large_airframe = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             large_plane_airframe_3
             large_plane_maritime_patrol_plane_airframe_3
@@ -1095,6 +1188,11 @@ technologies = {
         }
     }
     modern_large_airframe_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             large_plane_airframe_6
             large_plane_maritime_patrol_plane_airframe_6
@@ -1126,6 +1224,11 @@ technologies = {
         }
     }
     modern_large_airframe_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             large_plane_airframe_7
             large_plane_maritime_patrol_plane_airframe_7
@@ -1157,6 +1260,11 @@ technologies = {
         }
     }
     modern_large_airframe_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             large_plane_airframe_8
             large_plane_maritime_patrol_plane_airframe_8
@@ -1188,6 +1296,11 @@ technologies = {
     }
 
     bba_early_transport_plane = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_1
         }
@@ -1213,6 +1326,11 @@ technologies = {
         }
     }
     bba_improved_transport_plane = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_2
         }
@@ -1238,6 +1356,11 @@ technologies = {
         }
     }
     bba_strategic_airlifter = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_3
         }
@@ -1263,6 +1386,11 @@ technologies = {
         }
     }
     bba_jet_transport = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_4
         }
@@ -1288,6 +1416,11 @@ technologies = {
         }
     }
     bba_jet_transport_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_5
         }
@@ -1313,6 +1446,11 @@ technologies = {
         }
     }
     bba_jet_transport_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_6
         }
@@ -1338,6 +1476,11 @@ technologies = {
         }
     }
     bba_jet_transport_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipments = {
             transport_plane_equipment_7
         }
@@ -1363,6 +1506,11 @@ technologies = {
     }
 
     early_bombs = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             bomb_locks
             small_bomb_bay
@@ -1402,6 +1550,11 @@ technologies = {
         }
     }
     armor_piercing_bombs = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             armor_piercing_bomb_locks
         }
@@ -1456,6 +1609,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_air_earthshaker_bomb
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
         }
         special_project_specialization = { specialization_air }
 
@@ -1480,6 +1636,11 @@ technologies = {
         }
     }
     modern_bombs = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             bomb_locks_2
             medium_bomb_bay_2
@@ -1527,6 +1688,11 @@ technologies = {
         }
     }
     photoflashbomb = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             photoflash
         }
@@ -1556,6 +1722,11 @@ technologies = {
         }
     }
     tvguidedbomb = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             laserbomb
             medium_bomb_bay_3
@@ -1603,6 +1774,11 @@ technologies = {
         }
     }
     tarpspod = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             tarppod
         }
@@ -1644,6 +1820,11 @@ technologies = {
         }
     }
     laserguidedbomb = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             laserbomb_1
             medium_bomb_bay_4
@@ -1690,6 +1871,11 @@ technologies = {
         }
     }
     laserguidedbomb2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             medium_bomb_bay_5
         }
@@ -1734,6 +1920,11 @@ technologies = {
         }
     }
     photo_reconnaisance = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             recon_camera
         }
@@ -1764,6 +1955,11 @@ technologies = {
         }
     }
 	air_torpedoe_1 = {
+		on_research_complete = {
+			FLTE_EFFECT_set_research_points_low = yes
+			set_temp_variable = { FLTE_researched_tech_tier = 1 }
+			FLTE_EFFECT_award_air_tech_points = yes
+		}
         enable_equipment_modules = {
             torpedo_mounting
         }
@@ -1799,6 +1995,11 @@ technologies = {
         }
     }
     air_torpedoe_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             torpedo_mounting_2
         }
@@ -1834,6 +2035,11 @@ technologies = {
         }
     }
     air_torpedoe_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             torpedo_mounting_3
         }
@@ -1867,6 +2073,11 @@ technologies = {
         }
     }
     aa_lmg = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             light_mg_2x
             light_mg_4x
@@ -1906,6 +2117,11 @@ technologies = {
         }
     }
     survivability_studies = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             self_sealing_fuel_tanks_small
             self_sealing_fuel_tanks_medium
@@ -1951,6 +2167,11 @@ technologies = {
         }
     }
     aa_hmg = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             heavy_mg_2x
             heavy_mg_4x
@@ -1995,6 +2216,11 @@ technologies = {
         }
     }
     aa_hmg2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             heavy_mg_1_2x
             heavy_mg_1_4x
@@ -2039,6 +2265,11 @@ technologies = {
         }
     }
     aa_cannon_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             aircraft_cannon_1_1x
             aircraft_cannon_1_2x
@@ -2086,6 +2317,11 @@ technologies = {
         }
     }
     aa_cannon_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             aircraft_cannon_2_1x
             aircraft_cannon_2_2x
@@ -2131,6 +2367,11 @@ technologies = {
         }
     }
     aa_cannon_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             aircraft_cannon_3_1x
             aircraft_cannon_3_2x
@@ -2176,6 +2417,11 @@ technologies = {
         }
     }
     aa_cannon_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             aircraft_cannon_4_1x
             aircraft_cannon_4_2x
@@ -2225,6 +2471,11 @@ technologies = {
         }
     }
     aa_cannon_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             aircraft_cannon_5_1x
             aircraft_cannon_5_2x
@@ -2274,6 +2525,11 @@ technologies = {
         }
     }
     autocannon = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             rotarycannon
         }
@@ -2320,6 +2576,11 @@ technologies = {
         }
     }
     autocannon1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             rotarycannon_1
         }
@@ -2366,6 +2627,11 @@ technologies = {
         }
     }
     autocannon2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             rotarycannon_2
         }
@@ -2411,6 +2677,11 @@ technologies = {
         }
     }
     engines_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             engine_1_1x
             engine_1_2x
@@ -2492,7 +2763,10 @@ technologies = {
 				localization_key = SP_UNLOCK_PROJECT
 				PROJECT = sp_air_jet_engine	
 			}
-		}
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         special_project_specialization = { specialization_air }
 
         categories = {
@@ -2550,7 +2824,10 @@ technologies = {
 				localization_key = SP_UNLOCK_PROJECT
 				PROJECT = sp_air_axial_jet_engine	
 			}
-		}
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         special_project_specialization = { specialization_air }
 
         categories = {
@@ -2589,6 +2866,11 @@ technologies = {
         }
     }
     engines_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             engine_4_1x
             engine_4_2x
@@ -2641,6 +2923,11 @@ technologies = {
         }
     }
     range_improvements = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             fuel_tanks_small
             fuel_tanks_medium
@@ -2698,6 +2985,11 @@ technologies = {
         }
     }
     range_improvements2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             drop_tanks1
         }
@@ -2745,6 +3037,11 @@ technologies = {
         }
     }
     range_improvements3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             drop_tanks2
         }
@@ -2791,6 +3088,11 @@ technologies = {
         }
     }
     aircraft_construction = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             dive_brakes_small
             non_strategic_materials_small
@@ -2825,6 +3127,11 @@ technologies = {
         }
     }
     dragchut = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             chute_1
             flare
@@ -2853,6 +3160,11 @@ technologies = {
         }
     }
     dragchut2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             chute_2
             rwr
@@ -2954,6 +3266,11 @@ technologies = {
         }
     }
     advanced_turbojet_engine = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             jet_engine_advanced_turbojet_1x
             jet_engine_advanced_turbojet_2x
@@ -2989,6 +3306,11 @@ technologies = {
         }
     }
     turbofan_engine = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             jet_engine_turbofan_1x
             jet_engine_turbofan_2x
@@ -3019,6 +3341,11 @@ technologies = {
         }
     }
     modern_turbofan_engine = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         enable_equipment_modules = {
             jet_engine_modern_turbofan_1x
             jet_engine_modern_turbofan_2x

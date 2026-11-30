@@ -11,15 +11,15 @@ technologies = {
     @sp_engineering_branch = 18
     @sp_nuclear_branch = 20
     
-    @unlock_ordn_tier_branch = 9
-    @unlock_vehc_tier_branch = 11
-    @unlock_air_tier_branch = 13
-    @unlock_naval_tier_branch = 15
-    @unlock_prod_tier_branch = 17
-    @unlock_infr_tier_branch = 19
-    @unlock_elec_tier_branch = 21
-    @unlock_spac_tier_branch = 23 # TODO: 太空科技
-    @unlock_nuclear_tier_branch = 23
+    # @unlock_ordn_tier_branch = 9
+    # @unlock_vehc_tier_branch = 11
+    # @unlock_air_tier_branch = 13
+    # @unlock_naval_tier_branch = 15
+    # @unlock_prod_tier_branch = 17
+    # @unlock_infr_tier_branch = 19
+    # @unlock_elec_tier_branch = 21
+    # @unlock_spac_tier_branch = 23 # TODO: 太空科技
+    # @unlock_nuclear_tier_branch = 23
 
     @Tier1_1 = 0   @Tier1_2 = 2   @Tier1_mid = 1
     @Tier2_1 = 4   @Tier2_2 = 6   @Tier2_mid = 5
@@ -89,7 +89,10 @@ technologies = {
                     }
                 }
             }
-        }
+			FLTE_EFFECT_set_research_points_low = yes
+			set_temp_variable = { FLTE_researched_tech_tier = 1 }
+			FLTE_EFFECT_award_nuclear_tech_points = yes
+		}
 
         ai_will_do = {
             base = 1
@@ -163,7 +166,10 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_rocket_interceptor
             }
-        }
+			FLTE_EFFECT_set_research_points_low = yes
+			set_temp_variable = { FLTE_researched_tech_tier = 1 }
+			FLTE_EFFECT_award_spac_tech_points = yes
+		}
         special_project_specialization = { specialization_nuclear }
 
         ai_will_do = {
@@ -262,6 +268,11 @@ technologies = {
         }
     }
     rocketry60 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_spac_tech_points = yes
+        }
         show_equipment_icon = yes
 
         enable_equipment_modules = {
@@ -295,6 +306,11 @@ technologies = {
         }
     }
     rocketry70 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_spac_tech_points = yes
+        }
         show_equipment_icon = yes
 
         enable_equipment_modules = {
@@ -323,6 +339,11 @@ technologies = {
         }
     }
     rocketry80 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_spac_tech_points = yes
+        }
         show_equipment_icon = yes
 
         enable_equipment_modules = {
@@ -351,6 +372,11 @@ technologies = {
         }
     }
     rocketry90 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_spac_tech_points = yes
+        }
         show_equipment_icon = yes
 
         enable_equipment_modules = {
@@ -529,6 +555,11 @@ technologies = {
         }
     }
     aam46 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         air_intercept_efficiency = 0.1
         air_superiority_efficiency = 0.1
         desc = aam46_effect_desc # Allows the development of the 1955' fighter and interceptor jets.
@@ -555,6 +586,11 @@ technologies = {
         }
     }
     aam50 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         air_intercept_efficiency = 0.1
         air_superiority_efficiency = 0.1
         desc = aam50_effect_desc # Allows the development of the 1955' fighter and interceptor jets.
@@ -583,6 +619,11 @@ technologies = {
         }
     }
     aam60 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         air_intercept_efficiency = 0.1
         air_superiority_efficiency = 0.1
         desc = aam60_effect_desc # Allows the development of the 1965' fighter and interceptor jets.
@@ -611,6 +652,11 @@ technologies = {
         }
     }
     aam70 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         air_intercept_efficiency = 0.1
         air_superiority_efficiency = 0.1
         desc = aam70_effect_desc # **Allows the development of the 1965' fighter and interceptor jets.**
@@ -639,6 +685,11 @@ technologies = {
         }
     }
     aam80 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         air_intercept_efficiency = 0.1
         air_superiority_efficiency = 0.1
         desc = aam80_effect_desc # Allows the development of the 1965' fighter and interceptor jets.
@@ -666,6 +717,11 @@ technologies = {
         }
     }
     heli_engines = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         desc = aam90_effect_desc # The development of a rotor system is essential in the introduction and mass use of helicopters for military operations.
 
         start_year = 1
@@ -684,2136 +740,2367 @@ technologies = {
     }
 
     sp_land_1 = {
-        on_research_complete = { add_breakthrough_points = { value = 1 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 1 specialization = specialization_land }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_ordn_1 }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_vehc_1 }
+            hidden_effect = {
+                FLTE_EFFECT_unlock_ordn_first_tech_level = yes
+                FLTE_EFFECT_unlock_vehc_first_tech_level = yes
+            }
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 1
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
-            }
-        }
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
+            # }
+        # }
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_2 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier0_mid } }
         
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
-            base = 0.5 # TODO: 没找到检查突破点的trigger，应该在突破点过量时降低权重
-            modifier = { factor = 0 land_facility < 1 }
-            modifier = { factor = 0 num_of_military_factories < 6 } # 没有军工研究这个没有意义
+            base = 0.5
+            # modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 num_of_military_factories < 6 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_1 FLTE_TC_tier_ordn_1 FLTE_TC_tier_vehc_1 }
     }
     sp_land_2 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_land }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 6
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_3 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier1_mid } }
         dependencies = { FLTE_tech_tier_ordn_1 = 1 FLTE_tech_tier_vehc_1 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 11 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_2 FLTE_TC_tier_ordn_2 FLTE_TC_tier_vehc_2 }
     }
     sp_land_3 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_land }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 8
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_4 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier2_mid } }
         dependencies = { FLTE_tech_tier_ordn_2 = 1 FLTE_tech_tier_vehc_2 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 16 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_3 FLTE_TC_tier_ordn_3 FLTE_TC_tier_vehc_3 }
     }
     sp_land_4 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_land }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 10
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_5 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier3_mid } }
         dependencies = { FLTE_tech_tier_ordn_3 = 1 FLTE_tech_tier_vehc_3 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 21 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_4 FLTE_TC_tier_ordn_4 FLTE_TC_tier_vehc_4 }
     }
     sp_land_5 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_land }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 12
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_6 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier4_mid } }
         dependencies = { FLTE_tech_tier_ordn_4 = 1 FLTE_tech_tier_vehc_4 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 26 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_5 FLTE_TC_tier_ordn_5 FLTE_TC_tier_vehc_5 }
     }
     sp_land_6 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_land }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 14
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_7 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier5_mid } }
         dependencies = { FLTE_tech_tier_ordn_5 = 1 FLTE_tech_tier_vehc_5 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 31 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_6 FLTE_TC_tier_ordn_6 FLTE_TC_tier_vehc_6 }
     }
     sp_land_7 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_land } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_land }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         start_year = 1
         research_cost = 16
         path = { research_cost_coeff = 1 leads_to_tech = sp_land_8 }
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier6_mid } }
         dependencies = { FLTE_tech_tier_ordn_6 = 1 FLTE_tech_tier_vehc_6 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 35 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_ordn_7 FLTE_TC_tier_vehc_7 }
     }
     sp_land_8 = {
-        on_research_complete = { custom_effect_tooltip = sp_land_8_desc }
+        on_research_complete = {
+            # custom_effect_tooltip = sp_land_8_desc
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_ordn_tech_points = yes
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         start_year = 1
         research_cost = 65536
         folder = { name = FLTE_advance_folder position = { x = @sp_land_branch y = @Tier7_mid } }
         dependencies = { FLTE_tech_tier_ordn_7 = 1 FLTE_tech_tier_vehc_7 = 1 }
-        special_project_specialization = { specialization_land }
+        # special_project_specialization = { specialization_land }
         ai_will_do = {
             base = 0.1
-            modifier = { factor = 0 land_facility < 1 }
+            # modifier = { factor = 0 land_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 40 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_ordn_7 FLTE_TC_tier_vehc_7 }
     }
 
     sp_naval_1 = {
-        on_research_complete = { add_breakthrough_points = { value = 1 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 1 specialization = specialization_naval }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_naval_1 }
+            hidden_effect = {
+                FLTE_EFFECT_unlock_naval_first_tech_level = yes
+            }
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 1
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
-            }
-        }
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
+            # }
+        # }
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_2 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier0_mid } }
         
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
-            base = 0.5 # TODO: 没找到检查突破点的trigger，应该在突破点过量时降低权重
-            modifier = { factor = 0 naval_facility < 1 }
+            base = 0.5
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 6 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_1 FLTE_TC_tier_naval_1 }
     }
     sp_naval_2 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_naval }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 6
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_3 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier1_mid } }
         dependencies = { FLTE_tech_tier_naval_1 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 11 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_2 FLTE_TC_tier_naval_2 }
     }
     sp_naval_3 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_naval }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 8
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_4 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier2_mid } }
         dependencies = { FLTE_tech_tier_naval_2 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 16 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_3 FLTE_TC_tier_naval_3 }
     }
     sp_naval_4 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_naval }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 10
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_5 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier3_mid } }
         dependencies = { FLTE_tech_tier_naval_3 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 21 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_4 FLTE_TC_tier_naval_4 }
     }
     sp_naval_5 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_naval }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 12
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_6 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier4_mid } }
         dependencies = { FLTE_tech_tier_naval_4 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 26 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_5 FLTE_TC_tier_naval_5 }
     }
     sp_naval_6 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_naval }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 14
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_7 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier5_mid } }
         dependencies = { FLTE_tech_tier_naval_5 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 31 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_6 FLTE_TC_tier_naval_6 }
     }
     sp_naval_7 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_naval } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_naval }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 16
         path = { research_cost_coeff = 1 leads_to_tech = sp_naval_8 }
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier6_mid } }
         dependencies = { FLTE_tech_tier_naval_6 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 35 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_naval_7 }
     }
     sp_naval_8 = {
-        on_research_complete = { custom_effect_tooltip = sp_naval_8_desc }
+        on_research_complete = {
+            # custom_effect_tooltip = sp_naval_8_desc
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         start_year = 1
         research_cost = 65536
         folder = { name = FLTE_advance_folder position = { x = @sp_naval_branch y = @Tier7_mid } }
         dependencies = { FLTE_tech_tier_naval_7 = 1 }
-        special_project_specialization = { specialization_naval }
+        # special_project_specialization = { specialization_naval }
         ai_will_do = {
             base = 0.1
-            modifier = { factor = 0 naval_facility < 1 }
+            # modifier = { factor = 0 naval_facility < 1 }
             modifier = { factor = 0 dockyard < 40 } # 没有船坞研究这个没有意义
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_naval_7 }
     }
     
     sp_air_1 = {
-        on_research_complete = { add_breakthrough_points = { value = 1 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 1 specialization = specialization_air }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_air_1 }
+            hidden_effect = {
+                FLTE_EFFECT_unlock_air_first_tech_level = yes
+            }
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 1
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
-            }
-        }
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
+            # }
+        # }
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_2 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier0_mid } }
         
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
-            base = 0.5 # TODO: 没找到检查突破点的trigger，应该在突破点过量时降低权重
-            modifier = { factor = 0 air_facility < 1 }
-            modifier = { factor = 0 num_of_military_factories < 6 } # 没有军工研究这个没有意义
+            base = 0.5
+            # modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 num_of_military_factories < 6 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_1 FLTE_TC_tier_air_1 }
     }
     sp_air_2 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_air }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 6
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_3 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier1_mid } }
         dependencies = { FLTE_tech_tier_air_1 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 11 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_2 FLTE_TC_tier_air_2 }
     }
     sp_air_3 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_air }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 8
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_4 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier2_mid } }
         dependencies = { FLTE_tech_tier_air_2 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 16 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_3 FLTE_TC_tier_air_3 }
     }
     sp_air_4 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_air }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 10
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_5 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier3_mid } }
         dependencies = { FLTE_tech_tier_air_3 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 21 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_4 FLTE_TC_tier_air_4 }
     }
     sp_air_5 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_air }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 12
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_6 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier4_mid } }
         dependencies = { FLTE_tech_tier_air_4 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 26 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_5 FLTE_TC_tier_air_5 }
     }
     sp_air_6 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_air }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 14
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_7 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier5_mid } }
         dependencies = { FLTE_tech_tier_air_5 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 31 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_6 FLTE_TC_tier_air_6 }
     }
     sp_air_7 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_air } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_air }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 16
         path = { research_cost_coeff = 1 leads_to_tech = sp_air_8 }
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier6_mid } }
         dependencies = { FLTE_tech_tier_air_6 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 35 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_air_7 }
     }
     sp_air_8 = {
-        on_research_complete = { custom_effect_tooltip = sp_air_8_desc }
+        on_research_complete = {
+            # custom_effect_tooltip = sp_air_8_desc
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_air_tech_points = yes
+        }
         start_year = 1
         research_cost = 65536
         folder = { name = FLTE_advance_folder position = { x = @sp_air_branch y = @Tier7_mid } }
         dependencies = { FLTE_tech_tier_air_7 = 1 }
-        special_project_specialization = { specialization_air }
+        # special_project_specialization = { specialization_air }
         ai_will_do = {
             base = 0.1
-            modifier = { factor = 0 air_facility < 1 }
+            # modifier = { factor = 0 air_facility < 1 }
             modifier = { factor = 0 num_of_military_factories < 40 } # 没有军工研究这个没有意义
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_air_7 }
     }
 
     sp_civilian_1 = {
-        on_research_complete = { add_breakthrough_points = { value = 1 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 1 specialization = specialization_civilian }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_prod_1 }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_infr_1 }
+            hidden_effect = {
+                FLTE_EFFECT_unlock_prod_first_tech_level = yes
+                FLTE_EFFECT_unlock_infr_first_tech_level = yes
+            }
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 1
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
-            }
-        }
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
+            # }
+        # }
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_2 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier0_mid } }
         
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
-            base = 0.5 # TODO: 没找到检查突破点的trigger，应该在突破点过量时降低权重
-            modifier = { factor = 0 civilian_facility < 1 }
+            base = 0.5
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 10 }
         }
         categories = { FLTE_TC_tier_1 FLTE_TC_tier_prod_1 FLTE_TC_tier_infr_1 }
     }
     sp_civilian_2 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_civilian }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 6
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_3 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier1_mid } }
         dependencies = { FLTE_tech_tier_prod_1 = 1 FLTE_tech_tier_infr_1 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 20 }
         }
         categories = { FLTE_TC_tier_2 FLTE_TC_tier_prod_2 FLTE_TC_tier_infr_2  }
     }
     sp_civilian_3 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_civilian }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 8
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_4 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier2_mid } }
         dependencies = { FLTE_tech_tier_prod_2 = 1 FLTE_tech_tier_infr_2 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 30 }
         }
         categories = { FLTE_TC_tier_3 FLTE_TC_tier_prod_3 FLTE_TC_tier_infr_3 }
     }
     sp_civilian_4 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_civilian }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 10
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_5 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier3_mid } }
         dependencies = { FLTE_tech_tier_prod_3 = 1 FLTE_tech_tier_infr_3 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 40 }
         }
         categories = { FLTE_TC_tier_4 FLTE_TC_tier_prod_4 FLTE_TC_tier_infr_4 }
     }
     sp_civilian_5 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_civilian }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 12
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_6 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier4_mid } }
         dependencies = { FLTE_tech_tier_prod_4 = 1 FLTE_tech_tier_infr_4 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 50 }
         }
         categories = { FLTE_TC_tier_5 FLTE_TC_tier_prod_5 FLTE_TC_tier_infr_5 }
     }
     sp_civilian_6 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_civilian }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 14
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_7 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier5_mid } }
         dependencies = { FLTE_tech_tier_prod_5 = 1 FLTE_tech_tier_infr_5 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 60 }
         }
         categories = { FLTE_TC_tier_6 FLTE_TC_tier_prod_6 FLTE_TC_tier_infr_6 }
     }
     sp_civilian_7 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_civilian } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_civilian }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 16
         path = { research_cost_coeff = 1 leads_to_tech = sp_civilian_8 }
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier6_mid } }
         dependencies = { FLTE_tech_tier_prod_6 = 1 FLTE_tech_tier_infr_6 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 70 }
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_prod_7 FLTE_TC_tier_infr_7 }
     }
     sp_civilian_8 = {
-        on_research_complete = { custom_effect_tooltip = sp_civilian_8_desc }
+        on_research_complete = {
+            # custom_effect_tooltip = sp_civilian_8_desc
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_prod_tech_points = yes
+            FLTE_EFFECT_award_infr_tech_points = yes
+        }
         start_year = 1
         research_cost = 65536
         folder = { name = FLTE_advance_folder position = { x = @sp_civilian_branch y = @Tier7_mid } }
         dependencies = { FLTE_tech_tier_prod_7 = 1 FLTE_tech_tier_infr_7 = 1 }
-        special_project_specialization = { specialization_civilian }
+        # special_project_specialization = { specialization_civilian }
         ai_will_do = {
             base = 0.1
-            modifier = { factor = 0 civilian_facility < 1 }
+            # modifier = { factor = 0 civilian_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 80 }
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_prod_7 FLTE_TC_tier_infr_7 }
     }
     
     sp_engineering_1 = {
-        on_research_complete = { add_breakthrough_points = { value = 1 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 1 specialization = specialization_engineering }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_elec_1 }
+            hidden_effect = {
+                FLTE_EFFECT_unlock_elec_first_tech_level = yes
+            }
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 1
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
-            }
-        }
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
+            # }
+        # }
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_2 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier0_mid } }
         
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
-            base = 0.5 # TODO: 没找到检查突破点的trigger，应该在突破点过量时降低权重
-            modifier = { factor = 0 engineering_facility < 1 }
+            base = 0.5
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 15 }
         }
         categories = { FLTE_TC_tier_1 FLTE_TC_tier_elec_1 }
     }
     sp_engineering_2 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_engineering }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 6
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_3 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier1_mid } }
         dependencies = { FLTE_tech_tier_elec_1 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 30 }
         }
         categories = { FLTE_TC_tier_2 FLTE_TC_tier_elec_2  }
     }
     sp_engineering_3 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_engineering }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 8
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_4 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier2_mid } }
         dependencies = { FLTE_tech_tier_elec_2 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 45 }
         }
         categories = { FLTE_TC_tier_3 FLTE_TC_tier_elec_3 }
     }
     sp_engineering_4 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_engineering }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 10
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_5 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier3_mid } }
         dependencies = { FLTE_tech_tier_elec_3 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 60 }
         }
         categories = { FLTE_TC_tier_4 FLTE_TC_tier_elec_4 }
     }
     sp_engineering_5 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_engineering }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 12
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_6 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier4_mid } }
         dependencies = { FLTE_tech_tier_elec_4 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 75 }
         }
         categories = { FLTE_TC_tier_5 FLTE_TC_tier_elec_5 }
     }
     sp_engineering_6 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_engineering }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 14
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_7 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier5_mid } }
         dependencies = { FLTE_tech_tier_elec_5 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 90 }
         }
         categories = { FLTE_TC_tier_6 FLTE_TC_tier_elec_6 }
     }
     sp_engineering_7 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_engineering } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_engineering }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 16
         path = { research_cost_coeff = 1 leads_to_tech = sp_engineering_8 }
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier6_mid } }
         dependencies = { FLTE_tech_tier_elec_6 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 105 }
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_elec_7 }
     }
     sp_engineering_8 = {
-        on_research_complete = { custom_effect_tooltip = sp_engineering_8_desc }
+        on_research_complete = {
+            # custom_effect_tooltip = sp_engineering_8_desc
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_elec_tech_points = yes
+        }
         start_year = 1
         research_cost = 65536
         folder = { name = FLTE_advance_folder position = { x = @sp_engineering_branch y = @Tier7_mid } }
         dependencies = { FLTE_tech_tier_elec_7 = 1 }
-        special_project_specialization = { specialization_engineering }
+        # special_project_specialization = { specialization_engineering }
         ai_will_do = {
             base = 0.1
-            modifier = { factor = 0 engineering_facility < 1 }
+            # modifier = { factor = 0 engineering_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 120 }
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_elec_7 }
     }
 
     sp_nuclear_1 = {
-        on_research_complete = { add_breakthrough_points = { value = 1 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 1 specialization = specialization_nuclear }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_spac_1 }
+            custom_effect_tooltip = { localization_key = FLTE_research_first_tier_tt TIER = FLTE_tech_tier_nuclear_1 }
+            hidden_effect = {
+                FLTE_EFFECT_unlock_spac_first_tech_level = yes
+                FLTE_EFFECT_unlock_nuclear_first_tech_level = yes
+            }
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 1
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
-            }
-        }
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_FLASE
+            # }
+        # }
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_2 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier0_mid } }
         
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
-            base = 0.5 # TODO: 没找到检查突破点的trigger，应该在突破点过量时降低权重
-            modifier = { factor = 0 nuclear_facility < 1 }
+            base = 0.5
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 20 }
         }
         categories = { FLTE_TC_tier_1 FLTE_TC_tier_spac_1 FLTE_TC_tier_nuclear_1 }
     }
     sp_nuclear_2 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_nuclear }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 6
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_3 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier1_mid } }
         dependencies = { FLTE_tech_tier_nuclear_1 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 40 }
         }
         categories = { FLTE_TC_tier_2 FLTE_TC_tier_spac_2 FLTE_TC_tier_nuclear_2  }
     }
     sp_nuclear_3 = {
-        on_research_complete = { add_breakthrough_points = { value = 2 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 2 specialization = specialization_nuclear }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 8
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_4 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier2_mid } }
         dependencies = { FLTE_tech_tier_nuclear_2 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 60 }
         }
         categories = { FLTE_TC_tier_3 FLTE_TC_tier_spac_3 FLTE_TC_tier_nuclear_3 }
     }
     sp_nuclear_4 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_nuclear }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 10
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_5 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier3_mid } }
         dependencies = { FLTE_tech_tier_nuclear_3 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 80 }
         }
         categories = { FLTE_TC_tier_4 FLTE_TC_tier_spac_4 FLTE_TC_tier_nuclear_4 }
     }
     sp_nuclear_5 = {
-        on_research_complete = { add_breakthrough_points = { value = 4 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 4 specialization = specialization_nuclear }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 12
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_6 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier4_mid } }
         dependencies = { FLTE_tech_tier_nuclear_4 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 100 }
         }
         categories = { FLTE_TC_tier_5 FLTE_TC_tier_spac_5 FLTE_TC_tier_nuclear_5 }
     }
     sp_nuclear_6 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_nuclear }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 14
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_7 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier5_mid } }
         dependencies = { FLTE_tech_tier_nuclear_5 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 120 }
         }
         categories = { FLTE_TC_tier_6 FLTE_TC_tier_spac_6 FLTE_TC_tier_nuclear_6 }
     }
     sp_nuclear_7 = {
-        on_research_complete = { add_breakthrough_points = { value = 6 specialization = specialization_nuclear } }
+        on_research_complete = {
+            # add_breakthrough_points = { value = 6 specialization = specialization_nuclear }
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         show_effect_as_desc = yes
         start_year = 1
         research_cost = 16
         path = { research_cost_coeff = 1 leads_to_tech = sp_nuclear_8 }
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier6_mid } }
         dependencies = { FLTE_tech_tier_nuclear_6 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.5
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 140 }
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_spac_7 FLTE_TC_tier_nuclear_7 }
     }
     sp_nuclear_8 = {
-        on_research_complete = { custom_effect_tooltip = sp_nuclear_8_desc }
+        on_research_complete = {
+            # custom_effect_tooltip = sp_nuclear_8_desc
+            FLTE_EFFECT_set_breakthrough_research_points = yes
+            FLTE_EFFECT_award_spac_tech_points = yes
+            FLTE_EFFECT_award_nuclear_tech_points = yes
+        }
         start_year = 1
         research_cost = 65536
         folder = { name = FLTE_advance_folder position = { x = @sp_nuclear_branch y = @Tier7_mid } }
         dependencies = { FLTE_tech_tier_nuclear_7 = 1 }
-        special_project_specialization = { specialization_nuclear }
+        # special_project_specialization = { specialization_nuclear }
         ai_will_do = {
             base = 0.1
-            modifier = { factor = 0 nuclear_facility < 1 }
+            # modifier = { factor = 0 nuclear_facility < 1 }
             modifier = { factor = 2 num_of_civilian_factories > 160 }
         }
         categories = { FLTE_TC_tier_7 FLTE_TC_tier_spac_7 FLTE_TC_tier_nuclear_7 }
     }
 
-    unlock_tech_tier_ordn_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_1 } }
-                set_technology = { FLTE_tech_tier_ordn_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_1 }
-    }
-    unlock_tech_tier_ordn_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_2 } }
-                set_technology = { popup = no FLTE_tech_tier_ordn_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_2 }
-    }
-    unlock_tech_tier_ordn_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_3 } }
-                set_technology = { popup = no popup = no FLTE_tech_tier_ordn_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 11 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_3 }
-    }
-    unlock_tech_tier_ordn_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_4 } }
-                set_technology = { popup = no FLTE_tech_tier_ordn_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 16 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_4 }
-    }
-    unlock_tech_tier_ordn_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_5 } }
-                set_technology = { popup = no FLTE_tech_tier_ordn_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 21 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_5 }
-    }
-    unlock_tech_tier_ordn_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_6 } }
-                set_technology = { popup = no FLTE_tech_tier_ordn_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 26 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_6 }
-    }
-    unlock_tech_tier_ordn_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_7 } }
-                set_technology = { popup = no FLTE_tech_tier_ordn_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 31 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_ordn_7 }
-    }
-    unlock_tech_tier_ordn_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_ordn_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1 # 不设置为1990，尽量避免数值溢出
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_ordn_7 }
-    }
-    
-    unlock_tech_tier_vehc_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_1 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 1 }
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_1 }
-    }
-    unlock_tech_tier_vehc_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_2 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 6 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_2 }
-    }
-    unlock_tech_tier_vehc_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_3 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 11 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_3 }
-    }
-    unlock_tech_tier_vehc_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_4 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 16 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_4 }
-    }
-    unlock_tech_tier_vehc_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_5 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 21 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_5 }
-    }
-    unlock_tech_tier_vehc_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_6 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 26 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_6 }
-    }
-    unlock_tech_tier_vehc_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_7 } }
-                set_technology = { popup = no FLTE_tech_tier_vehc_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 31 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_vehc_6 }
-    }
-    unlock_tech_tier_vehc_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_vehc_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_land }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_vehc_7 }
-    }
-    
-    unlock_tech_tier_air_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_1 } }
-                set_technology = { popup = no FLTE_tech_tier_air_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 1 }
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_1 }
-    }
-    unlock_tech_tier_air_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_2 } }
-                set_technology = { popup = no FLTE_tech_tier_air_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 6 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_2 }
-    }
-    unlock_tech_tier_air_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_3 } }
-                set_technology = { popup = no FLTE_tech_tier_air_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 11 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_3 }
-    }
-    unlock_tech_tier_air_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_4 } }
-                set_technology = { popup = no FLTE_tech_tier_air_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 16 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_4 }
-    }
-    unlock_tech_tier_air_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_5 } }
-                set_technology = { popup = no FLTE_tech_tier_air_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 21 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_5 }
-    }
-    unlock_tech_tier_air_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_6 } }
-                set_technology = { popup = no FLTE_tech_tier_air_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 26 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_6 }
-    }
-    unlock_tech_tier_air_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_7 } }
-                set_technology = { popup = no FLTE_tech_tier_air_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 31 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_air_7 }
-    }
-    unlock_tech_tier_air_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_air_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_air }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_air_7 }
-    }
-    
-    unlock_tech_tier_naval_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_1 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 1 }
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_1 }
-    }
-    unlock_tech_tier_naval_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_2 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 4 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_2 }
-    }
-    unlock_tech_tier_naval_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_3 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 7 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_3 }
-    }
-    unlock_tech_tier_naval_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_4 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 10 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_4 }
-    }
-    unlock_tech_tier_naval_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_5 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 13 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_5 }
-    }
-    unlock_tech_tier_naval_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_6 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 16 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_6 }
-    }
-    unlock_tech_tier_naval_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_7 } }
-                set_technology = { popup = no FLTE_tech_tier_naval_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 dockyard < 19 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_naval_7 }
-    }
-    unlock_tech_tier_naval_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_naval_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_naval }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_naval_7 }
-    }
-    
-    unlock_tech_tier_infr_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_1 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_1 }
-    }
-    unlock_tech_tier_infr_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_2 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_2 }
-    }
-    unlock_tech_tier_infr_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_3 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_3 }
-    }
-    unlock_tech_tier_infr_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_4 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_4 }
-    }
-    unlock_tech_tier_infr_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_5 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_5 }
-    }
-    unlock_tech_tier_infr_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_6 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_6 }
-    }
-    unlock_tech_tier_infr_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_7 } }
-                set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_infr_7 }
-    }
-    unlock_tech_tier_infr_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_infr_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_infr_7 }
-    }
-    
-    unlock_tech_tier_prod_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_1 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 1 }
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_1 }
-    }
-    unlock_tech_tier_prod_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_2 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 11 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_2 }
-    }
-    unlock_tech_tier_prod_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_3 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 21 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_3 }
-    }
-    unlock_tech_tier_prod_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_4 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 31 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_4 }
-    }
-    unlock_tech_tier_prod_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_5 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 41 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_5 }
-    }
-    unlock_tech_tier_prod_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_6 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 51 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_6 }
-    }
-    unlock_tech_tier_prod_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_7 } }
-                set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 61 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_prod_7 }
-    }
-    unlock_tech_tier_prod_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_prod_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_civilian }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_prod_7 }
-    }
-    
-    unlock_tech_tier_elec_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_1 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1918
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_1 }
-    }
-    unlock_tech_tier_elec_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_2 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1932
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_2 }
-    }
-    unlock_tech_tier_elec_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_3 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_3 }
-    }
-    unlock_tech_tier_elec_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_4 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1945
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_4 }
-    }
-    unlock_tech_tier_elec_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_5 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_5 }
-    }
-    unlock_tech_tier_elec_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_6 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1975
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_6 }
-    }
-    unlock_tech_tier_elec_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_7 } }
-                set_technology = { popup = no FLTE_tech_tier_elec_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 1
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_elec_7 }
-    }
-    unlock_tech_tier_elec_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_elec_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_engineering }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_elec_7 }
-    }
-    
-    unlock_tech_tier_spac_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_1 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1950
-        research_cost = 5
-        allow_branch = { # TODO: 暂时禁用
-            always = no
+    # unlock_tech_tier_ordn_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_1 } }
+                # set_technology = { FLTE_tech_tier_ordn_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
             # has_game_rule = {
-            #     rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-            #     option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
             # }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 11 num_of_civilian_factories < 21 }
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_1 }
-    }
-    unlock_tech_tier_spac_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_2 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1955
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 21 num_of_civilian_factories < 41 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_2 }
-    }
-    unlock_tech_tier_spac_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_3 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 31 num_of_civilian_factories < 61 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_3 }
-    }
-    unlock_tech_tier_spac_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_4 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1965
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 41 num_of_civilian_factories < 81 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_4 }
-    }
-    unlock_tech_tier_spac_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_5 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1970
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 51 num_of_civilian_factories < 101 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_5 }
-    }
-    unlock_tech_tier_spac_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_6 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1980
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 61 num_of_civilian_factories < 121 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_6 }
-    }
-    unlock_tech_tier_spac_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_7 } }
-                set_technology = { popup = no FLTE_tech_tier_spac_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 71 num_of_civilian_factories < 141 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_spac_7 }
-    }
-    unlock_tech_tier_spac_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_spac_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_spac_7 }
-    }
-    
-    unlock_tech_tier_nuclear_1 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_1 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1930
-        research_cost = 5
-        allow_branch = {
-            has_game_rule = {
-                rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
-                option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
-            }
-        }
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_2 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier0_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 11 num_of_civilian_factories < 21 }
-            modifier = { factor = 2 date > 1918.1.1 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 10 date > 1940.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_1 }
-    }
-    unlock_tech_tier_nuclear_2 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_2 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_2 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1940
-        research_cost = 7
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_3 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier1_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 21 num_of_civilian_factories < 41 }
-            modifier = { factor = 2 date > 1932.1.1 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 10 date > 1945.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_2 }
-    }
-    unlock_tech_tier_nuclear_3 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_3 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_3 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1950
-        research_cost = 10
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_4 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier2_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 31 num_of_civilian_factories < 61 }
-            modifier = { factor = 2 date > 1940.1.1 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 10 date > 1960.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_3 }
-    }
-    unlock_tech_tier_nuclear_4 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_4 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_4 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1960
-        research_cost = 14
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_5 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier3_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 41 num_of_civilian_factories < 81 }
-            modifier = { factor = 2 date > 1945.1.1 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 10 date > 1975.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_4 }
-    }
-    unlock_tech_tier_nuclear_5 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_5 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_5 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1970
-        research_cost = 19
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_6 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier4_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 51 num_of_civilian_factories < 101 }
-            modifier = { factor = 2 date > 1960.1.1 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 10 date > 1990.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_5 }
-    }
-    unlock_tech_tier_nuclear_6 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_6 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_6 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1980
-        research_cost = 25
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_7 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier5_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 61 num_of_civilian_factories < 121 }
-            modifier = { factor = 2 date > 1975.1.1 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 10 date > 2000.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_6 }
-    }
-    unlock_tech_tier_nuclear_7 = {
-        on_research_complete = {
-            if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_7 } }
-                set_technology = { popup = no FLTE_tech_tier_nuclear_7 = 1 } }
-        }
-        show_effect_as_desc = yes
-        start_year = 1990
-        research_cost = 32
-        path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_8 }
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier6_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 1
-            modifier = { factor = 0.1 num_of_military_factories < 71 num_of_civilian_factories < 141 }
-            modifier = { factor = 2 date > 1990.1.1 }
-            modifier = { factor = 2 date > 2000.1.1 }
-            modifier = { factor = 10 date > 2010.1.1 }
-        }
-        categories = { FLTE_TC_tier_nuclear_7 }
-    }
-    unlock_tech_tier_nuclear_8 = {
-        on_research_complete = { custom_effect_tooltip = unlock_tech_tier_nuclear_8_desc }
-        show_effect_as_desc = yes
-        start_year = 1
-        research_cost = 65536
-        folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier7_mid } }
-        special_project_specialization = { specialization_nuclear }
-        ai_will_do = { base = 0.1 }
-        categories = { FLTE_TC_tier_nuclear_7 }
-    }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_1 }
+    # }
+    # unlock_tech_tier_ordn_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_ordn_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_2 }
+    # }
+    # unlock_tech_tier_ordn_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_3 } }
+                # set_technology = { popup = no popup = no FLTE_tech_tier_ordn_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 11 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_3 }
+    # }
+    # unlock_tech_tier_ordn_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_ordn_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 16 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_4 }
+    # }
+    # unlock_tech_tier_ordn_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_ordn_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 21 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_5 }
+    # }
+    # unlock_tech_tier_ordn_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_ordn_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 26 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_6 }
+    # }
+    # unlock_tech_tier_ordn_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_ordn_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_ordn_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 31 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_ordn_7 }
+    # }
+    # unlock_tech_tier_ordn_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_ordn_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1 # 不设置为1990，尽量避免数值溢出
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_ordn_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_ordn_7 }
+    # }
+
+    # unlock_tech_tier_vehc_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 1 }
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_1 }
+    # }
+    # unlock_tech_tier_vehc_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 6 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_2 }
+    # }
+    # unlock_tech_tier_vehc_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 11 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_3 }
+    # }
+    # unlock_tech_tier_vehc_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 16 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_4 }
+    # }
+    # unlock_tech_tier_vehc_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 21 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_5 }
+    # }
+    # unlock_tech_tier_vehc_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 26 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_6 }
+    # }
+    # unlock_tech_tier_vehc_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_vehc_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_vehc_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 31 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_vehc_6 }
+    # }
+    # unlock_tech_tier_vehc_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_vehc_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_vehc_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_land }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_vehc_7 }
+    # }
+
+    # unlock_tech_tier_air_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 1 }
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_1 }
+    # }
+    # unlock_tech_tier_air_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 6 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_2 }
+    # }
+    # unlock_tech_tier_air_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 11 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_3 }
+    # }
+    # unlock_tech_tier_air_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 16 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_4 }
+    # }
+    # unlock_tech_tier_air_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 21 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_5 }
+    # }
+    # unlock_tech_tier_air_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 26 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_6 }
+    # }
+    # unlock_tech_tier_air_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_air_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_air_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 31 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_air_7 }
+    # }
+    # unlock_tech_tier_air_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_air_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_air_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_air }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_air_7 }
+    # }
+
+    # unlock_tech_tier_naval_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 1 }
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_1 }
+    # }
+    # unlock_tech_tier_naval_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 4 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_2 }
+    # }
+    # unlock_tech_tier_naval_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 7 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_3 }
+    # }
+    # unlock_tech_tier_naval_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 10 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_4 }
+    # }
+    # unlock_tech_tier_naval_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 13 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_5 }
+    # }
+    # unlock_tech_tier_naval_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 16 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_6 }
+    # }
+    # unlock_tech_tier_naval_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_naval_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_naval_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 dockyard < 19 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_naval_7 }
+    # }
+    # unlock_tech_tier_naval_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_naval_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_naval_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_naval }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_naval_7 }
+    # }
+
+    # unlock_tech_tier_infr_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_1 }
+    # }
+    # unlock_tech_tier_infr_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_2 }
+    # }
+    # unlock_tech_tier_infr_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_3 }
+    # }
+    # unlock_tech_tier_infr_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_4 }
+    # }
+    # unlock_tech_tier_infr_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_5 }
+    # }
+    # unlock_tech_tier_infr_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_6 }
+    # }
+    # unlock_tech_tier_infr_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_infr_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_infr_7 }
+    # }
+    # unlock_tech_tier_infr_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_infr_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_infr_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_infr_7 }
+    # }
+
+    # unlock_tech_tier_prod_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 1 }
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_1 }
+    # }
+    # unlock_tech_tier_prod_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 11 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_2 }
+    # }
+    # unlock_tech_tier_prod_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 21 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_3 }
+    # }
+    # unlock_tech_tier_prod_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 31 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_4 }
+    # }
+    # unlock_tech_tier_prod_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 41 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_5 }
+    # }
+    # unlock_tech_tier_prod_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 51 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_6 }
+    # }
+    # unlock_tech_tier_prod_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_prod_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 61 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_prod_7 }
+    # }
+    # unlock_tech_tier_prod_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_prod_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_prod_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_civilian }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_prod_7 }
+    # }
+
+    # unlock_tech_tier_elec_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1918
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_1 }
+    # }
+    # unlock_tech_tier_elec_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1932
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_2 }
+    # }
+    # unlock_tech_tier_elec_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_3 }
+    # }
+    # unlock_tech_tier_elec_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1945
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_4 }
+    # }
+    # unlock_tech_tier_elec_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_5 }
+    # }
+    # unlock_tech_tier_elec_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1975
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_6 }
+    # }
+    # unlock_tech_tier_elec_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_elec_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_elec_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_elec_7 }
+    # }
+    # unlock_tech_tier_elec_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_elec_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_elec_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_engineering }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_elec_7 }
+    # }
+
+    # unlock_tech_tier_spac_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1950
+        # research_cost = 5
+        # allow_branch = { # TODO: 暂时禁用
+            # always = no
+            # # has_game_rule = {
+            # #     rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+            # #     option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 11 num_of_civilian_factories < 21 }
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_1 }
+    # }
+    # unlock_tech_tier_spac_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1955
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 21 num_of_civilian_factories < 41 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_2 }
+    # }
+    # unlock_tech_tier_spac_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 31 num_of_civilian_factories < 61 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_3 }
+    # }
+    # unlock_tech_tier_spac_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1965
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 41 num_of_civilian_factories < 81 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_4 }
+    # }
+    # unlock_tech_tier_spac_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1970
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 51 num_of_civilian_factories < 101 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_5 }
+    # }
+    # unlock_tech_tier_spac_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1980
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 61 num_of_civilian_factories < 121 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_6 }
+    # }
+    # unlock_tech_tier_spac_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_spac_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_spac_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 71 num_of_civilian_factories < 141 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_spac_7 }
+    # }
+    # unlock_tech_tier_spac_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_spac_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_spac_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_spac_7 }
+    # }
+
+    # unlock_tech_tier_nuclear_1 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_1 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1930
+        # research_cost = 5
+        # allow_branch = {
+            # has_game_rule = {
+                # rule = RULE_ID_FLTE_UNLOCK_TECH_TIER_BY_YEAR
+                # option = RULE_FLTE_UNLOCK_TECH_TIER_BY_YEAR_OPTION_TRUE
+            # }
+        # }
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_2 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier0_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 11 num_of_civilian_factories < 21 }
+            # modifier = { factor = 2 date > 1918.1.1 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 10 date > 1940.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_1 }
+    # }
+    # unlock_tech_tier_nuclear_2 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_2 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_2 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1940
+        # research_cost = 7
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_3 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier1_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 21 num_of_civilian_factories < 41 }
+            # modifier = { factor = 2 date > 1932.1.1 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 10 date > 1945.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_2 }
+    # }
+    # unlock_tech_tier_nuclear_3 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_3 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_3 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1950
+        # research_cost = 10
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_4 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier2_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 31 num_of_civilian_factories < 61 }
+            # modifier = { factor = 2 date > 1940.1.1 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 10 date > 1960.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_3 }
+    # }
+    # unlock_tech_tier_nuclear_4 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_4 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_4 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1960
+        # research_cost = 14
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_5 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier3_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 41 num_of_civilian_factories < 81 }
+            # modifier = { factor = 2 date > 1945.1.1 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 10 date > 1975.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_4 }
+    # }
+    # unlock_tech_tier_nuclear_5 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_5 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_5 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1970
+        # research_cost = 19
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_6 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier4_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 51 num_of_civilian_factories < 101 }
+            # modifier = { factor = 2 date > 1960.1.1 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 10 date > 1990.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_5 }
+    # }
+    # unlock_tech_tier_nuclear_6 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_6 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_6 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1980
+        # research_cost = 25
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_7 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier5_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 61 num_of_civilian_factories < 121 }
+            # modifier = { factor = 2 date > 1975.1.1 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 10 date > 2000.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_6 }
+    # }
+    # unlock_tech_tier_nuclear_7 = {
+        # on_research_complete = {
+            # if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_7 } }
+                # set_technology = { popup = no FLTE_tech_tier_nuclear_7 = 1 } }
+        # }
+        # show_effect_as_desc = yes
+        # start_year = 1990
+        # research_cost = 32
+        # path = { research_cost_coeff = 1 leads_to_tech = unlock_tech_tier_nuclear_8 }
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier6_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 1
+            # modifier = { factor = 0.1 num_of_military_factories < 71 num_of_civilian_factories < 141 }
+            # modifier = { factor = 2 date > 1990.1.1 }
+            # modifier = { factor = 2 date > 2000.1.1 }
+            # modifier = { factor = 10 date > 2010.1.1 }
+        # }
+        # categories = { FLTE_TC_tier_nuclear_7 }
+    # }
+    # unlock_tech_tier_nuclear_8 = {
+        # on_research_complete = { custom_effect_tooltip = unlock_tech_tier_nuclear_8_desc }
+        # show_effect_as_desc = yes
+        # start_year = 1
+        # research_cost = 65536
+        # folder = { name = FLTE_advance_folder position = { x = @unlock_nuclear_tier_branch y = @Tier7_mid } }
+        # special_project_specialization = { specialization_nuclear }
+        # ai_will_do = { base = 0.1 }
+        # categories = { FLTE_TC_tier_nuclear_7 }
+    # }
     
     nuclear_reactor = {
         enable_building = {

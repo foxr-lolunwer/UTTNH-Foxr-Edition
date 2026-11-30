@@ -22,6 +22,11 @@ technologies = {
     @Tier7_1 = 24  @Tier7_2 = 26  @Tier7_mid = 25
 
     early_ship_hull_light = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_1
         }
@@ -56,6 +61,11 @@ technologies = {
         }
     }
     basic_ship_hull_light = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_2
         }
@@ -94,6 +104,11 @@ technologies = {
         }
     }
     improved_ship_hull_light = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_3
         }
@@ -128,6 +143,11 @@ technologies = {
         }
     }
     advanced_ship_hull_light = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_4
         }
@@ -162,6 +182,11 @@ technologies = {
         }
     }
     ship_hull_light_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_5
         }
@@ -196,6 +221,11 @@ technologies = {
         }
     }
     ship_hull_light_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_6
         }
@@ -230,6 +260,11 @@ technologies = {
         }
     }
     ship_hull_light_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_7
         }
@@ -264,6 +299,11 @@ technologies = {
         }
     }
     ship_hull_light_8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_8
         }
@@ -298,6 +338,11 @@ technologies = {
         }
     }
     ship_hull_light_9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_9
         }
@@ -332,6 +377,11 @@ technologies = {
         }
     }
     ship_hull_light_10 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_light_10
         }
@@ -366,6 +416,11 @@ technologies = {
     }
 
     smoke_generator = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         naval_retreat_speed = 0.2
 
@@ -416,6 +471,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -457,6 +515,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -498,6 +559,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -539,6 +603,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -580,6 +647,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -621,6 +691,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -665,6 +738,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -709,6 +785,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -749,6 +828,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = depth_charges_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -786,6 +868,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = sonar_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -822,6 +907,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = sonar_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -858,6 +946,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = sonar_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -893,6 +984,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = sonar_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -938,6 +1032,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_naval_torpedo_cruiser
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -961,6 +1058,11 @@ technologies = {
         }
     }
     basic_ship_hull_cruiser = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_2
         }
@@ -997,6 +1099,11 @@ technologies = {
         }
     }
     improved_ship_hull_cruiser = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_3
         }
@@ -1032,6 +1139,11 @@ technologies = {
         }
     }
     advanced_ship_hull_cruiser = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_4
         }
@@ -1066,6 +1178,11 @@ technologies = {
         }
     }
     ship_hull_cruiser_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_5
         }
@@ -1100,6 +1217,11 @@ technologies = {
         }
     }
     ship_hull_cruiser_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_6
         }
@@ -1134,6 +1256,11 @@ technologies = {
         }
     }
     ship_hull_cruiser_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_7
         }
@@ -1168,6 +1295,11 @@ technologies = {
         }
     }
     ship_hull_cruiser_8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_8
         }
@@ -1202,6 +1334,11 @@ technologies = {
         }
     }
     ship_hull_cruiser_9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_9
         }
@@ -1236,6 +1373,11 @@ technologies = {
         }
     }
     ship_hull_cruiser_10 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_cruiser_10
         }
@@ -1290,6 +1432,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_naval_super_heavy_battleship
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1320,6 +1465,11 @@ technologies = {
         }
     }
     basic_ship_hull_heavy = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_heavy_2
         }
@@ -1392,6 +1542,11 @@ technologies = {
         }
     }
     improved_ship_hull_heavy = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_heavy_3
         }
@@ -1453,6 +1608,9 @@ technologies = {
                     PROJECT = sp_naval_modern_battleship
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1515,6 +1673,11 @@ technologies = {
         }
     }
     ship_hull_heavy_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_heavy_6
         }
@@ -1567,6 +1730,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = cruiser_armor_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1611,6 +1777,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = heavy_armor_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1653,6 +1822,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = heavy_armor_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1681,6 +1853,11 @@ technologies = {
     }
 
     early_ship_hull_carrier = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_carrier_conversion_bb
             ship_hull_carrier_conversion_ca
@@ -1740,6 +1917,9 @@ technologies = {
                     PROJECT = sp_naval_escort_carrier
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1795,6 +1975,9 @@ technologies = {
                 set_country_flag = PHI_did_carrier_tech
                 mark_focus_tree_layout_dirty = yes
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1839,6 +2022,9 @@ technologies = {
                     PROJECT = sp_naval_modern_carrier
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1899,6 +2085,11 @@ technologies = {
         }
     }
     ship_hull_carrier_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_carrier_6
         }
@@ -1933,6 +2124,11 @@ technologies = {
         }
     }
     ship_hull_carrier_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_carrier_7
         }
@@ -1966,6 +2162,11 @@ technologies = {
         }
     }
     ship_hull_carrier_8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_carrier_8
         }
@@ -1999,6 +2200,11 @@ technologies = {
         }
     }
     ship_hull_carrier_9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_carrier_9
         }
@@ -2032,6 +2238,11 @@ technologies = {
         }
     }
     ship_hull_carrier_10 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_carrier_10
         }
@@ -2065,6 +2276,11 @@ technologies = {
     }
 
     ship_hull_bc_carrier_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_bc_carrier_1
         }
@@ -2096,6 +2312,11 @@ technologies = {
         }
     }
     ship_hull_bc_carrier_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_bc_carrier_2
         }
@@ -2127,6 +2348,11 @@ technologies = {
         }
     }
     ship_hull_bc_carrier_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_bc_carrier_3
         }
@@ -2180,6 +2406,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_naval_midget_submarine
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2228,6 +2457,9 @@ technologies = {
                     PROJECT = sp_naval_anechoic_tiles
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2248,6 +2480,11 @@ technologies = {
         }
     }
     improved_ship_hull_submarine = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_3
         }
@@ -2281,6 +2518,11 @@ technologies = {
         }
     }
     advanced_ship_hull_submarine = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_4
         }
@@ -2313,6 +2555,11 @@ technologies = {
         }
     }
     ship_hull_submarine_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_5
         }
@@ -2345,6 +2592,11 @@ technologies = {
         }
     }
     ship_hull_submarine_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_6
         }
@@ -2377,6 +2629,11 @@ technologies = {
         }
     }
     ship_hull_submarine_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_7
         }
@@ -2409,6 +2666,11 @@ technologies = {
         }
     }
     ship_hull_submarine_8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_8
         }
@@ -2441,6 +2703,11 @@ technologies = {
         }
     }
     ship_hull_submarine_9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_9
         }
@@ -2473,6 +2740,11 @@ technologies = {
         }
     }
     ship_hull_submarine_10 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipments = {
             ship_hull_submarine_10
         }
@@ -2517,6 +2789,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2566,6 +2841,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2604,6 +2882,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2642,6 +2923,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2680,6 +2964,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2718,6 +3005,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2756,6 +3046,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2793,6 +3086,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = snorkel_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 

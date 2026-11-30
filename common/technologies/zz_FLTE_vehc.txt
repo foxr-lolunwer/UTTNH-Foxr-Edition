@@ -18,6 +18,11 @@ technologies = {
     @Tier7_1 = 24  @Tier7_2 = 26  @Tier7_mid = 25
 
 	tech_trucks = {
+		on_research_complete = {
+			FLTE_EFFECT_set_research_points_low = yes
+			set_temp_variable = { FLTE_researched_tech_tier = 1 }
+			FLTE_EFFECT_award_vehc_tech_points = yes
+		}
         enable_equipments = {
             motorized_equipment_0
         }
@@ -70,11 +75,6 @@ technologies = {
     }
     motorised_infantry = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = motorized
-            }
-        }
         sub_technologies = {
             motorized_rocket_unit
         }
@@ -97,10 +97,20 @@ technologies = {
         dependencies = { FLTE_tech_tier_vehc_2 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                load_oob = "unlock_motorized"
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = motorized
+                    }
+                }
+                hidden_effect = {
+                    load_oob = "unlock_motorized"
+                }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -130,6 +140,11 @@ technologies = {
         }
     }
     motorised_infantry2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         sub_technologies = {
             motorized_rocket_unit2
@@ -172,6 +187,11 @@ technologies = {
         }
     }
     motorised_infantry3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         sub_technologies = {
             motorized_rocket_unit3
@@ -214,6 +234,11 @@ technologies = {
         }
     }
     motorised_infantry4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         sub_technologies = {
             motorized_rocket_unit4
@@ -356,6 +381,11 @@ technologies = {
     }
 
     armored_car1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             gw_armored_car_equipment
         }
@@ -400,6 +430,11 @@ technologies = {
         }
     }
     armored_car2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             armored_car_equipment_1
         }
@@ -438,6 +473,11 @@ technologies = {
         }
     }
     armored_car3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         sub_technologies = {
             armored_car_at_upgrade
@@ -481,6 +521,11 @@ technologies = {
         }
     }
     armored_car4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             armored_car_equipment_3
         }
@@ -511,6 +556,11 @@ technologies = {
         }
     }
     armored_car5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             armored_car_equipment_4
         }
@@ -541,6 +591,11 @@ technologies = {
         }
     }
     armored_car6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             armored_car_equipment_5
         }
@@ -609,6 +664,11 @@ technologies = {
     }
 
     mechanised_infantry = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         enable_equipments = {
             mechanized_equipment_1
@@ -679,6 +739,11 @@ technologies = {
         }
     }
     mechanised_infantry2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             mechanized_equipment_2
         }
@@ -706,6 +771,11 @@ technologies = {
         }
     }
     mechanised_infantry3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             mechanized_equipment_3
         }
@@ -738,6 +808,11 @@ technologies = {
         }
     }
     mechanised_infantry4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             mechanized_equipment_4
         }
@@ -765,6 +840,11 @@ technologies = {
         }
     }
     mechanised_infantry5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         # sub_technologies = {
         #     amechanised_infantry
@@ -801,6 +881,11 @@ technologies = {
         }
     }
     mechanised_infantry6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         # sub_technologies = {
         #     amechanised_infantry1
@@ -829,6 +914,11 @@ technologies = {
         }
     }
     mechanised_infantry7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         # sub_technologies = {
         #     amechanised_infantry2
@@ -857,6 +947,11 @@ technologies = {
         }
     }
     mechanised_infantry8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         # sub_technologies = {
         #     amechanised_infantry3
@@ -889,6 +984,11 @@ technologies = {
     }
 
     heavy_mechanized_equipment_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         enable_equipments = {
             heavy_mechanized_equipment_1
@@ -937,6 +1037,11 @@ technologies = {
         }
     }
     heavy_mechanized_equipment_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         enable_equipments = {
             heavy_mechanized_equipment_2
@@ -981,6 +1086,11 @@ technologies = {
         }
     }
     heavy_mechanized_equipment_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         enable_equipments = {
             heavy_mechanized_equipment_3
@@ -1025,6 +1135,11 @@ technologies = {
         }
     }
     heavy_mechanized_equipment_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         enable_equipments = {
             heavy_mechanized_equipment_4
@@ -1069,6 +1184,11 @@ technologies = {
         }
     }
     heavy_mechanized_equipment_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         enable_equipments = {
             heavy_mechanized_equipment_5
@@ -1113,6 +1233,11 @@ technologies = {
     }
 
     amphibious_mechanized_infantry = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_1
         }
@@ -1147,6 +1272,11 @@ technologies = {
         }
     }
     amphibious_mechanized_infantry_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_2
         }
@@ -1171,6 +1301,11 @@ technologies = {
         }
     }
     amphibious_mechanized_infantry_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_3
         }
@@ -1195,6 +1330,11 @@ technologies = {
         }
     }
     amphibious_mechanized_infantry_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_4
         }
@@ -1219,6 +1359,11 @@ technologies = {
         }
     }
     amphibious_mechanized_infantry_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_5
         }
@@ -1243,6 +1388,11 @@ technologies = {
         }
     }
     amphibious_mechanized_infantry_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_6
         }
@@ -1267,6 +1417,11 @@ technologies = {
         }
     }
     amphibious_mechanized_infantry_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_mechanized_equipment_7
         }
@@ -1372,6 +1527,11 @@ technologies = {
     # }
 
     basic_train = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             train_equipment_1
         }
@@ -1430,6 +1590,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_land_super_heavy_railway_gun
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
 
         categories = {
@@ -1452,6 +1615,11 @@ technologies = {
         }
     }
     armored_train = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             train_equipment_3
         }
@@ -1495,6 +1663,11 @@ technologies = {
         }
     }
     wartime_train = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             train_equipment_2
         }
@@ -1532,6 +1705,11 @@ technologies = {
         }
     }
     train_50 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_rail_way_factor = 0.10
         repair_speed_rail_way_factor = 0.05
@@ -1573,6 +1751,11 @@ technologies = {
         }
     }
     train_60 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_rail_way_factor = 0.10
         repair_speed_rail_way_factor = 0.05
@@ -1614,6 +1797,11 @@ technologies = {
         }
     }
     train_70 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_rail_way_factor = 0.10
         repair_speed_rail_way_factor = 0.05
@@ -1655,6 +1843,11 @@ technologies = {
         }
     }
     train_80 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_rail_way_factor = 0.10
         repair_speed_rail_way_factor = 0.05
@@ -1696,6 +1889,11 @@ technologies = {
         }
     }
     train_90 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_rail_way_factor = 0.10
         repair_speed_rail_way_factor = 0.05
@@ -1737,6 +1935,11 @@ technologies = {
     }
     
     supplyhub_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_supply_node_factor = 0.20
         truck_attrition_factor = -0.05
@@ -1772,6 +1975,11 @@ technologies = {
         }
     }
     supplyhub_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_supply_node_factor = 0.20
         supply_node_range = 0.05
@@ -1807,6 +2015,11 @@ technologies = {
         }
     }
     supplyhub_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_supply_node_factor = 0.20
         supply_node_range = 0.05
@@ -1842,6 +2055,11 @@ technologies = {
         }
     }
     supplyhub_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_supply_node_factor = 0.20
         supply_node_range = 0.05
@@ -1877,6 +2095,11 @@ technologies = {
         }
     }
     supplyhub_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_supply_node_factor = 0.20
         supply_node_range = 0.05
@@ -1912,6 +2135,11 @@ technologies = {
         }
     }
     supplyhub_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         # Unknowns
         production_speed_supply_node_factor = 0.20
         supply_node_range = 0.05

@@ -661,11 +661,18 @@
   resource_expansion_coal_6: "$resource_expansion_coal$ $FLTE_LOCT_r_num_6$"
   resource_expansion_coal_6_desc: "$resource_expansion_coal$ $FLTE_LOCT_r_num_6$"
  # advance folder
-  FLTE_LOCT_sp_tech_desc: "这是一个技术积累科技，通过研究此科技可以获得对应领域的突破点。\n§R这类科技研发时间一般较长。§!"
-  FLTE_LOCT_sp_tech_cycle_desc: "通过持续研究此科技来源源不断地获得突破进度\n这是一个最终科技，恭喜你已经达到该领域的顶点！\n同时也感谢您使用此模组，下个征程再会！"
+  FLTE_research_first_tier_tt: "解锁 §Y$TIER$§!"
+  FLTE_research_points_preview_tt: "[FLTE_GetResearchPointsTooltip]"
+  FLTE_research_points_full_tt: "下一级[FLTE_GetResearchPointsDomain]等级突破进度 [?FLTE_research_preview_points|0]+[?FLTE_tech_point_award|0]/[?FLTE_research_preview_threshold|0]"
+  FLTE_research_points_reduced_tt: "下一级[FLTE_GetResearchPointsDomain]等级突破进度 [?FLTE_research_preview_points|0]+§R[?FLTE_tech_point_award|0]§!/[?FLTE_research_preview_threshold|0]，因科技等级低于当前领域等级，科技点获取量已降低"
+  FLTE_research_points_none_tt: "因科技等级低于当前领域等级，研发当前科技不会获得[FLTE_GetResearchPointsDomain]的科技点"
+  FLTE_research_points_max_tt: "您已经到达了[FLTE_GetResearchPointsDomain]领域的最高等级"
+  FLTE_LOCT_sp_tech_first_desc: "研发后直接解锁对应领域的 I 级。"
+  FLTE_LOCT_sp_tech_desc: "这项科技为对应领域提供科技点，数值等于本国该领域当前等级累计门槛的一半。\n§R这类科技研发时间一般较长。§!"
+  FLTE_LOCT_sp_tech_cycle_desc: "这是该领域最后一项技术积累科技。"
 
   sp_land_1: "$FLTE_LOCT_tech_name_sp_tech$$specialization_land_short$ $FLTE_LOCT_r_num_1$"
-  sp_land_1_desc: "$FLTE_LOCT_sp_tech_desc$"
+  sp_land_1_desc: "$FLTE_LOCT_sp_tech_first_desc$"
   sp_land_2: "$FLTE_LOCT_tech_name_sp_tech$$specialization_land_short$ $FLTE_LOCT_r_num_2$"
   sp_land_2_desc: "$FLTE_LOCT_sp_tech_desc$"
   sp_land_3: "$FLTE_LOCT_tech_name_sp_tech$$specialization_land_short$ $FLTE_LOCT_r_num_3$"
@@ -682,7 +689,7 @@
   sp_land_8_desc: "$FLTE_LOCT_sp_tech_cycle_desc$"
 
   sp_naval_1: "$FLTE_LOCT_tech_name_sp_tech$$specialization_naval_short$ $FLTE_LOCT_r_num_1$"
-  sp_naval_1_desc: "$FLTE_LOCT_sp_tech_desc$"
+  sp_naval_1_desc: "$FLTE_LOCT_sp_tech_first_desc$"
   sp_naval_2: "$FLTE_LOCT_tech_name_sp_tech$$specialization_naval_short$ $FLTE_LOCT_r_num_2$"
   sp_naval_2_desc: "$FLTE_LOCT_sp_tech_desc$"
   sp_naval_3: "$FLTE_LOCT_tech_name_sp_tech$$specialization_naval_short$ $FLTE_LOCT_r_num_3$"
@@ -699,7 +706,7 @@
   sp_naval_8_desc: "$FLTE_LOCT_sp_tech_cycle_desc$"
 
   sp_air_1: "$FLTE_LOCT_tech_name_sp_tech$$specialization_air_short$ $FLTE_LOCT_r_num_1$"
-  sp_air_1_desc: "$FLTE_LOCT_sp_tech_desc$"
+  sp_air_1_desc: "$FLTE_LOCT_sp_tech_first_desc$"
   sp_air_2: "$FLTE_LOCT_tech_name_sp_tech$$specialization_air_short$ $FLTE_LOCT_r_num_2$"
   sp_air_2_desc: "$FLTE_LOCT_sp_tech_desc$"
   sp_air_3: "$FLTE_LOCT_tech_name_sp_tech$$specialization_air_short$ $FLTE_LOCT_r_num_3$"
@@ -716,7 +723,7 @@
   sp_air_8_desc: "$FLTE_LOCT_sp_tech_cycle_desc$"
 
   sp_civilian_1: "$FLTE_LOCT_tech_name_sp_tech$$specialization_civilian_short$ $FLTE_LOCT_r_num_1$"
-  sp_civilian_1_desc: "$FLTE_LOCT_sp_tech_desc$"
+  sp_civilian_1_desc: "$FLTE_LOCT_sp_tech_first_desc$"
   sp_civilian_2: "$FLTE_LOCT_tech_name_sp_tech$$specialization_civilian_short$ $FLTE_LOCT_r_num_2$"
   sp_civilian_2_desc: "$FLTE_LOCT_sp_tech_desc$"
   sp_civilian_3: "$FLTE_LOCT_tech_name_sp_tech$$specialization_civilian_short$ $FLTE_LOCT_r_num_3$"
@@ -733,7 +740,7 @@
   sp_civilian_8_desc: "$FLTE_LOCT_sp_tech_cycle_desc$"
 
   sp_engineering_1: "$FLTE_LOCT_tech_name_sp_tech$$specialization_engineering_short$ $FLTE_LOCT_r_num_1$"
-  sp_engineering_1_desc: "$FLTE_LOCT_sp_tech_desc$"
+  sp_engineering_1_desc: "$FLTE_LOCT_sp_tech_first_desc$"
   sp_engineering_2: "$FLTE_LOCT_tech_name_sp_tech$$specialization_engineering_short$ $FLTE_LOCT_r_num_2$"
   sp_engineering_2_desc: "$FLTE_LOCT_sp_tech_desc$"
   sp_engineering_3: "$FLTE_LOCT_tech_name_sp_tech$$specialization_engineering_short$ $FLTE_LOCT_r_num_3$"
@@ -750,7 +757,7 @@
   sp_engineering_8_desc: "$FLTE_LOCT_sp_tech_cycle_desc$"
 
   sp_nuclear_1: "$FLTE_LOCT_tech_name_sp_tech$$specialization_nuclear_short$ $FLTE_LOCT_r_num_1$"
-  sp_nuclear_1_desc: "$FLTE_LOCT_sp_tech_desc$"
+  sp_nuclear_1_desc: "$FLTE_LOCT_sp_tech_first_desc$"
   sp_nuclear_2: "$FLTE_LOCT_tech_name_sp_tech$$specialization_nuclear_short$ $FLTE_LOCT_r_num_2$"
   sp_nuclear_2_desc: "$FLTE_LOCT_sp_tech_desc$"
   sp_nuclear_3: "$FLTE_LOCT_tech_name_sp_tech$$specialization_nuclear_short$ $FLTE_LOCT_r_num_3$"

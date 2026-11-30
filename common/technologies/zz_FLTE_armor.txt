@@ -25,17 +25,6 @@ technologies = {
     gwtank_chassis = {
         # Unknowns
         show_equipment_icon = yes
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = light_armor
-            }
-            NOT = {
-                has_template_containing_unit = heavy_armor
-            }
-            NOT = {
-                has_template_containing_unit = medium_armor
-            }
-        }
 
         enable_equipments = {
             light_tank_chassis_0
@@ -97,23 +86,39 @@ technologies = {
         dependencies = { FLTE_tech_tier_vehc_2 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                if = {
-                    limit = {
-                        has_tech = motorised_infantry
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = light_armor
                     }
-                    load_oob = "unlock_tanks_mot"
+                    NOT = {
+                        has_template_containing_unit = heavy_armor
+                    }
+                    NOT = {
+                        has_template_containing_unit = medium_armor
+                    }
                 }
-                if = {
-                    limit = {
-                        NOT = {
+                hidden_effect = {
+                    if = {
+                        limit = {
                             has_tech = motorised_infantry
                         }
+                        load_oob = "unlock_tanks_mot"
                     }
-                    load_oob = "unlock_tanks"
+                    if = {
+                        limit = {
+                            NOT = {
+                                has_tech = motorised_infantry
+                            }
+                        }
+                        load_oob = "unlock_tanks"
+                    }
                 }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -145,17 +150,6 @@ technologies = {
     }
     basic_light_tank_chassis = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = light_armor
-            }
-            NOT = {
-                has_template_containing_unit = heavy_armor
-            }
-            NOT = {
-                has_template_containing_unit = medium_armor
-            }
-        }
 
         enable_equipments = {
             light_tank_chassis_1
@@ -174,30 +168,46 @@ technologies = {
         dependencies = { FLTE_tech_tier_vehc_3 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                if = {
-                    limit = {
-                        has_tech = motorised_infantry
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = light_armor
                     }
-                    load_oob = "unlock_tanks_mot"
+                    NOT = {
+                        has_template_containing_unit = heavy_armor
+                    }
+                    NOT = {
+                        has_template_containing_unit = medium_armor
+                    }
                 }
-                if = {
-                    limit = {
-                        NOT = {
+                hidden_effect = {
+                    if = {
+                        limit = {
                             has_tech = motorised_infantry
                         }
+                        load_oob = "unlock_tanks_mot"
                     }
-                    load_oob = "unlock_tanks"
-                }
-                if = {
-                    limit = {
-                        original_tag = ITA
-                        has_completed_focus = ITA_italian_tankettes
+                    if = {
+                        limit = {
+                            NOT = {
+                                has_tech = motorised_infantry
+                            }
+                        }
+                        load_oob = "unlock_tanks"
                     }
-                    ITA_add_improved_light_tank_templates = yes
+                    if = {
+                        limit = {
+                            original_tag = ITA
+                            has_completed_focus = ITA_italian_tankettes
+                        }
+                        ITA_add_improved_light_tank_templates = yes
+                    }
                 }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -273,6 +283,9 @@ technologies = {
                     }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -326,6 +339,11 @@ technologies = {
         }
     }
     advanced_light_tank_chassis = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_3
             light_tank_destroyer_chassis_3
@@ -368,6 +386,11 @@ technologies = {
         }
     }
     modern_light_tank_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_4
             light_tank_destroyer_chassis_4
@@ -408,6 +431,11 @@ technologies = {
         }
     }
     modern_light_tank_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_5
             light_tank_destroyer_chassis_5
@@ -447,6 +475,11 @@ technologies = {
         }
     }
     modern_light_tank_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_6
             light_tank_destroyer_chassis_6
@@ -486,6 +519,11 @@ technologies = {
         }
     }
     modern_light_tank_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_7
             light_tank_destroyer_chassis_7
@@ -525,6 +563,11 @@ technologies = {
         }
     }
     modern_light_tank_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_8
             light_tank_destroyer_chassis_8
@@ -564,6 +607,11 @@ technologies = {
         }
     }
     modern_light_tank_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_chassis_9
             light_tank_destroyer_chassis_9
@@ -603,6 +651,11 @@ technologies = {
     }
 
     amphibious_tank_chassis = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             amphibious_tank_chassis_1
         }
@@ -651,6 +704,11 @@ technologies = {
         }
     }
     amphibious_drive = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             light_tank_amphibious_chassis_0
             medium_tank_amphibious_chassis_0
@@ -708,17 +766,6 @@ technologies = {
 
     basic_medium_tank_chassis = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = light_armor
-            }
-            NOT = {
-                has_template_containing_unit = heavy_armor
-            }
-            NOT = {
-                has_template_containing_unit = medium_armor
-            }
-        }
 
         enable_equipments = {
             medium_tank_chassis_1
@@ -737,23 +784,39 @@ technologies = {
         dependencies = { FLTE_tech_tier_vehc_3 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                if = {
-                    limit = {
-                        has_tech = motorised_infantry
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = light_armor
                     }
-                    load_oob = "unlock_tanks_mot"
+                    NOT = {
+                        has_template_containing_unit = heavy_armor
+                    }
+                    NOT = {
+                        has_template_containing_unit = medium_armor
+                    }
                 }
-                if = {
-                    limit = {
-                        NOT = {
+                hidden_effect = {
+                    if = {
+                        limit = {
                             has_tech = motorised_infantry
                         }
+                        load_oob = "unlock_tanks_mot"
                     }
-                    load_oob = "unlock_tanks"
+                    if = {
+                        limit = {
+                            NOT = {
+                                has_tech = motorised_infantry
+                            }
+                        }
+                        load_oob = "unlock_tanks"
+                    }
                 }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -886,6 +949,9 @@ technologies = {
                     }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1001,6 +1067,9 @@ technologies = {
                     }
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1049,6 +1118,11 @@ technologies = {
         is_special_project_tech = yes
     }
     main_battle_tank_chassis_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             # TODO: 临时
             modern_tank_chassis_0
@@ -1098,6 +1172,11 @@ technologies = {
         }
     }
     main_battle_tank_chassis_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             modern_tank_chassis_2
             modern_tank_destroyer_chassis_2
@@ -1133,6 +1212,11 @@ technologies = {
         }
     }
     main_battle_tank_chassis_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             modern_tank_chassis_3
             modern_tank_destroyer_chassis_3
@@ -1172,6 +1256,11 @@ technologies = {
         }
     }
     main_battle_tank_chassis_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             modern_tank_chassis_4
             modern_tank_destroyer_chassis_4
@@ -1207,6 +1296,11 @@ technologies = {
         }
     }
     main_battle_tank_chassis_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             modern_tank_chassis_5
             modern_tank_destroyer_chassis_5
@@ -1245,6 +1339,11 @@ technologies = {
         }
     }
     main_battle_tank_chassis_6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             modern_tank_chassis_6
             modern_tank_destroyer_chassis_6
@@ -1284,6 +1383,11 @@ technologies = {
         }
     }
     main_battle_tank_chassis_7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             modern_tank_chassis_7
             modern_tank_destroyer_chassis_7
@@ -1321,17 +1425,6 @@ technologies = {
 
     basic_heavy_tank_chassis = {
         # Unknowns
-        on_research_complete_limit = {
-            NOT = {
-                has_template_containing_unit = light_armor
-            }
-            NOT = {
-                has_template_containing_unit = heavy_armor
-            }
-            NOT = {
-                has_template_containing_unit = medium_armor
-            }
-        }
 
         enable_equipments = {
             heavy_tank_chassis_1
@@ -1350,23 +1443,39 @@ technologies = {
         dependencies = { FLTE_tech_tier_vehc_3 = 1 }
 
         on_research_complete = {
-            hidden_effect = {
-                if = {
-                    limit = {
-                        has_tech = motorised_infantry
+            if = {
+                limit = {
+                    NOT = {
+                        has_template_containing_unit = light_armor
                     }
-                    load_oob = "unlock_tanks_mot"
+                    NOT = {
+                        has_template_containing_unit = heavy_armor
+                    }
+                    NOT = {
+                        has_template_containing_unit = medium_armor
+                    }
                 }
-                if = {
-                    limit = {
-                        NOT = {
+                hidden_effect = {
+                    if = {
+                        limit = {
                             has_tech = motorised_infantry
                         }
+                        load_oob = "unlock_tanks_mot"
                     }
-                    load_oob = "unlock_tanks"
+                    if = {
+                        limit = {
+                            NOT = {
+                                has_tech = motorised_infantry
+                            }
+                        }
+                        load_oob = "unlock_tanks"
+                    }
                 }
+                custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
             }
-            custom_effect_tooltip = UNLOCK_DIVISION_TEMPLATE
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1427,6 +1536,9 @@ technologies = {
                 }
                 ITA_add_improved_heavy_tank_templates = yes
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1488,6 +1600,9 @@ technologies = {
                 }
                 ITA_add_advanced_heavy_tank_templates = yes
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1514,6 +1629,11 @@ technologies = {
         }
     }
     cw_heavy_tank_chassis = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             heavy_tank_chassis_4
             heavy_tank_destroyer_chassis_4
@@ -1549,6 +1669,11 @@ technologies = {
         }
     }
     cw_heavy_tank_chassis_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             heavy_tank_chassis_5
             heavy_tank_destroyer_chassis_5
@@ -1584,6 +1709,11 @@ technologies = {
         }
     }
     cw_heavy_tank_chassis_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             heavy_tank_chassis_6
             heavy_tank_destroyer_chassis_6
@@ -1620,6 +1750,11 @@ technologies = {
     }
 
     para_tank_chassis_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             para_tank_chassis_1
         }
@@ -1644,6 +1779,11 @@ technologies = {
         ai_will_do = { base = 0 } # AI不会空降，研究这个没必要
     }
     para_tank_chassis_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             para_tank_chassis_2
         }
@@ -1665,6 +1805,11 @@ technologies = {
         ai_will_do = { base = 0 }
     }
     para_tank_chassis_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             para_tank_chassis_3
         }
@@ -1686,6 +1831,11 @@ technologies = {
         ai_will_do = { base = 0 }
     }
     para_tank_chassis_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             para_tank_chassis_4
         }
@@ -1707,6 +1857,11 @@ technologies = {
     }
     
     wheeled_tank_chassis_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             wheeled_tank_chassis_1
         }
@@ -1731,6 +1886,11 @@ technologies = {
         ai_will_do = { base = 1 }
     }
     wheeled_tank_chassis_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             wheeled_tank_chassis_2
         }
@@ -1752,6 +1912,11 @@ technologies = {
         ai_will_do = { base = 1 }
     }
     wheeled_tank_chassis_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
+        }
         enable_equipments = {
             wheeled_tank_chassis_3
         }
@@ -1856,6 +2021,9 @@ technologies = {
                     PROJECT = sp_land_land_cruiser
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1886,6 +2054,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_1_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1936,6 +2107,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_2_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1986,6 +2160,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_3_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2032,6 +2209,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2082,6 +2262,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2132,6 +2315,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2184,6 +2370,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2235,6 +2424,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2284,6 +2476,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = armor_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2330,6 +2525,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_1_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2376,6 +2574,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_2_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2422,6 +2623,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_3_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2468,6 +2672,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2514,6 +2721,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2565,6 +2775,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2611,6 +2824,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2662,6 +2878,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -2707,6 +2926,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = engine_tech_4_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_vehc_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 

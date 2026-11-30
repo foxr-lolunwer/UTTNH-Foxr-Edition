@@ -46,6 +46,9 @@ technologies = {
             custom_effect_tooltip = medium_battery_advice_tt
             custom_effect_tooltip = heavy_battery_advice_tt
             custom_effect_tooltip = secondary_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -89,6 +92,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = light_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -110,6 +116,11 @@ technologies = {
         }
     }
     basic_light_shell = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         destroyer = {
             lg_attack = 0.05
@@ -175,6 +186,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = light_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -196,6 +210,11 @@ technologies = {
         }
     }
     improved_light_shell = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         destroyer = {
             lg_attack = 0.05
@@ -261,6 +280,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = light_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -282,6 +304,11 @@ technologies = {
         }
     }
     light_battery60 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_60_light_battery
             ship_60_light_battery_dp
@@ -317,6 +344,11 @@ technologies = {
         }
     }
     light_battery70 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_70_light_battery
             ship_70_light_battery_dp
@@ -352,6 +384,11 @@ technologies = {
         }
     }
     light_battery80 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_80_light_battery
             ship_80_light_battery_dp
@@ -387,6 +424,11 @@ technologies = {
         }
     }
     light_battery90 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_90_light_battery
             ship_90_light_battery_dp
@@ -421,6 +463,11 @@ technologies = {
         }
     }
     ship_light_ASM_battery_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_light_ASM_battery_1
         }
@@ -455,6 +502,11 @@ technologies = {
         }
     }
     ship_light_ASM_battery_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_light_ASM_battery_2
         }
@@ -488,6 +540,11 @@ technologies = {
         }
     }
     ship_light_ASM_battery_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_light_ASM_battery_3
         }
@@ -521,6 +578,11 @@ technologies = {
         }
     }
     ship_light_ASM_battery_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_light_ASM_battery_4
         }
@@ -555,6 +617,11 @@ technologies = {
         }
     }
     ship_light_ASM_battery_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_light_ASM_battery_5
         }
@@ -590,6 +657,11 @@ technologies = {
         }
     }
     ship_ciws_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_ciws_1
         }
@@ -620,6 +692,11 @@ technologies = {
         }
     }
     ship_ciws_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_ciws_2
         }
@@ -663,6 +740,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = heavy_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -702,6 +782,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = heavy_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -741,6 +824,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = heavy_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -767,6 +853,11 @@ technologies = {
         }
     }
     basic_heavy_shell = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         battleship = {
             hg_attack = 0.05
@@ -804,6 +895,11 @@ technologies = {
         }
     }
     improved_heavy_shell = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         battleship = {
             hg_attack = 0.05
@@ -841,6 +937,11 @@ technologies = {
         }
     }
     ship_heavy_ASM_battery_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_heavy_ASM_battery_1
         }
@@ -868,6 +969,11 @@ technologies = {
         }
     }
     ship_heavy_ASM_battery_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_heavy_ASM_battery_2
         }
@@ -894,6 +1000,11 @@ technologies = {
         }
     }
     ship_heavy_ASM_battery_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_heavy_ASM_battery_3
         }
@@ -920,6 +1031,11 @@ technologies = {
         }
     }
     ship_heavy_ASM_battery_4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_heavy_ASM_battery_4
         }
@@ -946,6 +1062,11 @@ technologies = {
         }
     }
     ship_heavy_ASM_battery_5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_heavy_ASM_battery_5
         }
@@ -986,6 +1107,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = secondary_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1025,6 +1149,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = secondary_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1065,6 +1192,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = secondary_battery_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1104,6 +1234,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1133,6 +1266,11 @@ technologies = {
         }
     }
     magnetic_detonator = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         xp_research_type = navy
         xp_boost_cost = 50
@@ -1188,6 +1326,11 @@ technologies = {
         }
     }
     homing_torpedo = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         xp_research_type = navy
         xp_boost_cost = 50
@@ -1253,6 +1396,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1287,6 +1433,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1321,6 +1470,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1355,6 +1507,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
 
         categories = {
@@ -1387,6 +1542,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1420,6 +1578,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1453,6 +1614,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1486,6 +1650,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1518,6 +1685,9 @@ technologies = {
 
         on_research_complete = {
             custom_effect_tooltip = torpedo_advice_tt
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -1539,6 +1709,11 @@ technologies = {
         }
     }
     damage_control_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         critical_receive_chance = -0.1
         naval_critical_effect_factor = -0.1
@@ -1587,6 +1762,11 @@ technologies = {
         }
     }
     damage_control_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         critical_receive_chance = -0.1
         naval_critical_effect_factor = -0.1
@@ -1629,6 +1809,11 @@ technologies = {
         }
     }
     damage_control_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         critical_receive_chance = -0.1
         naval_critical_effect_factor = -0.1
@@ -1671,6 +1856,11 @@ technologies = {
         }
     }
     fire_control_methods_1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         battleship = {
             lg_attack = 0.05
@@ -1718,6 +1908,11 @@ technologies = {
         }
     }
     fire_control_methods_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         xp_research_type = navy
         xp_boost_cost = 50
@@ -1763,6 +1958,11 @@ technologies = {
         }
     }
     fire_control_methods_3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         battleship = {
             lg_attack = 0.15
@@ -1815,6 +2015,11 @@ technologies = {
         }
     }
     basic_naval_mines = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_mine_layer_1
         }
@@ -1861,6 +2066,11 @@ technologies = {
         }
     }
     submarine_mine_laying = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             ship_mine_layer_sub
         }
@@ -1894,6 +2104,11 @@ technologies = {
         }
     }
     improved_submarine_mine_laying = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         submarine = {
             mines_planting = 0.2
@@ -1927,6 +2142,11 @@ technologies = {
         }
     }
     improved_naval_mines = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         naval_mines_damage_factor = 0.3
 
@@ -1969,6 +2189,11 @@ technologies = {
         }
     }
     degaussing = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         naval_mines_effect_reduction = 0.5
         destroyer = {
@@ -2013,6 +2238,11 @@ technologies = {
         }
     }
     advanced_naval_mines = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         naval_mines_damage_factor = 0.3
 
@@ -2045,6 +2275,11 @@ technologies = {
         }
     }
     airdrop_mines_bba = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             airdropped_mines
         }
@@ -2074,6 +2309,11 @@ technologies = {
         }
     }
     airsweep_mines_bba = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         enable_equipment_modules = {
             demining_coil
         }
@@ -2113,6 +2353,9 @@ technologies = {
                 localization_key = SP_UNLOCK_PROJECT
                 PROJECT = sp_naval_support_ships
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_naval_tech_points = yes
         }
         special_project_specialization = { specialization_naval }
 
@@ -2145,6 +2388,11 @@ technologies = {
         }
     }
     mtg_landing_craft = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         amphibious_invasion_defence = 0.15
         naval_invasion_prep_days = -10
@@ -2216,6 +2464,11 @@ technologies = {
         }
     }
     mtg_tank_landing_craft = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_naval_tech_points = yes
+        }
         # Unknowns
         amphibious_invasion = 0.25
         amphibious_invasion_defence = 0.5

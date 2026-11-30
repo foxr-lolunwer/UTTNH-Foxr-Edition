@@ -23,6 +23,11 @@ technologies = {
     @Tier7_1 = 24  @Tier7_2 = 26  @Tier7_mid = 25
 
     infantry_weapons = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_0
         }
@@ -53,6 +58,11 @@ technologies = {
         }
     }
     infantry_weapons1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_1
         }
@@ -97,6 +107,11 @@ technologies = {
         }
     }
     infantry_weapons2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_cavalry = {
             soft_attack = 0.05
         }
@@ -151,6 +166,11 @@ technologies = {
         }
     }
     improved_infantry_weapons = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_2
         }
@@ -184,6 +204,11 @@ technologies = {
         }
     }
     improved_infantry_weapons_2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_cavalry = {
             soft_attack = 0.05
         }
@@ -223,6 +248,11 @@ technologies = {
         }
     }
     advanced_infantry_weapons = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_3
         }
@@ -256,6 +286,11 @@ technologies = {
         }
     }
     advanced_infantry_weapons2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_cavalry = {
             soft_attack = 0.05
         }
@@ -295,6 +330,11 @@ technologies = {
         }
     }
     infantry_cw1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_4
         }
@@ -328,6 +368,11 @@ technologies = {
         }
     }
     infantry_cw2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_5
         }
@@ -361,6 +406,11 @@ technologies = {
         }
     }
     infantry_cw3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_6
         }
@@ -379,6 +429,11 @@ technologies = {
         }
     }
     infantry_cw4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_7
         }
@@ -397,6 +452,11 @@ technologies = {
         }
     }
     infantry_cw5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             infantry_equipment_8
         }
@@ -415,6 +475,11 @@ technologies = {
         }
     }
     infantry_at = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             hard_attack = 0.25
             ap_attack = 0.25
@@ -461,6 +526,11 @@ technologies = {
         }
     }
     infantry_at2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             hard_attack = 0.25
             ap_attack = 1
@@ -507,6 +577,11 @@ technologies = {
         }
     }
     infantry_at3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             hard_attack = 0.25
             ap_attack = 1
@@ -545,6 +620,11 @@ technologies = {
         }
     }
     infantry_at4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             hard_attack = 0.25
             ap_attack = 1
@@ -584,6 +664,11 @@ technologies = {
         }
     }
     infantry_at5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             hard_attack = 0.25
             ap_attack = 1
@@ -622,6 +707,11 @@ technologies = {
         }
     }
     infantry_at6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             hard_attack = 0.15
             ap_attack = 1
@@ -655,6 +745,11 @@ technologies = {
         }
     }
     infantry_aa1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             air_attack = 0.10
             defense = 0.02
@@ -693,6 +788,11 @@ technologies = {
         }
     }
     infantry_aa2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             air_attack = 0.10
             defense = 0.02
@@ -731,6 +831,11 @@ technologies = {
         }
     }
     infantry_aa3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_all_infantry = {
             air_attack = 0.10
             defense = 0.02
@@ -768,6 +873,11 @@ technologies = {
         }
     }
     night_vision = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         land_night_attack = 0.1
 
@@ -804,6 +914,11 @@ technologies = {
         }
     }
     night_vision2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         land_night_attack = 0.15
 
@@ -840,6 +955,11 @@ technologies = {
         }
     }
     night_vision3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         land_night_attack = 0.20
 
@@ -877,6 +997,11 @@ technologies = {
         }
     }
     night_vision4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         land_night_attack = 0.25
 
@@ -914,6 +1039,11 @@ technologies = {
         }
     }
     night_vision5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         # Unknowns
         land_night_attack = 0.30
 
@@ -950,6 +1080,11 @@ technologies = {
         }
     }
     support_weapons = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 1 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_subunits = {
 			fire_support
 			mot_fire_support
@@ -1008,6 +1143,11 @@ technologies = {
         }
     }
     support_weapons2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1072,6 +1212,11 @@ technologies = {
         }
     }
     support_weapons3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1124,6 +1269,11 @@ technologies = {
         }
     }
     support_weapons4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1176,6 +1326,11 @@ technologies = {
         }
     }
     support_weapons5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1228,6 +1383,11 @@ technologies = {
         }
     }
     support_weapons6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1280,6 +1440,11 @@ technologies = {
         }
     }
     support_weapons7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1332,6 +1497,11 @@ technologies = {
         }
     }
     support_weapons8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1384,6 +1554,11 @@ technologies = {
         }
     }
     support_weapons9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         field_guns = {
 			defense = 0.1
 			soft_attack = 0.1
@@ -1468,6 +1643,9 @@ technologies = {
                     PROJECT = sp_land_super_heavy_howitzer
                 }
             }
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
         }
         special_project_specialization = { specialization_land }
 
@@ -1495,6 +1673,11 @@ technologies = {
         }
     }
     interwar_artillery = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         artillery = {
             soft_attack = 0.05
         }
@@ -1551,6 +1734,11 @@ technologies = {
         }
     }
     artillery1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         armored_car = {
             soft_attack = 0.1
         }
@@ -1598,6 +1786,11 @@ technologies = {
         }
     }
     artillery2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         artillery = {
             soft_attack = 0.1
         }
@@ -1644,6 +1837,11 @@ technologies = {
         }
     }
     artillery3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         artillery = {
             soft_attack = 0.1
         }
@@ -1688,6 +1886,11 @@ technologies = {
         }
     }
     artillery4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         armored_car = {
             soft_attack = 0.1
         }
@@ -1730,6 +1933,11 @@ technologies = {
         }
     }
     artillery5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         artillery = {
             soft_attack = 0.1
         }
@@ -1779,6 +1987,11 @@ technologies = {
         }
     }
     cwart1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             artillery_equipment_4
         }
@@ -1811,6 +2024,11 @@ technologies = {
         }
     }
     cwart2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             artillery_equipment_5
         }
@@ -1842,6 +2060,11 @@ technologies = {
         }
     }
     cwart3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             artillery_equipment_6
         }
@@ -1870,6 +2093,11 @@ technologies = {
         }
     }
     cwart4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             artillery_equipment_7
         }
@@ -1901,6 +2129,11 @@ technologies = {
         }
     }
     cwart5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             artillery_equipment_8
         }
@@ -1946,6 +2179,11 @@ technologies = {
         }
     }
     rocket_artillery = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             rocket_artillery_equipment_1
         }
@@ -1979,6 +2217,11 @@ technologies = {
         }
     }
     rocket_artillery2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_rocket_artillery = {
             soft_attack = 0.15
         }
@@ -2010,6 +2253,11 @@ technologies = {
         }
     }
     rocket_artillery3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_rocket_artillery = {
             soft_attack = 0.15
         }
@@ -2041,6 +2289,11 @@ technologies = {
         }
     }
     rocket_artillery4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         motorized_rocket_brigade = {
             soft_attack = 0.3
         }
@@ -2075,6 +2328,11 @@ technologies = {
         }
     }
     rocket_artillery5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         motorized_rocket_brigade = {
             soft_attack = 0.3
         }
@@ -2106,6 +2364,11 @@ technologies = {
         }
     }
     rocket_artillery6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         motorized_rocket_brigade = {
             soft_attack = 0.3
         }
@@ -2140,6 +2403,11 @@ technologies = {
         }
     }
     rocket_artillery7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         motorized_rocket_brigade = {
             soft_attack = 0.3
         }
@@ -2171,6 +2439,11 @@ technologies = {
         }
     }
     rocket_artillery8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         motorized_rocket_brigade = {
             soft_attack = 0.3
         }
@@ -2201,6 +2474,11 @@ technologies = {
         }
     }
     interwar_antiair = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         armored_car = {
             hard_attack = 0.1
         }
@@ -2267,6 +2545,11 @@ technologies = {
         }
     }
     antiair1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         anti_air = {
             air_attack = 0.1
         }
@@ -2318,6 +2601,11 @@ technologies = {
         }
     }
     antiair2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         armored_car = {
             hard_attack = 0.1
         }
@@ -2367,6 +2655,11 @@ technologies = {
         }
     }
     antiair3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         anti_air = {
             air_attack = 0.1
         }
@@ -2421,6 +2714,11 @@ technologies = {
         }
     }
     antiair4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         anti_air = {
             air_attack = 0.1
         }
@@ -2472,6 +2770,11 @@ technologies = {
         }
     }
     antiair5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         armored_car = {
             hard_attack = 0.1
         }
@@ -2521,6 +2824,11 @@ technologies = {
         }
     }
     antiair6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_air_equipment_4
         }
@@ -2564,6 +2872,11 @@ technologies = {
         }
     }
     antiair7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_air_equipment_5
         }
@@ -2607,6 +2920,11 @@ technologies = {
         }
     }
     antiair8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_air_equipment_6
         }
@@ -2649,6 +2967,11 @@ technologies = {
         }
     }
     antiair9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_air_equipment_7
         }
@@ -2692,6 +3015,11 @@ technologies = {
         }
     }
     antiair10 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_air_equipment_8
         }
@@ -2733,6 +3061,11 @@ technologies = {
         }
     }
     interwar_antitank = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 2 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_subunits = {
 			anti_tank_battery
 		}
@@ -2815,6 +3148,11 @@ technologies = {
         }
     }
     antitank1 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_anti_tank = {
             hard_attack = 0.1
             ap_attack = 0.2
@@ -2878,6 +3216,11 @@ technologies = {
         }
     }
     antitank2 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 3 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         mot_anti_tank_brigade = {
             hard_attack = 0.1
             ap_attack = 0.1
@@ -2952,6 +3295,11 @@ technologies = {
         }
     }
     antitank3 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_anti_tank = {
             hard_attack = 0.1
             ap_attack = 0.1
@@ -3019,6 +3367,11 @@ technologies = {
         }
     }
     antitank4 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 4 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         category_anti_tank = {
             hard_attack = 0.1
             ap_attack = 0.1
@@ -3081,6 +3434,11 @@ technologies = {
         }
     }
     antitank5 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         armored_car = {
             ap_attack = 0.1
         }
@@ -3148,6 +3506,11 @@ technologies = {
         }
     }
     antitank6 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 5 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_tank_equipment_4
         }
@@ -3210,6 +3573,11 @@ technologies = {
         }
     }
     antitank7 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_tank_equipment_5
         }
@@ -3271,6 +3639,11 @@ technologies = {
         }
     }
     antitank8 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 6 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_tank_equipment_6
         }
@@ -3332,6 +3705,11 @@ technologies = {
         }
     }
     antitank9 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_tank_equipment_7
         }
@@ -3394,6 +3772,11 @@ technologies = {
         }
     }
     antitank10 = {
+        on_research_complete = {
+            FLTE_EFFECT_set_research_points_low = yes
+            set_temp_variable = { FLTE_researched_tech_tier = 7 }
+            FLTE_EFFECT_award_ordn_tech_points = yes
+        }
         enable_equipments = {
             anti_tank_equipment_8
         }

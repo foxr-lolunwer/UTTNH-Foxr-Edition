@@ -14,7 +14,7 @@ FLTE_cheat_decision_categories = {
         }
         complete_effect = {
             if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_1 } }
-                set_technology = { FLTE_tech_tier_infr_1 = 1 }
+                FLTE_EFFECT_unlock_infr_first_tech_level = yes
             }
             if = { limit = { NOT = { has_tech = capacity_industrial_construction } }
                 set_technology = { capacity_industrial_construction = 1 }

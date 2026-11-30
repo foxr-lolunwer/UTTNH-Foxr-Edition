@@ -1,0 +1,1446 @@
+# 领域科技点为累计值，各领域默认共用这组等级门槛。
+@FLTE_tech_threshold_tier_1 = 30
+@FLTE_tech_threshold_tier_2 = 60
+@FLTE_tech_threshold_tier_3 = 120
+@FLTE_tech_threshold_tier_4 = 240
+@FLTE_tech_threshold_tier_5 = 480
+@FLTE_tech_threshold_tier_6 = 960
+@FLTE_tech_threshold_tier_7 = 1920
+
+FLTE_EFFECT_init_research_thresholds = {
+	set_variable = { global.FLTE_tech_threshold_ordn_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_ordn_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_ordn_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_ordn_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_ordn_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_ordn_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_ordn_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_vehc_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_vehc_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_vehc_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_vehc_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_vehc_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_vehc_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_vehc_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_air_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_air_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_air_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_air_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_air_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_air_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_air_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_naval_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_naval_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_naval_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_naval_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_naval_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_naval_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_naval_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_prod_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_prod_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_prod_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_prod_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_prod_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_prod_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_prod_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_infr_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_infr_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_infr_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_infr_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_infr_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_infr_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_infr_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_elec_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_elec_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_elec_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_elec_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_elec_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_elec_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_elec_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_spac_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_spac_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_spac_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_spac_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_spac_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_spac_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_spac_7 = @FLTE_tech_threshold_tier_7 }
+
+	set_variable = { global.FLTE_tech_threshold_nuclear_1 = @FLTE_tech_threshold_tier_1 }
+	set_variable = { global.FLTE_tech_threshold_nuclear_2 = @FLTE_tech_threshold_tier_2 }
+	set_variable = { global.FLTE_tech_threshold_nuclear_3 = @FLTE_tech_threshold_tier_3 }
+	set_variable = { global.FLTE_tech_threshold_nuclear_4 = @FLTE_tech_threshold_tier_4 }
+	set_variable = { global.FLTE_tech_threshold_nuclear_5 = @FLTE_tech_threshold_tier_5 }
+	set_variable = { global.FLTE_tech_threshold_nuclear_6 = @FLTE_tech_threshold_tier_6 }
+	set_variable = { global.FLTE_tech_threshold_nuclear_7 = @FLTE_tech_threshold_tier_7 }
+}
+
+FLTE_EFFECT_ensure_country_research_points = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_research_points_initialized } }
+		set_variable = { FLTE_tech_points_ordn = 0 }
+		set_variable = { FLTE_tech_level_ordn = 0 }
+		set_variable = { FLTE_tech_points_vehc = 0 }
+		set_variable = { FLTE_tech_level_vehc = 0 }
+		set_variable = { FLTE_tech_points_air = 0 }
+		set_variable = { FLTE_tech_level_air = 0 }
+		set_variable = { FLTE_tech_points_naval = 0 }
+		set_variable = { FLTE_tech_level_naval = 0 }
+		set_variable = { FLTE_tech_points_prod = 0 }
+		set_variable = { FLTE_tech_level_prod = 0 }
+		set_variable = { FLTE_tech_points_infr = 0 }
+		set_variable = { FLTE_tech_level_infr = 0 }
+		set_variable = { FLTE_tech_points_elec = 0 }
+		set_variable = { FLTE_tech_level_elec = 0 }
+		set_variable = { FLTE_tech_points_spac = 0 }
+		set_variable = { FLTE_tech_level_spac = 0 }
+		set_variable = { FLTE_tech_points_nuclear = 0 }
+		set_variable = { FLTE_tech_level_nuclear = 0 }
+		set_country_flag = FLTE_FLAG_research_points_initialized
+	}
+}
+
+# 普通科技的基础点数档位，各领域共用。
+FLTE_EFFECT_set_research_points_very_low = {
+	set_temp_variable = { FLTE_researched_tech_points = 8 }
+	set_temp_variable = { FLTE_research_points_breakthrough = 0 }
+}
+
+FLTE_EFFECT_set_research_points_low = {
+	set_temp_variable = { FLTE_researched_tech_points = 16 }
+	set_temp_variable = { FLTE_research_points_breakthrough = 0 }
+}
+
+FLTE_EFFECT_set_research_points_medium = {
+	set_temp_variable = { FLTE_researched_tech_points = 32 }
+	set_temp_variable = { FLTE_research_points_breakthrough = 0 }
+}
+
+FLTE_EFFECT_set_research_points_high = {
+	set_temp_variable = { FLTE_researched_tech_points = 64 }
+	set_temp_variable = { FLTE_research_points_breakthrough = 0 }
+}
+
+FLTE_EFFECT_set_research_points_very_high = {
+	set_temp_variable = { FLTE_researched_tech_points = 128 }
+	set_temp_variable = { FLTE_research_points_breakthrough = 0 }
+}
+
+FLTE_EFFECT_set_breakthrough_research_points = {
+	set_temp_variable = { FLTE_research_points_breakthrough = 1 }
+}
+
+# 突破科技按本国当前领域等级的累计门槛计算。T0 没有门槛，使用 T1 门槛。
+FLTE_EFFECT_calculate_tech_point_award = {
+	if = {
+		limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+		set_temp_variable = { FLTE_tech_tier_gap = 0 }
+		set_temp_variable = { FLTE_tech_point_award = FLTE_current_tech_threshold }
+		divide_temp_variable = { FLTE_tech_point_award = 2 }
+	}
+	else = {
+		set_temp_variable = { FLTE_tech_tier_gap = FLTE_current_tech_level }
+		subtract_from_temp_variable = { FLTE_tech_tier_gap = FLTE_researched_tech_tier }
+		set_temp_variable = { FLTE_tech_point_award = FLTE_researched_tech_points }
+		if = {
+			limit = { check_variable = { FLTE_tech_tier_gap > 1 } }
+			set_temp_variable = { FLTE_tech_point_award = 0 }
+		}
+		else_if = {
+			limit = { check_variable = { FLTE_tech_tier_gap = 1 } }
+			divide_temp_variable = { FLTE_tech_point_award = 2 }
+		}
+	}
+}
+
+FLTE_EFFECT_show_research_points_tooltip = {
+	FLTE_EFFECT_calculate_tech_point_award = yes
+	custom_effect_tooltip = FLTE_research_points_preview_tt
+}
+
+FLTE_EFFECT_update_all_research_levels = {
+	FLTE_EFFECT_update_ordn_tech_level = yes
+	FLTE_EFFECT_update_vehc_tech_level = yes
+	FLTE_EFFECT_update_air_tech_level = yes
+	FLTE_EFFECT_update_naval_tech_level = yes
+	FLTE_EFFECT_update_prod_tech_level = yes
+	FLTE_EFFECT_update_infr_tech_level = yes
+	FLTE_EFFECT_update_elec_tech_level = yes
+	FLTE_EFFECT_update_spac_tech_level = yes
+	FLTE_EFFECT_update_nuclear_tech_level = yes
+}
+
+FLTE_EFFECT_unlock_ordn_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_ordn < 1 } } FLTE_EFFECT_grant_ordn_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_ordn_first_tech_level = {
+	set_variable = { FLTE_tech_level_ordn = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_1 } } set_technology = { popup = no FLTE_tech_tier_ordn_1 = 1 } }
+}
+
+FLTE_EFFECT_read_ordn_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_ordn_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_ordn_7 }
+	}
+}
+
+FLTE_EFFECT_award_ordn_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 1 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_ordn }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_ordn }
+		}
+		FLTE_EFFECT_read_ordn_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_ordn }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_ordn_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_ordn = FLTE_tech_point_award }
+				FLTE_EFFECT_update_ordn_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_ordn_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 1 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_ordn_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 2 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_ordn = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_2 } } set_technology = { popup = no FLTE_tech_tier_ordn_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 3 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_ordn = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_3 } } set_technology = { popup = no FLTE_tech_tier_ordn_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 4 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_ordn = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_4 } } set_technology = { popup = no FLTE_tech_tier_ordn_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 5 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_ordn = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_5 } } set_technology = { popup = no FLTE_tech_tier_ordn_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 6 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_ordn = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_6 } } set_technology = { popup = no FLTE_tech_tier_ordn_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_ordn < 7 }
+			check_variable = { var = FLTE_tech_points_ordn value = global.FLTE_tech_threshold_ordn_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_ordn = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_ordn_7 } } set_technology = { popup = no FLTE_tech_tier_ordn_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_vehc_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_vehc < 1 } } FLTE_EFFECT_grant_vehc_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_vehc_first_tech_level = {
+	set_variable = { FLTE_tech_level_vehc = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_1 } } set_technology = { popup = no FLTE_tech_tier_vehc_1 = 1 } }
+}
+
+FLTE_EFFECT_read_vehc_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_vehc_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_vehc_7 }
+	}
+}
+
+FLTE_EFFECT_award_vehc_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 2 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_vehc }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_vehc }
+		}
+		FLTE_EFFECT_read_vehc_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_vehc }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_vehc_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_vehc = FLTE_tech_point_award }
+				FLTE_EFFECT_update_vehc_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_vehc_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 1 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_vehc_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 2 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_vehc = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_2 } } set_technology = { popup = no FLTE_tech_tier_vehc_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 3 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_vehc = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_3 } } set_technology = { popup = no FLTE_tech_tier_vehc_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 4 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_vehc = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_4 } } set_technology = { popup = no FLTE_tech_tier_vehc_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 5 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_vehc = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_5 } } set_technology = { popup = no FLTE_tech_tier_vehc_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 6 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_vehc = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_6 } } set_technology = { popup = no FLTE_tech_tier_vehc_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_vehc < 7 }
+			check_variable = { var = FLTE_tech_points_vehc value = global.FLTE_tech_threshold_vehc_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_vehc = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_vehc_7 } } set_technology = { popup = no FLTE_tech_tier_vehc_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_air_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_air < 1 } } FLTE_EFFECT_grant_air_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_air_first_tech_level = {
+	set_variable = { FLTE_tech_level_air = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_1 } } set_technology = { popup = no FLTE_tech_tier_air_1 = 1 } }
+}
+
+FLTE_EFFECT_read_air_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_air_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_air_7 }
+	}
+}
+
+FLTE_EFFECT_award_air_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 3 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_air }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_air }
+		}
+		FLTE_EFFECT_read_air_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_air }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_air_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_air = FLTE_tech_point_award }
+				FLTE_EFFECT_update_air_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_air_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 1 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_air_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 2 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_air = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_2 } } set_technology = { popup = no FLTE_tech_tier_air_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 3 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_air = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_3 } } set_technology = { popup = no FLTE_tech_tier_air_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 4 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_air = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_4 } } set_technology = { popup = no FLTE_tech_tier_air_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 5 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_air = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_5 } } set_technology = { popup = no FLTE_tech_tier_air_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 6 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_air = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_6 } } set_technology = { popup = no FLTE_tech_tier_air_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_air < 7 }
+			check_variable = { var = FLTE_tech_points_air value = global.FLTE_tech_threshold_air_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_air = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_air_7 } } set_technology = { popup = no FLTE_tech_tier_air_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_naval_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_naval < 1 } } FLTE_EFFECT_grant_naval_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_naval_first_tech_level = {
+	set_variable = { FLTE_tech_level_naval = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_1 } } set_technology = { popup = no FLTE_tech_tier_naval_1 = 1 } }
+}
+
+FLTE_EFFECT_read_naval_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_naval_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_naval_7 }
+	}
+}
+
+FLTE_EFFECT_award_naval_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 4 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_naval }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_naval }
+		}
+		FLTE_EFFECT_read_naval_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_naval }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_naval_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_naval = FLTE_tech_point_award }
+				FLTE_EFFECT_update_naval_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_naval_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 1 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_naval_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 2 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_naval = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_2 } } set_technology = { popup = no FLTE_tech_tier_naval_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 3 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_naval = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_3 } } set_technology = { popup = no FLTE_tech_tier_naval_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 4 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_naval = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_4 } } set_technology = { popup = no FLTE_tech_tier_naval_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 5 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_naval = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_5 } } set_technology = { popup = no FLTE_tech_tier_naval_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 6 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_naval = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_6 } } set_technology = { popup = no FLTE_tech_tier_naval_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_naval < 7 }
+			check_variable = { var = FLTE_tech_points_naval value = global.FLTE_tech_threshold_naval_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_naval = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_naval_7 } } set_technology = { popup = no FLTE_tech_tier_naval_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_prod_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_prod < 1 } } FLTE_EFFECT_grant_prod_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_prod_first_tech_level = {
+	set_variable = { FLTE_tech_level_prod = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_1 } } set_technology = { popup = no FLTE_tech_tier_prod_1 = 1 } }
+}
+
+FLTE_EFFECT_read_prod_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_prod_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_prod_7 }
+	}
+}
+
+FLTE_EFFECT_award_prod_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 5 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_prod }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_prod }
+		}
+		FLTE_EFFECT_read_prod_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_prod }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_prod_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_prod = FLTE_tech_point_award }
+				FLTE_EFFECT_update_prod_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_prod_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 1 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_prod_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 2 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_prod = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_2 } } set_technology = { popup = no FLTE_tech_tier_prod_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 3 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_prod = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_3 } } set_technology = { popup = no FLTE_tech_tier_prod_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 4 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_prod = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_4 } } set_technology = { popup = no FLTE_tech_tier_prod_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 5 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_prod = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_5 } } set_technology = { popup = no FLTE_tech_tier_prod_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 6 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_prod = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_6 } } set_technology = { popup = no FLTE_tech_tier_prod_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_prod < 7 }
+			check_variable = { var = FLTE_tech_points_prod value = global.FLTE_tech_threshold_prod_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_prod = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_prod_7 } } set_technology = { popup = no FLTE_tech_tier_prod_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_infr_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_infr < 1 } } FLTE_EFFECT_grant_infr_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_infr_first_tech_level = {
+	set_variable = { FLTE_tech_level_infr = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_1 } } set_technology = { popup = no FLTE_tech_tier_infr_1 = 1 } }
+}
+
+FLTE_EFFECT_read_infr_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_infr_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_infr_7 }
+	}
+}
+
+FLTE_EFFECT_award_infr_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 6 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_infr }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_infr }
+		}
+		FLTE_EFFECT_read_infr_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_infr }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_infr_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_infr = FLTE_tech_point_award }
+				FLTE_EFFECT_update_infr_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_infr_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 1 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_infr_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 2 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_infr = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_2 } } set_technology = { popup = no FLTE_tech_tier_infr_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 3 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_infr = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_3 } } set_technology = { popup = no FLTE_tech_tier_infr_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 4 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_infr = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_4 } } set_technology = { popup = no FLTE_tech_tier_infr_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 5 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_infr = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_5 } } set_technology = { popup = no FLTE_tech_tier_infr_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 6 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_infr = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_6 } } set_technology = { popup = no FLTE_tech_tier_infr_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_infr < 7 }
+			check_variable = { var = FLTE_tech_points_infr value = global.FLTE_tech_threshold_infr_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_infr = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_infr_7 } } set_technology = { popup = no FLTE_tech_tier_infr_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_elec_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_elec < 1 } } FLTE_EFFECT_grant_elec_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_elec_first_tech_level = {
+	set_variable = { FLTE_tech_level_elec = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_1 } } set_technology = { popup = no FLTE_tech_tier_elec_1 = 1 } }
+}
+
+FLTE_EFFECT_read_elec_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_elec_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_elec_7 }
+	}
+}
+
+FLTE_EFFECT_award_elec_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 7 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_elec }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_elec }
+		}
+		FLTE_EFFECT_read_elec_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_elec }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_elec_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_elec = FLTE_tech_point_award }
+				FLTE_EFFECT_update_elec_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_elec_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 1 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_elec_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 2 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_elec = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_2 } } set_technology = { popup = no FLTE_tech_tier_elec_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 3 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_elec = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_3 } } set_technology = { popup = no FLTE_tech_tier_elec_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 4 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_elec = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_4 } } set_technology = { popup = no FLTE_tech_tier_elec_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 5 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_elec = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_5 } } set_technology = { popup = no FLTE_tech_tier_elec_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 6 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_elec = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_6 } } set_technology = { popup = no FLTE_tech_tier_elec_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_elec < 7 }
+			check_variable = { var = FLTE_tech_points_elec value = global.FLTE_tech_threshold_elec_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_elec = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_elec_7 } } set_technology = { popup = no FLTE_tech_tier_elec_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_spac_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_spac < 1 } } FLTE_EFFECT_grant_spac_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_spac_first_tech_level = {
+	set_variable = { FLTE_tech_level_spac = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_1 } } set_technology = { popup = no FLTE_tech_tier_spac_1 = 1 } }
+}
+
+FLTE_EFFECT_read_spac_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_spac_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_spac_7 }
+	}
+}
+
+FLTE_EFFECT_award_spac_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 8 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_spac }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_spac }
+		}
+		FLTE_EFFECT_read_spac_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_spac }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_spac_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_spac = FLTE_tech_point_award }
+				FLTE_EFFECT_update_spac_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_spac_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 1 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_spac_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 2 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_spac = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_2 } } set_technology = { popup = no FLTE_tech_tier_spac_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 3 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_spac = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_3 } } set_technology = { popup = no FLTE_tech_tier_spac_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 4 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_spac = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_4 } } set_technology = { popup = no FLTE_tech_tier_spac_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 5 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_spac = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_5 } } set_technology = { popup = no FLTE_tech_tier_spac_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 6 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_spac = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_6 } } set_technology = { popup = no FLTE_tech_tier_spac_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_spac < 7 }
+			check_variable = { var = FLTE_tech_points_spac value = global.FLTE_tech_threshold_spac_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_spac = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_spac_7 } } set_technology = { popup = no FLTE_tech_tier_spac_7 = 1 } }
+	}
+}
+
+FLTE_EFFECT_unlock_nuclear_first_tech_level = {
+	if = {
+		limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+		FLTE_EFFECT_ensure_country_research_points = yes
+		if = { limit = { check_variable = { FLTE_tech_level_nuclear < 1 } } FLTE_EFFECT_grant_nuclear_first_tech_level = yes }
+	}
+}
+
+FLTE_EFFECT_grant_nuclear_first_tech_level = {
+	set_variable = { FLTE_tech_level_nuclear = 1 }
+	if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_1 } } set_technology = { popup = no FLTE_tech_tier_nuclear_1 = 1 } }
+}
+
+FLTE_EFFECT_read_nuclear_tech_thresholds = {
+	set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_1 }
+	set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_1 }
+	if = {
+		limit = { check_variable = { FLTE_current_tech_level = 1 } }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_2 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 2 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_2 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_3 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 3 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_3 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_4 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 4 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_4 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_5 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 5 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_5 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_6 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 6 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_6 }
+		set_temp_variable = { FLTE_research_preview_threshold = global.FLTE_tech_threshold_nuclear_7 }
+	}
+	else_if = {
+		limit = { check_variable = { FLTE_current_tech_level = 7 } }
+		set_temp_variable = { FLTE_current_tech_threshold = global.FLTE_tech_threshold_nuclear_7 }
+	}
+}
+
+FLTE_EFFECT_award_nuclear_tech_points = {
+	effect_tooltip = {
+		set_temp_variable = { FLTE_research_preview_domain = 9 }
+		set_temp_variable = { FLTE_current_tech_level = 0 }
+		set_temp_variable = { FLTE_research_preview_points = 0 }
+		if = {
+			limit = { has_country_flag = FLTE_FLAG_research_points_initialized }
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_nuclear }
+			set_temp_variable = { FLTE_research_preview_points = FLTE_tech_points_nuclear }
+		}
+		FLTE_EFFECT_read_nuclear_tech_thresholds = yes
+		FLTE_EFFECT_show_research_points_tooltip = yes
+	}
+	hidden_effect = {
+		if = {
+			limit = { NOT = { has_country_flag = FLTE_FLAG_initializing_start_tech } }
+			FLTE_EFFECT_ensure_country_research_points = yes
+			set_temp_variable = { FLTE_current_tech_level = FLTE_tech_level_nuclear }
+			if = {
+				limit = { check_variable = { FLTE_research_points_breakthrough = 1 } }
+				FLTE_EFFECT_read_nuclear_tech_thresholds = yes
+			}
+			FLTE_EFFECT_calculate_tech_point_award = yes
+			if = {
+				limit = { check_variable = { FLTE_tech_point_award > 0 } }
+				add_to_variable = { FLTE_tech_points_nuclear = FLTE_tech_point_award }
+				FLTE_EFFECT_update_nuclear_tech_level = yes
+			}
+		}
+	}
+}
+
+FLTE_EFFECT_update_nuclear_tech_level = {
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 1 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_1 compare = greater_than_or_equals }
+		}
+		FLTE_EFFECT_grant_nuclear_first_tech_level = yes
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 2 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_2 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_nuclear = 2 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_2 } } set_technology = { popup = no FLTE_tech_tier_nuclear_2 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 3 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_3 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_nuclear = 3 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_3 } } set_technology = { popup = no FLTE_tech_tier_nuclear_3 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 4 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_4 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_nuclear = 4 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_4 } } set_technology = { popup = no FLTE_tech_tier_nuclear_4 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 5 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_5 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_nuclear = 5 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_5 } } set_technology = { popup = no FLTE_tech_tier_nuclear_5 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 6 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_6 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_nuclear = 6 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_6 } } set_technology = { popup = no FLTE_tech_tier_nuclear_6 = 1 } }
+	}
+	if = {
+		limit = {
+			check_variable = { FLTE_tech_level_nuclear < 7 }
+			check_variable = { var = FLTE_tech_points_nuclear value = global.FLTE_tech_threshold_nuclear_7 compare = greater_than_or_equals }
+		}
+		set_variable = { FLTE_tech_level_nuclear = 7 }
+		if = { limit = { NOT = { has_tech = FLTE_tech_tier_nuclear_7 } } set_technology = { popup = no FLTE_tech_tier_nuclear_7 = 1 } }
+	}
+}

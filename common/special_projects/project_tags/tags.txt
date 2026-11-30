@@ -18,7 +18,7 @@ project_tags = {
 	sp_tag_FLTE_building
 	sp_tag_FLTE_production
 	sp_tag_FLTE_elec
-	sp_tag_FLTE_tier_upgrade
+	# sp_tag_FLTE_tier_upgrade
 	sp_tag_FLTE_tier_1
 	sp_tag_FLTE_tier_2
 	sp_tag_FLTE_tier_3

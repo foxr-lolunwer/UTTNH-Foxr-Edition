@@ -13,7 +13,7 @@ guiTypes = {
 	@width_prod 	= 1815		@height_prod 	= 2140 # 22, 7
 	@width_infr 	= 3005		@height_infr 	= 2140 # 39, 7
 	@width_elec 	= 1200		@height_elec 	= 2140 # 12, 7
-	@width_advance 	= 2025		@height_advance = 2140 # 20(25), 8
+	@width_advance 	= 2445		@height_advance = 2140 # 26, 8
 	# trt: tiled_research_tier
 	@x_trt_1_bg = 0
 	@y_trt_1_bg = 145
@@ -952,13 +952,15 @@ guiTypes = {
 
 			gridboxtype = { name = "experimental_rockets_tree"	position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
 			gridboxtype = { name = "atomic_research_tree" 		position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
-			# 游戏规则切换[1]
-			gridboxtype = { name = "sp_land_1_tree" 			position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
-			gridboxtype = { name = "sp_naval_1_tree" 			position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
-			gridboxtype = { name = "sp_air_1_tree" 			position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
-			gridboxtype = { name = "sp_civilian_1_tree" 		position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
-			gridboxtype = { name = "sp_engineering_1_tree" 	position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
-			gridboxtype = { name = "sp_nuclear_1_tree" 		position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_ordn_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_vehc_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_naval_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_air_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_prod_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_infr_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_elec_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_spac_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
+			gridboxtype = { name = "FLTE_tech_accumulation_nuclear_1_tree" position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
 			# 游戏规则切换[1]
 			gridboxtype = { name = "unlock_tech_tier_ordn_1_tree" 	position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }
 			gridboxtype = { name = "unlock_tech_tier_vehc_1_tree" 	position = { x = 180 y = 180 } slotsize = { width = 70 height = 70 } format = "UP" }

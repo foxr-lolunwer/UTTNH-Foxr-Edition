@@ -26,13 +26,13 @@ technologies = {
     @Tier7_1 = 24  @Tier7_2 = 26  @Tier7_mid = 25
 
     basic_battery = {
-        enable_equipment_modules = {
-            ship_light_battery_1
-            ship_medium_battery_1
-            ship_light_medium_battery_1
-            ship_heavy_battery_1
-            ship_secondaries_1
-        }
+        # enable_equipment_modules = {
+            # ship_light_battery_1
+            # ship_medium_battery_1
+            # ship_light_medium_battery_1
+            # ship_heavy_battery_1
+            # ship_secondaries_1
+        # }
 
         start_year = 1
         research_cost = 1
@@ -78,11 +78,11 @@ technologies = {
         }
     }
     basic_light_battery = {
-        enable_equipment_modules = {
-            ship_light_battery_2
-            ship_light_medium_battery_2
-            ship_secondaries_2
-        }
+        # enable_equipment_modules = {
+            # ship_light_battery_2
+            # ship_light_medium_battery_2
+            # ship_secondaries_2
+        # }
 
         start_year = 1
         research_cost = 1
@@ -172,10 +172,10 @@ technologies = {
         }
     }
     improved_light_battery = {
-        enable_equipment_modules = {
-            ship_light_battery_3
-            ship_light_medium_battery_3
-        }
+        # enable_equipment_modules = {
+            # ship_light_battery_3
+            # ship_light_medium_battery_3
+        # }
 
         start_year = 1
         research_cost = 1
@@ -266,10 +266,10 @@ technologies = {
         }
     }
     advanced_light_battery = {
-        enable_equipment_modules = {
-            ship_light_battery_4
-            ship_light_medium_battery_4
-        }
+        # enable_equipment_modules = {
+            # ship_light_battery_4
+            # ship_light_medium_battery_4
+        # }
 
         start_year = 1
         research_cost = 1
@@ -309,10 +309,10 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 5 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_60_light_battery
-            ship_60_light_battery_dp
-        }
+        # enable_equipment_modules = {
+            # ship_60_light_battery
+            # ship_60_light_battery_dp
+        # }
 
         start_year = 1
         research_cost = 1
@@ -349,10 +349,10 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_70_light_battery
-            ship_70_light_battery_dp
-        }
+        # enable_equipment_modules = {
+            # ship_70_light_battery
+            # ship_70_light_battery_dp
+        # }
 
         start_year = 1
         research_cost = 1
@@ -389,10 +389,10 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_80_light_battery
-            ship_80_light_battery_dp
-        }
+        # enable_equipment_modules = {
+            # ship_80_light_battery
+            # ship_80_light_battery_dp
+        # }
 
         start_year = 1
         research_cost = 1
@@ -429,10 +429,10 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 7 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_90_light_battery
-            ship_90_light_battery_dp
-        }
+        # enable_equipment_modules = {
+            # ship_90_light_battery
+            # ship_90_light_battery_dp
+        # }
 
         start_year = 1
         research_cost = 1
@@ -468,12 +468,12 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 5 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_light_ASM_battery_1
-        }
-        enable_equipment_modules = {
-            ship_sam_missile_battery_1
-        }
+        # enable_equipment_modules = {
+            # ship_light_ASM_battery_1
+        # }
+        # enable_equipment_modules = {
+            # ship_sam_missile_battery_1
+        # }
 
         start_year = 1
         research_cost = 1
@@ -507,12 +507,12 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 5 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_light_ASM_battery_2
-        }
-        enable_equipment_modules = {
-            ship_sam_missile_battery_2
-        }
+        # enable_equipment_modules = {
+            # ship_light_ASM_battery_2
+        # }
+        # enable_equipment_modules = {
+            # ship_sam_missile_battery_2
+        # }
 
         start_year = 1
         research_cost = 1
@@ -545,12 +545,12 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_light_ASM_battery_3
-        }
-        enable_equipment_modules = {
-            ship_sam_missile_battery_3
-        }
+        # enable_equipment_modules = {
+            # ship_light_ASM_battery_3
+        # }
+        # enable_equipment_modules = {
+            # ship_sam_missile_battery_3
+        # }
 
         start_year = 1
         research_cost = 1
@@ -583,12 +583,12 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_light_ASM_battery_4
-        }
-        enable_equipment_modules = {
-            ship_sam_missile_battery_4
-        }
+        # enable_equipment_modules = {
+            # ship_light_ASM_battery_4
+        # }
+        # enable_equipment_modules = {
+            # ship_sam_missile_battery_4
+        # }
 
         start_year = 1
         research_cost = 1
@@ -622,15 +622,15 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 7 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_light_ASM_battery_5
-        }
-        enable_equipment_modules = {
-            ship_depth_charge_10
-        }
-        enable_equipment_modules = {
-            ship_sam_missile_battery_5
-        }
+        # enable_equipment_modules = {
+            # ship_light_ASM_battery_5
+        # }
+        # enable_equipment_modules = {
+            # ship_depth_charge_10
+        # }
+        # enable_equipment_modules = {
+            # ship_sam_missile_battery_5
+        # }
 
         start_year = 1
         research_cost = 1
@@ -662,9 +662,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_ciws_1
-        }
+        # enable_equipment_modules = {
+            # ship_ciws_1
+        # }
 
         start_year = 1
         research_cost = 1
@@ -697,9 +697,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 7 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_ciws_2
-        }
+        # enable_equipment_modules = {
+            # ship_ciws_2
+        # }
 
         start_year = 1
         research_cost = 1
@@ -726,11 +726,11 @@ technologies = {
         }
     }
     basic_heavy_battery = {
-        enable_equipment_modules = {
-            ship_heavy_battery_2
-            ship_super_heavy_battery_1
-            ship_medium_battery_2
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_battery_2
+            # ship_super_heavy_battery_1
+            # ship_medium_battery_2
+        # }
 
         start_year = 1
         research_cost = 1
@@ -769,10 +769,10 @@ technologies = {
         }
     }
     improved_heavy_battery = {
-        enable_equipment_modules = {
-            ship_heavy_battery_3
-            ship_medium_battery_3
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_battery_3
+            # ship_medium_battery_3
+        # }
 
         start_year = 1
         research_cost = 1
@@ -811,10 +811,10 @@ technologies = {
         }
     }
     advanced_heavy_battery = {
-        enable_equipment_modules = {
-            ship_heavy_battery_4
-            ship_medium_battery_4
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_battery_4
+            # ship_medium_battery_4
+        # }
 
         start_year = 1
         research_cost = 1
@@ -942,9 +942,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 5 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_heavy_ASM_battery_1
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_ASM_battery_1
+        # }
 
         start_year = 1
         research_cost = 1
@@ -974,9 +974,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 5 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_heavy_ASM_battery_2
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_ASM_battery_2
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1005,9 +1005,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_heavy_ASM_battery_3
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_ASM_battery_3
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1036,9 +1036,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 6 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_heavy_ASM_battery_4
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_ASM_battery_4
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1067,9 +1067,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 7 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_heavy_ASM_battery_5
-        }
+        # enable_equipment_modules = {
+            # ship_heavy_ASM_battery_5
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1092,12 +1092,12 @@ technologies = {
         }
     }
     basic_dp_light_battery = {
-        enable_equipment_modules = {
-            dp_light_battery_2
-            dp_ship_secondaries_2
-            dp_light_battery_1
-            dp_ship_secondaries_1
-        }
+        # enable_equipment_modules = {
+            # dp_light_battery_2
+            # dp_ship_secondaries_2
+            # dp_light_battery_1
+            # dp_ship_secondaries_1
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1136,10 +1136,10 @@ technologies = {
         }
     }
     improved_dp_light_battery = {
-        enable_equipment_modules = {
-            dp_light_battery_3
-            dp_ship_secondaries_3
-        }
+        # enable_equipment_modules = {
+            # dp_light_battery_3
+            # dp_ship_secondaries_3
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1178,11 +1178,11 @@ technologies = {
         }
     }
     advanced_dp_light_battery = {
-        enable_equipment_modules = {
-            dp_light_battery_4
-            dp_ship_secondaries_4
-            dp_ship_medium_1
-        }
+        # enable_equipment_modules = {
+            # dp_light_battery_4
+            # dp_ship_secondaries_4
+            # dp_ship_medium_1
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1221,10 +1221,10 @@ technologies = {
         }
     }
     basic_torpedo = {
-        enable_equipment_modules = {
-            ship_torpedo_1
-            ship_torpedo_sub_1
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_1
+            # ship_torpedo_sub_1
+        # }
 
         start_year = 1
         research_cost = 2.0
@@ -1383,10 +1383,10 @@ technologies = {
         }
     }
     improved_ship_torpedo_launcher = {
-        enable_equipment_modules = {
-            ship_torpedo_2
-            ship_torpedo_sub_2
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_2
+            # ship_torpedo_sub_2
+        # }
 
         start_year = 1
         research_cost = 1.5
@@ -1420,10 +1420,10 @@ technologies = {
         }
     }
     advanced_ship_torpedo_launcher = {
-        enable_equipment_modules = {
-            ship_torpedo_3
-            ship_torpedo_sub_3
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_3
+            # ship_torpedo_sub_3
+        # }
 
         start_year = 1
         research_cost = 1.5
@@ -1457,10 +1457,10 @@ technologies = {
         }
     }
     modern_ship_torpedo_launcher = {
-        enable_equipment_modules = {
-            ship_torpedo_4
-            ship_torpedo_sub_4
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_4
+            # ship_torpedo_sub_4
+        # }
 
         start_year = 1
         research_cost = 1.5
@@ -1494,10 +1494,10 @@ technologies = {
         }
     }
     ship_torpedo_launcher_5 = {
-        enable_equipment_modules = {
-            ship_torpedo_sub_5
-            ship_torpedo_5
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_sub_5
+            # ship_torpedo_5
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1530,9 +1530,9 @@ technologies = {
         }
     }
     ship_torpedo_launcher_6 = {
-        enable_equipment_modules = {
-            ship_torpedo_sub_6
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_sub_6
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1566,9 +1566,9 @@ technologies = {
         }
     }
     ship_torpedo_launcher_7 = {
-        enable_equipment_modules = {
-            ship_torpedo_sub_7
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_sub_7
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1602,9 +1602,9 @@ technologies = {
         }
     }
     ship_torpedo_launcher_8 = {
-        enable_equipment_modules = {
-            ship_torpedo_sub_8
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_sub_8
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1638,9 +1638,9 @@ technologies = {
         }
     }
     ship_torpedo_launcher_9 = {
-        enable_equipment_modules = {
-            ship_torpedo_sub_9
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_sub_9
+        # }
 
         start_year = 1
         research_cost = 1
@@ -1674,9 +1674,9 @@ technologies = {
         }
     }
     ship_torpedo_launcher_10 = {
-        enable_equipment_modules = {
-            ship_torpedo_sub_10
-        }
+        # enable_equipment_modules = {
+            # ship_torpedo_sub_10
+        # }
 
         start_year = 1
         research_cost = 1
@@ -2020,12 +2020,12 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 1 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_mine_layer_1
-        }
-        enable_equipment_modules = {
-            ship_mine_sweeper_1
-        }
+        # enable_equipment_modules = {
+            # ship_mine_layer_1
+        # }
+        # enable_equipment_modules = {
+            # ship_mine_sweeper_1
+        # }
 
         start_year = 1
         research_cost = 2
@@ -2071,9 +2071,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 2 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            ship_mine_layer_sub
-        }
+        # enable_equipment_modules = {
+            # ship_mine_layer_sub
+        # }
 
         start_year = 1
         research_cost = 2
@@ -2280,9 +2280,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 3 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            airdropped_mines
-        }
+        # enable_equipment_modules = {
+            # airdropped_mines
+        # }
 
         start_year = 1
         research_cost = 1
@@ -2314,9 +2314,9 @@ technologies = {
             set_temp_variable = { FLTE_researched_tech_tier = 4 }
             FLTE_EFFECT_award_naval_tech_points = yes
         }
-        enable_equipment_modules = {
-            demining_coil
-        }
+        # enable_equipment_modules = {
+            # demining_coil
+        # }
 
         start_year = 1
         research_cost = 1
@@ -2400,9 +2400,9 @@ technologies = {
         naval_invasion_plan_cap = 6
         show_equipment_icon = yes
 
-        enable_equipments = {
-            floating_harbor_equipment_1
-        }
+        # enable_equipments = {
+            # floating_harbor_equipment_1
+        # }
 
         start_year = 1
         research_cost = 2
@@ -2575,9 +2575,9 @@ technologies = {
         xp_boost_cost = 75
         xp_research_bonus = 1
 
-        enable_equipments = {
-            support_ship_2
-        }
+        # enable_equipments = {
+            # support_ship_2
+        # }
 
         start_year = 1
         research_cost = 2
@@ -2606,9 +2606,9 @@ technologies = {
         xp_boost_cost = 75
         xp_research_bonus = 1
 
-        enable_equipments = {
-            repair_ship_2
-        }
+        # enable_equipments = {
+            # repair_ship_2
+        # }
 
         start_year = 1
         research_cost = 2

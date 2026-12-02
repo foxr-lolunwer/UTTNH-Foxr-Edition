@@ -1,153 +1,608 @@
-# sub_units = {
-# 	battleship = {
-# 		sprite = battleship
-# 		map_icon_category = ship
-# 		priority = 20
-# 		active = yes
-# 		type = { capital_ship }
-# 		need_equipment = { ship_hull_heavy = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_bb = 1
-# 			}
-# 		}
+# FLTE 舰种使用独立舰体和舰种判定模块。舰体与模块在装备文件中定义。
+sub_units = {
+	# 水面护航舰
+	# 护卫舰
+	flte_frigate = {
+		sprite = destroyer
+		map_icon_category = ship
+		priority = 17
+		active = yes
+		type = { screen_ship }
+		need_equipment = { nm_equipment_hull_small = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_frigate = 1
+			}
+		}
 
-# 		max_organisation = 50
+		max_organisation = 35
+		supply_consumption = 0.04
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 驱逐舰
+	flte_destroyer = {
+		sprite = destroyer
+		map_icon_category = ship
+		priority = 18
+		active = yes
+		type = { screen_ship }
+		need_equipment = { nm_equipment_hull_small = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_destroyer = 1
+			}
+		}
 
-# 		supply_consumption = 0.2
+		max_organisation = 35
+		supply_consumption = 0.04
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 无防护巡洋舰
+	flte_unprotected_cruiser = {
+		sprite = light_cruiser
+		map_icon_category = ship
+		priority = 20
+		active = yes
+		type = { screen_ship }
+		need_equipment = { nm_equipment_hull_small_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_unprotected_cruiser = 1
+			}
+		}
 
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+		max_organisation = 40
+		supply_consumption = 0.16
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 防护巡洋舰
+	flte_protected_cruiser = {
+		sprite = light_cruiser
+		map_icon_category = ship
+		priority = 21
+		active = yes
+		type = { screen_ship }
+		need_equipment = { nm_equipment_hull_small_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_protected_cruiser = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# 	battle_cruiser = {
-# 		sprite = battle_cruiser
-# 		map_icon_category = ship
-# 		priority = 18
-# 		active = yes
-# 		type = { capital_ship }
-# 		need_equipment = { ship_hull_heavy = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_bc = 1
-# 			}
-# 		}
+		max_organisation = 40
+		supply_consumption = 0.16
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 装甲巡洋舰
+	flte_armored_cruiser = {
+		sprite = heavy_cruiser
+		map_icon_category = ship
+		priority = 22
+		active = yes
+		type = { screen_ship }
+		need_equipment = { nm_equipment_hull_small_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_armored_cruiser = 1
+			}
+		}
 
-# 		max_organisation = 50
+		max_organisation = 40
+		supply_consumption = 0.16
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 水上飞机母舰
+	flte_seaplane_tender = {
+		sprite = light_cruiser
+		map_icon_category = ship
+		priority = 16
+		active = yes
+		type = { screen_ship }
+		need_equipment = { nm_equipment_hull_small_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_seaplane_tender = 1
+			}
+		}
 
-# 		supply_consumption = 0.12
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
 
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+	# 主力舰
+	# 大型巡洋舰
+	flte_large_cruiser = {
+		sprite = heavy_cruiser
+		map_icon_category = ship
+		priority = 24
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_large_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_large_cruiser = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# 	super_cruiser = {
-# 		sprite = super_cruiser
-# 		map_icon_category = ship
-# 		priority = 16
-# 		active = yes
-# 		type = { capital_ship }
-# 		need_equipment = { ship_hull_large_cruiser = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_cs = 1
-# 			}
-# 		}
+		max_organisation = 40
+		supply_consumption = 0.24
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 超级巡洋舰
+	flte_super_cruiser = {
+		sprite = heavy_cruiser
+		map_icon_category = ship
+		priority = 26
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_large_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_super_cruiser = 1
+			}
+		}
 
-# 		max_organisation = 45
+		max_organisation = 40
+		supply_consumption = 0.24
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 战列舰
+	flte_battleship = {
+		sprite = battleship
+		map_icon_category = ship
+		priority = 28
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_capital_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_battleship = 1
+			}
+		}
 
-# 		supply_consumption = 0.15
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+		max_organisation = 50
+		supply_consumption = 0.56
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 高速战列舰
+	flte_fast_battleship = {
+		sprite = battleship
+		map_icon_category = ship
+		priority = 28
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_fast_battleship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_fast_battleship = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# 	large_cruiser = {
-# 		sprite = large_cruiser
-# 		map_icon_category = ship
-# 		priority = 14
-# 		active = yes
-# 		type = { capital_ship }
-# 		need_equipment = { ship_hull_large_cruiser = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_cb = 1
-# 			}
-# 		}
+		max_organisation = 50
+		supply_consumption = 0.56
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 战列巡洋舰
+	flte_battle_cruiser = {
+		sprite = battle_cruiser
+		map_icon_category = ship
+		priority = 27
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_capital_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_battle_cruiser = 1
+			}
+		}
 
-# 		max_organisation = 45
+		max_organisation = 50
+		supply_consumption = 0.32
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 装甲舰（对应前无畏舰）
+	flte_armored_ship = {
+		sprite = battleship
+		map_icon_category = ship
+		priority = 25
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_armored_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_armored_ship = 1
+			}
+		}
 
-# 		supply_consumption = 0.15
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+		max_organisation = 50
+		supply_consumption = 0.56
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 浅水重炮舰
+	flte_monitor = {
+		sprite = battleship
+		map_icon_category = ship
+		priority = 26
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_armored_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_monitor = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# 	armored_cruiser = {
-# 		sprite = armored_cruiser
-# 		map_icon_category = ship
-# 		priority = 12
-# 		active = yes
-# 		type = { screen_ship }
-# 		need_equipment = { ship_hull_small_cruiser = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_ca = 1
-# 			}
-# 		}
+		max_organisation = 50
+		supply_consumption = 0.56
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 导弹护卫舰
+	flte_missile_frigate = {
+		sprite = destroyer
+		map_icon_category = ship
+		priority = 19
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_missile_small = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_missile_frigate = 1
+			}
+		}
 
-# 		max_organisation = 45
+		max_organisation = 35
+		supply_consumption = 0.04
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 导弹驱逐舰
+	flte_missile_destroyer = {
+		sprite = destroyer
+		map_icon_category = ship
+		priority = 23
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_missile_small = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_missile_destroyer = 1
+			}
+		}
 
-# 		supply_consumption = 0.15
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+		max_organisation = 35
+		supply_consumption = 0.04
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 导弹巡洋舰
+	flte_missile_cruiser = {
+		sprite = heavy_cruiser
+		map_icon_category = ship
+		priority = 29
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_missile_cruiser = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_missile_cruiser = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# 	light_cruiser = {
-# 		sprite = light_cruiser
-# 		map_icon_category = ship
-# 		priority = 10
-# 		active = yes
-# 		type = { screen_ship }
-# 		need = { ship_hull_small_cruiser = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_cl = 1
-# 			}
-# 		}
+		max_organisation = 40
+		supply_consumption = 0.24
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 导弹战列舰（武库舰）
+	flte_missile_battleship = {
+		sprite = battleship
+		map_icon_category = ship
+		priority = 30
+		active = yes
+		type = { capital_ship }
+		need_equipment = { nm_equipment_hull_missile_capital_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_missile_battleship = 1
+			}
+		}
 
-# 		max_organisation = 40
+		max_organisation = 50
+		supply_consumption = 0.56
+		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 航空母舰
+	# 航空母舰
+	flte_aircraft_carrier = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 37
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_aircraft_carrier = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_aircraft_carrier = 1
+			}
+		}
 
-# 		supply_consumption = 0.04
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 轻型航空母舰
+	flte_light_carrier = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 33
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_light_carrier = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_light_carrier = 1
+			}
+		}
 
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 护航航空母舰
+	flte_escort_carrier = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 31
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_light_carrier = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_escort_carrier = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# 	destroyer = {
-# 		sprite = destroyer
-# 		map_icon_category = ship
-# 		priority = 10
-# 		active = yes
-# 		type = { screen_ship }
-# 		need = { ship_hull_light = 1 }
-# 		need_equipment_modules = {
-# 			any = {
-# 				ship_category_dd = 1
-# 			}
-# 		}
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 航空战列舰
+	flte_aviation_battleship = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 36
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_capital_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_aviation_battleship = 1
+			}
+		}
 
-# 		max_organisation = 40
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 超级航空母舰
+	flte_super_carrier = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 38
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_super_carrier = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_super_carrier = 1
+			}
+		}
 
-# 		supply_consumption = 0.04
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 载机潜艇
+	flte_submarine_carrier = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 32
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_submarine = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_submarine_carrier = 1
+			}
+		}
 
-# 		critical_parts = { rudder_jammed destroyed_ammo_storage broken_propeller on_fire }
-# 		critical_part_damage_chance_mult = 1
+		max_organisation = 30
+		supply_consumption = 0.04
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 两栖登陆舰
+	flte_amphibious_assault_ship = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 34
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_amphibious_assault_ship = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_amphibious_assault_ship = 1
+			}
+		}
 
-# 		hit_profile_mult = 1.0
-# 	}
-# }
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 直升机航空母舰
+	flte_helicopter_carrier = {
+		sprite = carrier
+		map_icon_category = ship
+		priority = 35
+		active = yes
+		type = { carrier }
+		need_equipment = { nm_equipment_hull_helicopter_carrier = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_helicopter_carrier = 1
+			}
+		}
+
+		max_organisation = 40
+		supply_consumption = 0.8
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire damaged_flight_deck }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 潜艇
+	# 潜艇
+	flte_submarine = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 12
+		active = yes
+		type = { submarine }
+		need_equipment = { nm_equipment_hull_submarine = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_submarine = 1
+			}
+		}
+
+		max_organisation = 30
+		supply_consumption = 0.04
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 巡航导弹潜艇
+	flte_cruise_missile_submarine = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 14
+		active = yes
+		type = { submarine }
+		need_equipment = { nm_equipment_hull_missile_submarine = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_cruise_missile_submarine = 1
+			}
+		}
+
+		max_organisation = 30
+		supply_consumption = 0.04
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 弹道导弹潜艇
+	flte_ballistic_missile_submarine = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 15
+		active = yes
+		type = { submarine }
+		need_equipment = { nm_equipment_hull_missile_submarine = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_ballistic_missile_submarine = 1
+			}
+		}
+
+		max_organisation = 30
+		supply_consumption = 0.04
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 辅助潜艇
+	flte_auxiliary_submarine = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 11
+		active = yes
+		type = { submarine }
+		need_equipment = { nm_equipment_hull_submarine = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_auxiliary_submarine = 1
+			}
+		}
+
+		max_organisation = 30
+		supply_consumption = 0.04
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+	# 攻击潜艇
+	flte_attack_submarine = {
+		sprite = submarine
+		map_icon_category = ship
+		priority = 13
+		active = yes
+		type = { submarine }
+		need_equipment = { nm_equipment_hull_submarine = 1 }
+		need_equipment_modules = {
+			any = {
+				nm_type_attack_submarine = 1
+			}
+		}
+
+		max_organisation = 30
+		supply_consumption = 0.04
+		critical_parts = { destroyed_ammo_storage broken_propeller on_fire rudder_jammed ballast_tanks_inoperable leaking_pressure_hull battery_leak }
+		critical_part_damage_chance_mult = 1
+		hit_profile_mult = 1.0
+	}
+}

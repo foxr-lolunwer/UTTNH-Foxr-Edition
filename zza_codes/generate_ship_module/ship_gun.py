@@ -251,15 +251,108 @@
 #     # 执行批量导出
 #     batch_export_modules(INPUT_JSON5_FILES, OUTPUT_FOLDER)
 
-import os
-import json5
+
+import argparse
+import json
+import re
+import shutil
+import subprocess
 from pathlib import Path
+
+
+DEFAULT_SOURCE = Path(__file__).resolve().with_name("custom_slot.code.efdf")
+DEFAULT_OUTPUT = DEFAULT_SOURCE.with_name("out")
+CODE_SUFFIX = ".code.efdf"
+PDX_TOKENS = re.compile(r'"(?:\\.|[^"\\])*"|[={}\[\]]|[^\s"={}\[\]]+')
+NUMBER = re.compile(r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?")
+EFDF_WORD = re.compile(r"[A-Za-z0-9_.+-]+")
+
+
+def read_compiled_config(text):
+    """读取 ParaWeave 展开后的舰炮配置，保留公式所需的数值、布尔值和数组。"""
+    tokens = PDX_TOKENS.findall(text)
+    tokens.append(None)
+    position = 0
+
+    def read_object(closing):
+        nonlocal position
+        fields = {}
+        while tokens[position] != closing:
+            key = tokens[position]
+            if key is None or tokens[position + 1] != "=":
+                raise ValueError(f"配置对象需要“字段 = 值”，实际遇到 {key!r}")
+            if key.startswith('"'):
+                key = json.loads(key)
+            if key in fields:
+                raise ValueError(f"配置对象含重复字段 {key!r}")
+            position += 2
+            value = read_value()
+            # 编译后的空圆括号数组和空对象都写作 {}。等级和炮座只接受数组或标量。
+            fields[key] = [] if key in ("level", "mount") and value == {} else value
+        return fields
+
+    def read_value():
+        nonlocal position
+        token = tokens[position]
+        position += 1
+        if token in ("{", "["):
+            closing = "}" if token == "{" else "]"
+            if token == "{" and (tokens[position] == "}" or tokens[position + 1] == "="):
+                value = read_object(closing)
+            else:
+                value = []
+                while tokens[position] != closing:
+                    value.append(read_value())
+            position += 1
+            return value
+        if token in (None, "=", "}", "]"):
+            raise ValueError(f"配置字段缺少有效值，实际遇到 {token!r}")
+        if token.startswith('"'):
+            return json.loads(token)
+        if token in ("true", "false"):
+            return token == "true"
+        if NUMBER.fullmatch(token):
+            return float(token) if any(char in token for char in ".eE") else int(token)
+        return token
+
+    return read_object(None)
+
+
+def load_efdf_config(source, references):
+    compiler = shutil.which("paraweave")
+    if compiler is None:
+        raise ValueError("找不到 ParaWeave，请将 paraweave 加入 PATH。")
+
+    reference_paths = dict.fromkeys(
+        path.resolve() for path in (*sorted(source.parent.glob("*.ref.efdf")), *references)
+    )
+    command = [compiler, "compile", str(source)]
+    for reference in reference_paths:
+        command.extend(("--reference", str(reference)))
+
+    result = subprocess.run(command, capture_output=True, encoding="utf-8")
+    if result.returncode:
+        raise ValueError(result.stderr.strip() or f"ParaWeave 退出码为 {result.returncode}")
+    return read_compiled_config(result.stdout)
+
+
+def efdf_word(value):
+    if isinstance(value, bool):
+        return "yes" if value else "no"
+    if not isinstance(value, str):
+        return str(value)
+    if EFDF_WORD.fullmatch(value):
+        return value
+    quoted = json.dumps(value, ensure_ascii=False)
+    # 单引号保留合法的 PDX 裸词，例如 @variable。键中的 % 也按字面处理。
+    if value and not any(char.isspace() or char in '#"={}<>' for char in value):
+        return "'" + quoted[1:-1].replace("'", r"\'") + "'"
+    return quoted
 
 
 class HOI4ModuleExporter:
     def __init__(self, data):
         self.data = data
-        self.output_lines = []
 
     def resolve_prop(self, val, idx, is_list_prop=False):
         """
@@ -336,35 +429,32 @@ class HOI4ModuleExporter:
             return int(round(calc_val, 0))
         return round(calc_val, round_digits)
 
-    def dict_to_pdx(self, data_dict, indent=1):
-        """将 Python 字典递归转换为 Paradox 脚本格式"""
-        lines = []
-        tab = "\t" * indent
-        for key, value in data_dict.items():
-            if isinstance(value, dict):
-                lines.append(f"{tab}{key} = {{")
-                lines.append(self.dict_to_pdx(value, indent + 1))
-                lines.append(f"{tab}}}")
-            elif isinstance(value, list):
-                if all(isinstance(x, str) for x in value):
-                    lines.append(f"{tab}{key} = {{ " + " ".join(value) + " }")
-                else:
-                    for item in value:
-                        lines.append(f"{tab}{key} = {item}")
-            else:
-                v_str = "yes" if isinstance(value, bool) and value else (
-                    "no" if isinstance(value, bool) else str(value))
-                lines.append(f"{tab}{key} = {v_str}")
-        return "\n".join(lines)
+    def format_efdf(self, value, indent=0):
+        """将字典写为 EFDF 对象，将列表写为编译后使用花括号的数组。"""
+        if isinstance(value, dict):
+            if not value:
+                return "{}"
+            tab = "\t" * (indent + 1)
+            fields = [
+                f"{tab}{efdf_word(key)} = {self.format_efdf(item, indent + 1)}"
+                for key, item in value.items()
+            ]
+            return "{\n" + "\n".join(fields) + "\n" + "\t" * indent + "}"
+        if isinstance(value, list):
+            return "(" + " ".join(self.format_efdf(item, indent) for item in value) + ")"
+        return efdf_word(value)
 
     def generate(self):
-        self.output_lines.append("equipment_modules = {")
+        lines = ["equipment_modules = {"]
+        module_counts = {}
 
         for module_base_id, config in self.data.items():
+            if not isinstance(config, dict):
+                raise ValueError(f"模块 {module_base_id!r} 的配置必须是对象")
             raw_module_category = config.get("module_category", module_base_id)
             if isinstance(raw_module_category, list):
-                raw_module_category = raw_module_category[0]
-            self.output_lines.append(f"\t# {raw_module_category}")
+                raw_module_category = raw_module_category[0] if raw_module_category else module_base_id
+            lines.append(f"\t# {raw_module_category}")
 
             mounts = config.get("mount", [None])
             if not isinstance(mounts, list):
@@ -487,39 +577,58 @@ class HOI4ModuleExporter:
                         if val is not None:
                             pdx_module[meta_key] = val
 
-                    # 9. 组装并追加输出
-                    self.output_lines.append(f"\t{module_id} = {{")
-                    self.output_lines.append(self.dict_to_pdx(pdx_module, indent=2))
-                    self.output_lines.append("\t}")
+                    count = module_counts.get(module_id, 0) + 1
+                    module_counts[module_id] = count
+                    key = efdf_word(module_id)
+                    if count > 1:
+                        # 虚拟后缀保留旧配置中生成的同名条目及其顺序。
+                        key += f"%{count}"
+                    lines.append(f"\t{key} = {self.format_efdf(pdx_module, indent=1)}")
 
-        self.output_lines.append("}")
-        return "\n".join(self.output_lines)
+        lines.append("}")
+        return "\n".join(lines) + "\n"
 
 
-def batch_export_modules(json5_file_paths, output_folder):
-    """批量读取 JSON5 并导出同名 txt 到目标文件夹"""
-    os.makedirs(output_folder, exist_ok=True)
+def batch_export_modules(input_paths, output_folder, references=()):
+    """批量导出同名的 .txt.efdf，并保留对旧 JSON5 配置的读取支持。"""
+    output_folder = Path(output_folder)
+    references = tuple(map(Path, references))
+    for input_path in input_paths:
+        source = Path(input_path).resolve()
+        try:
+            if source.name.endswith(CODE_SUFFIX):
+                data = load_efdf_config(source, references)
+                base_name = source.name.removesuffix(CODE_SUFFIX)
+            elif source.suffix == ".json5":
+                try:
+                    import json5
+                except ImportError as exc:
+                    raise ValueError("读取旧 JSON5 配置需要安装 json5。") from exc
+                data = json5.loads(source.read_text(encoding="utf-8"))
+                base_name = source.stem
+            else:
+                raise ValueError("输入文件须为 .code.efdf 或 .json5")
+            content = HOI4ModuleExporter(data).generate()
+        except (OSError, ValueError) as exc:
+            raise ValueError(f"{source}\n{exc}") from exc
 
-    for file_path in json5_file_paths:
-        with open(file_path, "r", encoding="utf-8") as f:
-            data = json5.load(f)
+        output_folder.mkdir(parents=True, exist_ok=True)
+        output_path = output_folder / f"{base_name}.txt.efdf"
+        output_path.write_text(content, encoding="utf-8", newline="\n")
+        print(f"已导出 {output_path}")
 
-        exporter = HOI4ModuleExporter(data)
-        pdx_content = exporter.generate()
 
-        base_name = Path(file_path).stem
-        output_path = os.path.join(output_folder, f"{base_name}.txt")
-
-        with open(output_path, "w", encoding="utf-8") as f:
-            f.write(pdx_content)
-
-        print(f"✅ 成功导出: {output_path}")
+def main():
+    parser = argparse.ArgumentParser(description="将舰炮模块配置导出为 .txt.efdf。")
+    parser.add_argument("inputs", nargs="*", type=Path, help="输入文件，默认为 custom_slot.code.efdf")
+    parser.add_argument("-o", "--output", type=Path, default=DEFAULT_OUTPUT, help="输出目录，默认为脚本旁的 out")
+    parser.add_argument("--reference", action="append", type=Path, default=[], help="补充引用文件，可重复指定")
+    args = parser.parse_args()
+    try:
+        batch_export_modules(args.inputs or [DEFAULT_SOURCE], args.output, args.reference)
+    except (OSError, ValueError) as exc:
+        parser.exit(1, f"{exc}\n")
 
 
 if __name__ == "__main__":
-    INPUT_JSON5_FILES = [
-        "guns.json5",
-        # "fixed_slot.json5",
-    ]
-    OUTPUT_FOLDER = "out"
-    batch_export_modules(INPUT_JSON5_FILES, OUTPUT_FOLDER)
+    main()

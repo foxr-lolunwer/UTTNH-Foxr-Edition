@@ -1,0 +1,71 @@
+# 必填。模组稳定 ID，用于引用和识别，建议使用小写命名空间。
+id = "foxr.flte"
+# 必填。显示给用户的模组名称。
+name = "FLTE"
+
+# 可选。模组清单格式版本。沿用旧版格式编号 1。
+# schemaVersion = 1
+
+# 可选。模组自身版本。接受一至三段数字，例如 "1"、"1.2.0" 或 "1.2.0-beta"。
+version = "1.0.0-beta"
+
+# 可选。模组介绍。
+description = "A Tech Expand Mod"
+
+# 可选。许可证名称及其链接。未声明许可证时，可省略这两项。
+license = "CC-BY-NC-SA 4.0"
+licenseUrl = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+
+# 可选。作者列表。每项需要 name，url 可省略。
+ authors = [
+    { name = "Foxr Lolunwer" }
+    # { name = "Example Contributor" url = "https://example.invalid/author" }
+ ]
+
+# 可选。目标游戏标识。
+ targetGame = "hoi4"
+
+# supportedVersions 是旧字段名。若采用旧写法，保留下面这行并省略 supportedHoi4Versions。
+ supportedVersions = ["1.20.*"]
+
+# 可选。声明建议的最低 ParaWeave 版本。
+ minimumParaWeaveVersion = "2.4.0"
+
+# 可选。依赖信息。required 记录必需依赖，optional 记录可选依赖，两项可单独省略。
+# 依赖项可直接写模组 ID，也可用 { modId ... versions ... } 写版本约束。
+# versions 可省略。numeric 是数字版本区间，[ ] 包含端点，( ) 排除端点，空端点表示无界。
+# block 可省略。["beta"] 表示版本须含 -beta 后缀段。
+# dependencies = {
+#     required = [
+#         "author.core_mod"
+#         {
+#             modId = "author.rules_mod"
+#             versions = [
+#                 { numeric = "[1.2,2.0)" }
+#                 { numeric = "[2.0,2.1)" block = ["beta"] }
+#             ]
+#         }
+#     ]
+#     optional = ["author.graphics_mod"]
+# }
+
+# 可选。记录本模组随附的内嵌模组。推荐写模组 ID 和实际版本。
+# 历史清单也可用单个 ID 字符串表示版本未知的内嵌模组。
+# bundledMods = [
+#     { modId = "author.shared_assets" version = "1.2.0" }
+#     "author.legacy_assets"
+# ]
+
+# 可选。发布页列表。url 为链接，显示名称可用 platform、name 或旧字段 label。
+# publications = [
+#     { platform = "Steam Workshop" url = "https://example.invalid/workshop" }
+# ]
+
+# 可选。项目主页、文档或反馈等外链。url 为链接，显示名称可用 name、label 或 platform。
+# links = [
+#     { name = "Documentation" url = "https://example.invalid/docs" }
+#     { label = "Issue tracker" url = "https://example.invalid/issues" }
+# ]
+
+# 可选。更新配置。manifestUrl 是发布者提供的更新清单地址。
+# update = { manifestUrl = "https://example.invalid/update.json" }

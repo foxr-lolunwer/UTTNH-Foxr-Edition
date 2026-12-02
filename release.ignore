@@ -22,3 +22,5 @@ zzb_codes_upload/
 zzz_mod_info/project_info/
 pyproject.toml
 uv.lock
+AGENTS.md
+zz_dev_info/
